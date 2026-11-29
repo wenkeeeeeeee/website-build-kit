@@ -12,6 +12,10 @@ These rules override any skill that says it must be used, including a superpower
   two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each section out of its
   reference, V3-V5 invent theirs around a thread. Interaction is always optional. The aim is something rarely seen; a corporate tone (only from
   the user's words) keeps it calm, never playful.
+- `skills/wv/SKILL.md` and `prompts/wv/`: **WV (Website Videos)**, a separate flow started by "wv". It builds four
+  crafted show-off sites for a made-up brand in a new business line every round (`world.md` invents it, `brief.md`
+  builds it, `social.md` holds what wins on Instagram and what filming needs), then films them as a reel. The usual
+  flow above is unchanged.
 - `prompts/rules.md`: the few musts every variant follows.
 - `prompts/office/colour.md`: an optional palette move (mood pair plus accent); each builder decides whether it fits.
 - `prompts/methods.md`: technical lookup (layout, media, bugs, publishing, sourcing).

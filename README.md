@@ -27,6 +27,11 @@ Start a build in any thread with:
 3. **Review:** each hero is shown beside its lead or level references. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
+## WV: Website Videos
+A separate flow for content rather than clients: `/website-build-kit:wv` (or a message starting "wv"). Each round
+picks a new business line, invents a brand (name, logo, offer), builds four crafted show-off sites for it, publishes
+them, and films them as an Instagram reel. See `skills/wv/SKILL.md` and `prompts/wv/`.
+
 ## What's inside
 | Path | Contents |
 |---|---|
