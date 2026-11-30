@@ -52,7 +52,7 @@ over to the video step. Builders design.
    reel with its approved method from the four live or local sites. The brand is made up, so skip its anonymising
    step. Two WV touches on top of that method:
    - The opening card carries a short business-line subhead in English only, e.g. "Business: Property".
-   - The backdrop around each site's browser window takes that site's own screen colours, never another reel's preset.
+   - The close-up shots show only the browser window, with no border or backdrop around it.
    Show the user the final cut before anything is uploaded.
 
 Keep updates short. No gates, long plans, TDD, reports or worktrees.
