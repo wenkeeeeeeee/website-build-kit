@@ -37,7 +37,9 @@ is the older name: use it). It holds `settings.md` (the user's own settings) and
    - **Image tools:** what the user can make pictures with: none, a free tool (e.g. Gemini) or a paid generator
      (name it) [a free tool]. A paid generator only ever runs after the user approves each use and its cost.
    - **Invented-brand repos:** public or private on GitHub [public].
-   Settings apply to every round. The user's words in the lead win over them.
+   Settings apply to every round. The user's words in the lead win over them. Every word a round adds, on the sites
+   and in any reel or post made from them (cards, labels, captions), is in the Market language(s) only: no labels in
+   a second language unless the user asks.
 
 1. **Get ready.** Make the project folder and work only inside it: real business `WebsiteProjects/<client name>`,
    invented brand `WebsiteProjects/showcase-<nn>` (`nn` = the next round number in `rounds.md`; create the log if it
