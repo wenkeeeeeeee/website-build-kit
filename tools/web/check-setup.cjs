@@ -24,8 +24,7 @@ const checks = [
     return { ok: major >= 18, info: `v${process.versions.node}` };
   }, 'Install the LTS version from https://nodejs.org'],
   ['Python 3', () => (python ? { ok: true, info: first(run(python, ['--version']).out) } : { ok: false }),
-    install('Install from https://www.python.org/downloads (tick "Add python.exe to PATH")',
-      'brew install python', 'sudo apt install python3 python3-pip')],
+    install('winget install Python.Python.3.12', 'brew install python', 'sudo apt install python3 python3-pip')],
   ['Pillow and numpy (photo cut-outs)', () => {
     if (!python) return { ok: false, info: 'needs Python first' };
     return { ok: run(python, ['-c', "__import__('PIL');__import__('numpy')"]).ok };
@@ -45,7 +44,8 @@ const checks = [
       : mac ? ['/Applications/Google Chrome.app']
         : ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium'];
     return { ok: spots.some((p) => fs.existsSync(p)) };
-  }, 'Install from https://www.google.com/chrome (the checkers can also use Playwright\'s Chromium)'],
+  }, `${install('winget install Google.Chrome', 'brew install --cask google-chrome', 'see https://www.google.com/chrome')}`
+    + ' (optional: the checkers can also use Playwright\'s Chromium)'],
   ['Git', () => {
     const r = run('git', ['--version']);
     return { ok: r.ok, info: r.ok ? first(r.out) : '' };
@@ -72,6 +72,7 @@ for (const [name, test, fix] of checks) {
 }
 console.log(missing
   ? `\n${missing} thing(s) to fix. Fix them, close and reopen the terminal, then run this check again.`
+    + '\nOr open Claude Code in the kit folder and say "set up the kit for me": it installs them for you.'
   : '\nAll set. Open Claude Code in your work folder and start a build.');
 console.log('Playwright\'s browser and the tool packages install themselves at the start of each build.');
 process.exit(missing ? 1 : 0);

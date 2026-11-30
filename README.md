@@ -43,6 +43,7 @@ and `prompts/showcase/`.
 | `AGENTS.md` | Working rules every agent follows |
 | `skills/build/SKILL.md` | The run order of the usual build |
 | `skills/showcase/SKILL.md` | The showcase flow (`skills/wv` is its older name) |
+| `skills/setup/SKILL.md` | First-time setup: installs the tools, sign-ins, the kit itself and a work folder |
 | `prompts/` | Setup, research, the builder briefs, the rules and the technical methods |
 | `starter/` | Static shop plumbing: basket with WhatsApp/marketplace checkout, catalogue filters, product page, quote form, stores. All business details in `starter/data/` |
 | `tools/web/` | Preview server, reference browser, hero and page checkers, publisher, film, scroll and 3D helpers, cut-outs |

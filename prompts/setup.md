@@ -2,9 +2,11 @@
 
 Run inside the project folder, once per project. Both the usual build and showcase start with it.
 
-- Copy `KIT/tools/web` into the project as `tools/` and run `npm install` there. Make sure Playwright's Chromium,
-  ffmpeg and yt-dlp are installed. If something is missing, `node KIT/tools/web/check-setup.cjs` lists each fix.
-- Check that gh and Vercel are logged in. If not, tell the user and stop.
+- Run `node KIT/tools/web/check-setup.cjs`. For any `MISSING` line, set it up yourself as in
+  `KIT/skills/setup/SKILL.md` steps 2-4 (install it; the user approves each install and does any sign-in), then
+  carry on. GitHub and Vercel are only needed to publish: if the user keeps the round local, skip them.
+- Copy `KIT/tools/web` into the project as `tools/`, run `npm install` there, and make sure Playwright's Chromium is
+  installed (`npx playwright install chromium`).
 - Start `python tools/serve.py . <free port>` in the background with the maximum timeout.
 - Start the award pool in the background: `node tools/find-refs.cjs awards --out ../_awards` (Sites of the Year,
   Sites of the Month, every Honors category, recent Sites of the Day, as numbered sheets). `WebsiteProjects/_awards`

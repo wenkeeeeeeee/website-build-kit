@@ -3,6 +3,10 @@
 A short method, tools and a working shop starter for building client websites with AI agents (Claude, Codex, others).
 These rules override any skill that says it must be used, including a superpowers session-start hook if installed.
 
+**First time here?** If this session was opened in the kit folder itself and the user asks to set up, install or get
+started (or just says hello with nothing else to do), follow `skills/setup/SKILL.md`: it checks and installs
+everything, installs the kit in Claude Code and makes a work folder. Don't build sites inside the kit folder.
+
 ## Where things are
 - `skills/build/SKILL.md`: the run order, from lead to live site.
 - `prompts/research.md`: facts, material and tones (about 10 minutes).
@@ -17,6 +21,7 @@ These rules override any skill that says it must be used, including a superpower
   brand in a new business line every round (`world.md` invents the brand, `brief.md` builds it, `social.md` holds what
   wins on Instagram and what filming needs). The user's own settings (market, image tools, credit) live in
   `WebsiteProjects/_showcase/settings.md`. The usual flow above is unchanged.
+- `skills/setup/SKILL.md`: first-time setup of a computer (tools, sign-ins, installing the kit, a work folder).
 - `prompts/setup.md`: tools, logins, preview server and award pool, run at the start of both flows.
 - `prompts/rules.md`: the few musts every variant follows.
 - `prompts/office/colour.md`: an optional palette move (mood pair plus accent); each builder decides whether it fits.
