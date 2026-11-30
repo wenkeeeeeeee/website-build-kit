@@ -37,8 +37,8 @@ precise motion, and an interaction that shows the business rather than a game. C
 
 The awards: Awwwards' award winners (Sites of the Year, Sites of the Month, every Honors category, Sites of the Day)
 are saved as numbered sheets in `{{PROJECT}}/references/awards/` (if that folder is missing, run
-`node {{KIT}}/tools/web/find-refs.cjs awards --out {{PROJECT}}/references/awards`). Look there first.
-`node {{KIT}}/tools/web/find-refs.cjs live <awwwards site page>` gives a site's real address. If a site shows a login
+`node {{PROJECT}}/tools/find-refs.cjs awards --out {{PROJECT}}/references/awards`). Look there first.
+`node {{PROJECT}}/tools/find-refs.cjs live <awwwards site page>` gives a site's real address. If a site shows a login
 wall or blocks you, stop and tell whoever sent you which site: the user will log in for you.
 
 ### 2a. Reference hero (V1-V2, about 40 minutes)
@@ -48,12 +48,12 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
 2. **Go through every award sheet** and note every site that could deliver that and suits your material. Only if the
    pool has too few that fit, look further, as an alternative:
    ```
-   node {{KIT}}/tools/web/find-refs.cjs aw:sites_of_the_day@30 aw:<category or tag> aw?<words> 21st:hero --out {{VARIANT}}/ref/browse
+   node {{PROJECT}}/tools/find-refs.cjs aw:sites_of_the_day@30 aw:<category or tag> aw?<words> 21st:hero --out {{VARIANT}}/ref/browse
    ```
    (older Sites of the Day, any Awwwards category, tag or search from https://www.awwwards.com/websites/, 21st.dev
    sections).
 3. **Open them live.** Study 8-10 heroes with
-   `node {{KIT}}/tools/web/hero-frames.cjs <url> [<url> ...] --motion --out {{VARIANT}}/ref`: the opening, the scroll
+   `node {{PROJECT}}/tools/hero-frames.cjs <url> [<url> ...] --motion --out {{VARIANT}}/ref`: the opening, the scroll
    and the hover, not just a thumbnail. Anything from outside the pool must be as modern and creative (many 21st.dev
    heroes are plain SaaS templates).
 4. **Three candidates.** Pick three that could carry this client's material and your customer line. For each, one
@@ -69,7 +69,7 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
    proportions, the same scale of type and media, the same staging and the same motion (what moves, when, how far, how
    fast). Change only what the client's material or the rules force. Add the supporting references' details.
 8. **Look at it beside the lead:**
-   `node {{KIT}}/tools/web/hero-frames.cjs <your hero url> <lead url> --motion --out {{VARIANT}}/ref`. Someone comparing
+   `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <lead url> --motion --out {{VARIANT}}/ref`. Someone comparing
    the rows should see the same hero (layout, scale, staging, motion) carrying different content. Fix every place
    where yours drifts, unless the client's material forced it.
 
@@ -95,7 +95,7 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
    the business is, with at most one short line beside them; the action sits in the header. No headline block. Use
    the client's photos or renders as textures; a 3D product built in code only if it looks as good as a photo.
 6. **Look at it beside the level:**
-   `node {{KIT}}/tools/web/hero-frames.cjs <your hero url> <your level references> --motion --out {{VARIANT}}/ref`. Is
+   `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <your level references> --motion --out {{VARIANT}}/ref`. Is
    yours as finished and alive as they are, in its own layout? Does it read as this business within 5 seconds? Fix
    what falls short.
 
@@ -133,7 +133,7 @@ business really needs:
    in `{{PROJECT}}/references/awards/` again, then design-craft lists: `aw:3d`, `aw:webgl`, `aw:experimental`,
    `aw:transitions`, `aw:scrolling`, `aw:animation`, and Codrops demos. Not sites from the client's own industry: they
    pull you back to its usual pages. 21st.dev only for a component's code.
-3. Study them moving: `node {{KIT}}/tools/web/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
+3. Study them moving: `node {{PROJECT}}/tools/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
    takes a frame every half screen while the page is still scrolling, so you see how each section enters and how it
    hands over to the next, not just where it rests.
 4. Pick one reference for each section, and for a reference hero or a corporate tone one more for how sections hand
@@ -180,13 +180,14 @@ The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, 
 visible. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
 
 ### 3. Look at it beside the references
-`node {{KIT}}/tools/web/contact-sheet.cjs <your home page> <your section references> --moving --out {{VARIANT}}/ref/rest`
-and look at `all.jpg`, then run your home page again with `--moving --phone`. These frames are the screen while
+`node {{PROJECT}}/tools/contact-sheet.cjs <your home page> <your section references> --moving --out {{VARIANT}}/ref/rest`
+and look at `all.jpg`, then run your home page again with `--moving --phone --out {{VARIANT}}/ref/rest-phone` (its own folder, so
+it doesn't overwrite `all.jpg`). These frames are the screen while
 scrolling, the only place pinned sections show right (full-page shots show them wrong). Fix any section that lost its
 step 5 idea or drifted from its reference, reads like a template, shares its neighbour's layout, sits still where its
 reference moves, or hides anything until the visitor acts; and, crafted, where the thread drops out, shrinks to a
 marker, misses its station or passes over text. Then
-`node {{KIT}}/tools/web/check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
+`node {{PROJECT}}/tools/check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
 looks wrong.
 
 **Report** (under 180 words): the URL, the pages, the thread sentence (crafted), each section with its

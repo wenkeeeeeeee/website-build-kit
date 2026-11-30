@@ -3,6 +3,7 @@
 A short method, tools and a working shop starter for building multi-variant client websites with AI coding agents
 (Claude Code, Codex and others). No client data.
 
+<!-- install -->
 ## Use it as a Claude Code skill
 Once per machine, in a terminal:
 ```
@@ -12,6 +13,7 @@ claude plugin install website-build-kit@website-build-kit
 Then in a session: `/plugin` → **Marketplaces** → `website-build-kit` → **Enable auto-update**. A running session needs
 `/reload-plugins` to pick up changes.
 
+<!-- /install -->
 Start a build in any thread with:
 ```
 /website-build-kit:build Client: <name> Links: <links> References: <optional> Variants: 5 Notes: <optional>
@@ -27,17 +29,21 @@ Start a build in any thread with:
 3. **Review:** each hero is shown beside its lead or level references. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
-## WV: Website Videos
-A separate flow for content rather than clients: `/website-build-kit:wv` (or a message starting "wv"). Each round
-picks a new business line, invents a brand (name, logo, offer), builds four crafted show-off sites for it, publishes
-them, and films them as an Instagram reel. See `skills/wv/SKILL.md` and `prompts/wv/`.
+## Showcase (formerly WV)
+`/website-build-kit:showcase` (or a message starting "wv"): four crafted show-off sites made to stop a scroll, with
+bolder heroes, motion and interaction on one long page. Give it a real business (`Client: <name> Links: <links>`) and
+its real facts and material lead; give it nothing and it invents a brand (name, logo, offer) in a new business line,
+for a portfolio or social posts. The first round asks for a few settings (market, image tools, credit) and saves them in
+`WebsiteProjects/_showcase/settings.md`. See `skills/showcase/SKILL.md`
+and `prompts/showcase/`.
 
 ## What's inside
 | Path | Contents |
 |---|---|
 | `AGENTS.md` | Working rules every agent follows |
-| `skills/build/SKILL.md` | The run order |
-| `prompts/` | Research, the two builder briefs, the rules and the technical methods |
+| `skills/build/SKILL.md` | The run order of the usual build |
+| `skills/showcase/SKILL.md` | The showcase flow (`skills/wv` is its older name) |
+| `prompts/` | Setup, research, the builder briefs, the rules and the technical methods |
 | `starter/` | Static shop plumbing: basket with WhatsApp/marketplace checkout, catalogue filters, product page, quote form, stores. All business details in `starter/data/` |
 | `tools/web/` | Preview server, reference browser, hero and page checkers, publisher, film, scroll and 3D helpers, cut-outs |
 | `.claude/skills/` | Polish, accessibility and debugging skills, see `THIRD_PARTY.md` |

@@ -15,17 +15,8 @@ You are the lead: you research, send the builders, show the user their work and 
 
 1. **Get ready (5 minutes).**
    - Make `WebsiteProjects/<client name>` and work only inside it. Save the lead word for word to `docs/LEAD.md`.
-   - Copy `KIT/tools/web` into the project as `tools/` and run `npm install` there. Make sure Playwright's Chromium,
-     ffmpeg and yt-dlp are installed.
-   - Check that gh and Vercel are logged in. If not, tell the user and stop.
-   - Start `python tools/serve.py . <free port>` in the background with the maximum timeout.
-   - Start the award pool in the background: `node tools/find-refs.cjs awards --out ../_awards` (Sites of the Year,
-     Sites of the Month, every Honors category, recent Sites of the Day, as numbered sheets). `WebsiteProjects/_awards`
-     is shared by every build on this machine: the first run takes several minutes, later runs check every list again
-     and add the winners since, in about a minute. Run it as your tool's own background task, so you are told when it
-     exits, and wait on that, or on its last line `DONE`. Never write your own check for it (`pgrep -f` finds the
-     check itself and never says done). Then copy `../_awards` to `references/awards`. Every builder goes through it
-     before looking anywhere else, so it must be there before step 3.
+   - Run `KIT/prompts/setup.md` (tools, logins, preview server, award pool). The award pool must be in
+     `references/awards` before step 3.
    - **Rework of variants already built:** if the lead points to a repo of existing variants, don't start over.
      Clone it as the project folder (pull if it is already there) and add `docs/`, `content/`, `tools/`, `references/`
      and `ref/` to its `.gitignore`. Research only what is missing (facts from the client's links and the sites' own
@@ -72,6 +63,7 @@ You are the lead: you research, send the builders, show the user their work and 
    logins ("Publishing" in `KIT/prompts/methods.md`). Don't publish docs, content, tools or `ref/` folders. Check every
    page opens, then send the user the live links, the local link and what to confirm with the client. If you were
    given a FRONT_DESK thread, also send it a message starting `LIVE` with the same.
+   If the user wants it kept local (or has no GitHub or Vercel login), make only the hub page and send the local links.
 
 After that the user sends tweaks in this thread: pass each to the builder brief of that variant (`Phase: rest`, the
 user's words in "Changes"), or fix small things yourself.

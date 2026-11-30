@@ -1,4 +1,4 @@
-# WV: what wins on social, and what filming needs
+# Showcase: what wins on social, and what filming needs
 
 ## What wins on Instagram
 From a study of website showcase reels (late 2026). Concept showcases from small accounts reached hundreds of
@@ -32,5 +32,5 @@ plays it on a desk monitor and in close-ups inside a 9:16 frame.
   film grain or noise overlays, nothing that drops frames on an ordinary laptop graphics card.
 - **Readable on a phone screen:** the reel shows the page small. Key words and numbers are big; small print is fine
   only where nobody needs to read it.
-- **Nothing real:** no other brand's logo, a real person's name or a reachable phone number or email anywhere on
-  screen.
+- **Nothing borrowed:** no other brand's logo and no real person's name on screen. An invented brand shows no
+  reachable phone number or email either; a real business shows its own name, logo and contact details.

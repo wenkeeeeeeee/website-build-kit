@@ -79,6 +79,8 @@ WebsiteProjects/<Client>/
 - `--skip <folder>` keeps a variant local. To remove a published one, re-export without it and push.
 
 ## Sourcing
+- **Free photos (no client material):** `python tools/stock.py search "<words>"` and `get` (Wikimedia Commons, only
+  licences that allow use with credit; credits go to `content/SOURCES.md` and one line in the footer).
 - **Search past the client's links,** in each language it uses: Google and Google Images with the name and town,
   Instagram and TikTok reels (`yt-dlp`), Maps, marketplaces, press, blogs, reviews. Confirm each result is the same
   business; mark images from someone else's page `[client to confirm]`. Where sources disagree, use the most recent
