@@ -5,6 +5,10 @@ alongside the Awwwards award sheets, wherever the brief sends them to references
 the award pool. Judge each on fit for the client, as usual, and study it live (`hero-frames.cjs --motion`,
 `contact-sheet.cjs --moving`): the notes are only a pointer to what to look for.
 
+Some sites are saved with captures (frames, contact sheets and a walkthrough video), in
+`WebsiteProjects/_side/reference-library/<site>/` on the machine that saved them, beside the project folders. Where
+an entry says "Saved", look there first instead of capturing it again.
+
 To add a site: one entry with its link, what stands out (hero, sections, hand-overs between sections, components)
 and the kind of tone it suits. Links and notes only: no screenshots of other people's sites in this repo.
 
@@ -26,7 +30,13 @@ and the kind of tone it suits. Links and notes only: no screenshots of other peo
   - The site then turns to a deep green, with photos in organic, leaf-like masks floating and turning as you scroll.
   - A quiet serif text column beside the photos.
   - Calm luxury. Suits property, architecture, hospitality and interiors.
-- **https://designup.io/** (design subscription agency)
-  - Opens on a loader: a pink and violet cross spinning beside a percentage counter.
-  - Open it live: headless captures can stall on the loader, so judge the full site in a real browser.
-  - Bold and modern. Suits agencies, tech and creative services.
+- **https://designup.io/** (conference site, the DesignUp Decade; the user's favourite so far)
+  - Ten numbered chapters, each a dark stage with one 3D object from the event's world in the centre: drums, swinging
+    badges on lanyards, a planet ringed by speaker names, a carousel of desserts, a t-shirt you drag, a tunnel of
+    volunteer names, a field of attendee photos that collapses into a particle chair.
+  - The hero is a giant X made of drifting particle dust that swirls with the cursor; a big "DesignUp26" footer counts
+    through the years.
+  - Fixed framing in every chapter (number on the right edge, title bottom-left, paragraph bottom-right), a colour
+    glow per chapter, small optional tap or drag hints. Scroll drives the camera and each object.
+  - Suits events, brands with signature objects or merchandise, and any client whose story has several chapters.
+  - Saved: `designup/` (headless browsers stall on its loader; in a real browser it loads in about 22 s).
