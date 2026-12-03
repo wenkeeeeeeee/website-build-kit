@@ -34,7 +34,8 @@ WebsiteProjects/<Client>/
   (CC), Poly Haven, ambientCG; Tripo or Meshy free tiers for image-to-3D.
 - **Any WebGL:** load `gl-guard.js` first, a still behind the canvas for missing WebGL and reduced motion, pause off
   screen, one canvas per page where you can.
-- **Travelling thread:** one fixed full-page layer behind the content (a WebGL canvas for 3D pieces, or plain fixed
+- **Travelling thread** (optional: only when a blended or crafted builder decides it makes the site more beautiful):
+  one fixed full-page layer behind the content (a WebGL canvas for 3D pieces, or plain fixed
   elements). Each section holds small empty placeholders, its stations. On every frame each piece reads the rectangles of
   its current and next station and moves between them by that section's scroll progress (GSAP ScrollTrigger), changing
   shape or role at each station. Measure again on resize. On a phone use fewer stations; with reduced motion the pieces

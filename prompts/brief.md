@@ -6,13 +6,15 @@ Fill in the {{fields}} and send one copy per variant, all in one message so they
 
 You are designing and building variant {{N}} of a website for {{CLIENT}}, a real business. Other agents build other
 variants at the same time: stay in your own folder. **Phase: {{hero | rest}}. Hero: {{reference (V1-V2) |
-crafted (V3-V5)}}.**
+blended (V3-V4) | crafted (V5)}}.**
 
 Your job is a site the owner approves on sight: modern, creative, and the best way to show what this business offers.
 **Aim for something rarely seen**, from the first screen to the footer: never a usual website, and never safe because
 nobody asked for more. A **reference hero** is built from the one Awwwards or 21st.dev hero that shows this business best, adapted closely. A
+**blended hero** starts from references too, but instead of rebuilding one, you take what makes them work (a layout,
+a way of staging media, a motion, an interaction, a component) and craft something new from it for this business. A
 **crafted hero** is your own object or scene from the client's world, with references setting only the level of
-finish. Either way, the sections below are your own layout, motion and interaction at the craft level of their
+finish. Whichever it is, the sections below are your own layout, motion and interaction at the craft level of their
 references, and the content is always the client's. The only rules are `{{KIT}}/prompts/rules.md` (read it first) and the facts below.
 
 ## The client
@@ -38,6 +40,9 @@ precise motion, and an interaction that shows the business rather than a game. C
 The awards: Awwwards' award winners (Sites of the Year, Sites of the Month, every Honors category, Sites of the Day)
 are saved as numbered sheets in `{{PROJECT}}/references/awards/` (if that folder is missing, run
 `node {{PROJECT}}/tools/find-refs.cjs awards --out {{PROJECT}}/references/awards`). Look there first.
+The library: `{{KIT}}/refs/library.md` lists sites the user saved for their components, animation and motion, each
+with a note on what stands out. Go through it alongside the award sheets wherever this brief sends you to them. It has
+no priority over them: judge every site on fit, as usual.
 `node {{PROJECT}}/tools/find-refs.cjs live <awwwards site page>` gives a site's real address. If a site shows a login
 wall or blocks you, stop and tell whoever sent you which site: the user will log in for you.
 
@@ -45,7 +50,7 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
 1. **Decide what you're looking for.** Ask what this business really delivers to its customer and what would show
    that best: what the customer gets, where it happens, what it looks and sounds like, how it feels. A site from any
    category can be right if it shows that kind of thing well; the client's own category is only one of them.
-2. **Go through every award sheet** and note every site that could deliver that and suits your material. Only if the
+2. **Go through every award sheet and the library** and note every site that could deliver that and suits your material. Only if the
    pool has too few that fit, look further, as an alternative:
    ```
    node {{PROJECT}}/tools/find-refs.cjs aw:sites_of_the_day@30 aw:<category or tag> aw?<words> 21st:hero --out {{VARIANT}}/ref/browse
@@ -73,22 +78,50 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
    the rows should see the same hero (layout, scale, staging, motion) carrying different content. Fix every place
    where yours drifts, unless the client's material forced it.
 
-### 2b. Crafted hero (V3-V5, about 40 minutes)
+### 2b. Blended hero (V3-V4, about 40 minutes)
+References lead you to the idea, then you craft. Unlike V1-V2 you don't rebuild one hero: you grow a new one for this
+business out of what makes your references work.
+1. **Decide what you're looking for,** as in 2a step 1: what this business delivers and what would show it best.
+2. **Go through every award sheet and the library,** then further lists if too few fit (2a step 2). Note every site
+   whose hero, structure, staging, motion or components could carry this business and suit your material.
+3. **Open 6-8 live** with `hero-frames.cjs --motion`: the opening, the scroll and the hover.
+4. **Ideas.** Write 4-5 hero ideas, each grown from one or two of those references: take what makes them work and turn
+   it into something new about this client's business (its material, its object, place or process, its people, or
+   its own photos and footage treated in a crafted way). For each, one line: what it takes from which reference, what
+   is new, and what a visitor understands about the business within 5 seconds. Never force a product or object the
+   business doesn't have: when it has no single natural object, its photos, footage, places, process or wordmark can
+   carry the hero.
+5. **Cut and pick.** Drop any that is a reference rebuilt with new photos (that is V1-V2's job), a photo and a
+   headline in a new arrangement, or a hero idea already used (above, and in `{{PROJECT}}/references/claims.md`). Pick
+   the one that shows this business best and is most rarely seen. Claim it:
+   `V{{N}} | <the idea in one line> | <the reference(s) it grew from and what each gave>`. Read the file again: if a
+   line above yours took the same reference, layout or idea, pick again.
+6. **Build (about 20 minutes).** Your own composition, grown from the references and finished to their level: their
+   care for layout, type, staging and motion, with the client's material and the client's name or wordmark. It reads
+   as this business within 5 seconds, plays on its own, and any interaction is an offer.
+7. **Look at it beside its references:**
+   `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <your references> --motion --out {{VARIANT}}/ref`. It should
+   feel as finished and alive as they are, clearly related to what you took, and still a new hero for this business,
+   not a copy. Fix what falls short.
+
+### 2c. Crafted hero (V5, about 40 minutes)
 1. **Ideas.** Start from the seeds. Write 5-6 hero objects or scenes from the client's world: its materials, tools,
-   workplace, signature product, awards, places. For each, one line: what the visitor sees, how it moves on its own, what
+   workplace, signature product, awards, places. Never force a product or object the business doesn't have: a scene,
+   a place, a process or its own footage can be the subject. For each, one line: what the visitor sees, how it moves on its own, what
    they may do with it, and what they understand about the business within 5 seconds.
 2. **Cut and pick.** Drop any that is a photo and a headline in a new arrangement, or that repeats a hero idea already
    used (above, and in `{{PROJECT}}/references/claims.md`). Pick the most creative one that still plainly reads as this
-   business. The crafted variants also differ in kind: if a line above yours is already an object the visitor handles
-   (turns, drags, folds), make yours a different kind of experience. Claim it:
+   business. Differ in kind from the lines above yours: if one is already an object the visitor handles (turns, drags,
+   folds), make yours a different kind of experience. Claim it:
    `V{{N}} | <the idea in one line> | <its kind of experience>`. Read the file again: if a line above yours is the
    same idea or close to it, you pick again, not them.
 3. **The level (about 10 minutes).** Find 3-5 heroes that set how finished and alive yours must be: the award sheets
-   first, then `find-refs.cjs aw:3d aw:webgl aw:experimental aw:<category or tag> --out {{VARIANT}}/ref/browse` and
+   and the library first, then `find-refs.cjs aw:3d aw:webgl aw:experimental aw:<category or tag> --out {{VARIANT}}/ref/browse` and
    Codrops demos (tympanus.net/codrops) for technique. Study them with `hero-frames.cjs --motion`: how they load in,
    how they answer the cursor, how finished their materials and light are. They never set your layout.
-4. **The thread starts here.** The hero object works best when it is also the thread (rest phase, step 5): write its
-   sentence and route now, so the hero is built to travel. Corporate tone: the thread too, moving calmly and precisely.
+4. **A thread, only if it fits.** Ask whether your hero's object or scene travelling through the page (rest phase,
+   step 5) would make this site more beautiful, or feel forced. Choose it only when it adds to the look; otherwise
+   leave it out. If you choose it, write its sentence and route now, so the hero is built to travel.
 5. **Build (about 20 minutes).** One strong subject, with the client's name or wordmark built into it rather than set
    beside it, and a load-in. It plays on its own and reads without being touched; the cursor or a drag (with a touch
    version) adds to it, but is never needed to see the business. The object and the wordmark say what
@@ -115,7 +148,9 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
 **Report** (under 150 words): the hero URL; the customer line; the `hero-*.jpg` and `motion-*.jpg` paths; V3: your 1-2
 generated proposals (what, where, the ready prompt, the mock-up path). Reference hero: the three candidates,
 the lead (URL, and the award list it came from, or why nothing in the pool fit), what you changed from it and why,
-and what each supporting one gave. Crafted hero: the 5-6 ideas and which you built, the thread sentence and route, and each level reference and what it set.
+and what each supporting one gave. Blended hero: the references you went through, the 4-5 ideas and which you built,
+what each reference gave and what is new. Crafted hero: the 5-6 ideas and which you built, the thread sentence and
+route or why you left it out, and each level reference and what it set.
 
 ## Rest phase (about 55 minutes)
 The approved hero stays as it is, apart from the user's changes above. Everything below it, and the pages this
@@ -124,28 +159,37 @@ business really needs:
   section's layout and motion around its reference (step 5, part 2): keep the reference's layout where it serves,
   reshape it or invent your own where that serves the section better. Hand-overs come from a hand-over reference. No
   travelling thread (skip part 1), and interaction only where it helps.
-- **Crafted hero (V3-V5):** your own layout, motion and interaction (step 5). References set the level of craft and
+- **Blended hero (V3-V4):** starts from section references found the way the hero's were, then you craft each section
+  out of its reference (step 5, part 2): take what makes it work and make something new from it for this business,
+  further from the reference than V1-V2 go. Hand-overs come from a hand-over reference.
+- **Crafted hero (V5):** your own layout, motion and interaction (step 5). References set the level of craft and
   motion, not the layout.
+- **The travelling thread is never required.** A blended or crafted builder runs one only where it makes the site more
+  beautiful (step 5, part 1).
 
 ### 1. References for the rest (about 15 minutes)
 1. List the sections and pages this business needs, and what each must show or do.
 2. Start with your lead or level references: scroll their whole home pages and open their inner pages. Then the award pool
-   in `{{PROJECT}}/references/awards/` again, then design-craft lists: `aw:3d`, `aw:webgl`, `aw:experimental`,
+   in `{{PROJECT}}/references/awards/` and the library (`{{KIT}}/refs/library.md`) again, then design-craft lists: `aw:3d`, `aw:webgl`, `aw:experimental`,
    `aw:transitions`, `aw:scrolling`, `aw:animation`, and Codrops demos. Not sites from the client's own industry: they
    pull you back to its usual pages. 21st.dev only for a component's code.
 3. Study them moving: `node {{PROJECT}}/tools/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
    takes a frame every half screen while the page is still scrolling, so you see how each section enters and how it
    hands over to the next, not just where it rests.
-4. Pick one reference for each section, and for a reference hero or a corporate tone one more for how sections hand
-   over to each other.
+4. Pick one reference for each section, and for a reference or blended hero or a corporate tone one more for how
+   sections hand over to each other.
    Add one line to `{{PROJECT}}/references/claims.md`:
    `V{{N}} rest | <section>: <url> | <section>: <url> | ... | hand-over: <url, or "none">`. A site another variant
    already claimed is off-limits.
-5. **Brainstorm the layout and motion together (about 15 minutes).** Crafted heroes: the references set the level;
-   the layout, scrolling animation and interaction through the rest of the site are yours to invent. Reference heroes:
-   start from each section's reference and make it yours. Interaction is an offer, never a gate: scrolling alone shows
+5. **Brainstorm the layout and motion together (about 15 minutes).** Crafted hero: the references set the level;
+   the layout, scrolling animation and interaction through the rest of the site are yours to invent. Reference hero:
+   start from each section's reference and make it yours. Blended hero: grow each section out of its reference into
+   something new for this business. Interaction is an offer, never a gate: scrolling alone shows
    everything, and nothing waits for the visitor to turn, drag or tap.
-   1. **The thread first (crafted only).** Your hero's object, on the route you wrote in the hero phase: it stays on
+   1. **The thread, only if it fits (blended or crafted).** First decide: would your hero's object or scene
+      travelling through the page make this site more beautiful, or would it feel forced, squeezed into sections that
+      don't want it, or a product the business doesn't really have? If it doesn't clearly add to the look, leave it
+      out (the hero's world can still come back as a stage, part 2) and go to part 2. If it does: it stays on
       screen through the whole page and carries the visitor from section to section, moving with the scroll on its own.
       Its sentence: what it is, what it does in the hero, what it does as they scroll, and where the visitor may use it.
       Its route, checked against the sections you now have: where it starts, its station in each section (what it
@@ -154,7 +198,7 @@ business really needs:
       stations, never has to. It is best when it collects what the visitor chose on the way and hands that to the
       contact or brief form.
    2. **Then each section (every variant).** Write its layout and how it moves as the visitor scrolls, designed as one
-      idea with the thread's station (crafted) or growing out of its reference (reference hero), and built from the
+      idea with the thread's station (if you run one) or growing out of its reference (reference or blended hero), and built from the
       client's own material, its photos and video first. The scroll should feel like part of the client's world:
       - Most sections move with the scroll alone. Two or three offer something to do (drag, hover, tap, scrub), each
         optional and working by touch.
@@ -165,13 +209,14 @@ business really needs:
    3. **Corporate tone: calmer, still your own.** When the user's own words ask for a corporate tone, still
       brainstorm each section's layout, motion and interaction as in part 2, but make all of it calm, smooth and clean:
       calm reveals, gentle movement in the photos, precise transitions between sections (from the hand-over reference),
-      and interactions that show information rather than play. A crafted thread still travels its route, calmly and
+      and interactions that show information rather than play. A thread, if you run one, travels its route calmly and
       precisely, never playfully.
 
 ### 2. Build the rest
 Build each section from your step 5 idea, filled with the client's material and words, at the craft and motion level
 of its reference. Reference hero: where the idea keeps the reference's layout, adapt it closely (proportions, type
-scale, motion), and the hand-overs follow the hand-over reference. Crafted hero: the thread travels its route ("Travelling thread" in
+scale, motion), and the hand-overs follow the hand-over reference. Blended hero: each section is crafted from its
+reference, and the hand-overs follow the hand-over reference. A thread, if you run one, travels its route ("Travelling thread" in
 `{{KIT}}/prompts/methods.md`), for a corporate tone as calmly as the hand-over reference. No section simply stops where the next
 one starts. The whole site keeps the hero's type, colours and feel.
 
@@ -185,12 +230,12 @@ and look at `all.jpg`, then run your home page again with `--moving --phone --ou
 it doesn't overwrite `all.jpg`). These frames are the screen while
 scrolling, the only place pinned sections show right (full-page shots show them wrong). Fix any section that lost its
 step 5 idea or drifted from its reference, reads like a template, shares its neighbour's layout, sits still where its
-reference moves, or hides anything until the visitor acts; and, crafted, where the thread drops out, shrinks to a
-marker, misses its station or passes over text. Then
+reference moves, or hides anything until the visitor acts; and, with a thread, where it drops out, shrinks to a
+marker, misses its station, passes over text or looks forced. Then
 `node {{PROJECT}}/tools/check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
 looks wrong.
 
-**Report** (under 180 words): the URL, the pages, the thread sentence (crafted), each section with its
+**Report** (under 180 words): the URL, the pages, the thread sentence or why you left it out (blended or crafted), each section with its
 reference and its layout and motion idea, the `all.jpg` path, anything
 `[client to confirm]`.
 

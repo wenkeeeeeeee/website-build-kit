@@ -5,7 +5,7 @@ builder's references and ideas, adapted to the client.
 
 1. **Invent nothing.** No prices, reviews, claims, names or numbers the client hasn't published. Unknowns show as
    `[client to confirm]`.
-2. **It sells.** Within seconds a visitor knows what the business is (a crafted hero's object and wordmark can say it,
+2. **It sells.** Within seconds a visitor knows what the business is (a blended or crafted hero's subject and wordmark can say it,
    with one short line: no headline block needed) and has one clear action (WhatsApp, book, buy, call) that stays in
    reach on a phone, in the header if nowhere else. Every link, number and button works.
 3. **The client's real material leads.** Their own photos, videos, products, people and places, prepared properly:
@@ -20,16 +20,19 @@ builder's references and ideas, adapted to the client.
   corporate tone comes only from the user's own words; then it stays calm and precise, never playful, in the hero and
   below it, and is still rarely seen.
 - **Heroes (usual build):** V1 and V2 each build theirs from the one reference that fits this business best (a different one each),
-  adapted closely: its layout, proportions, type scale, staging and motion carry over. V3-V5 each build their own
-  object or scene from the client's world; their references set only the level of finish. In showcase, every hero
-  is built that second way.
+  adapted closely: its layout, proportions, type scale, staging and motion carry over. V3 and V4 blend: they go
+  through references the same way, then craft a new hero for this business from what makes those references work,
+  never a rebuild of one. V5 builds its own object or scene from the client's world; its references set only the
+  level of finish. Never force a product or object the business doesn't have. In showcase, every hero is built the
+  V5 way. The user's saved sites (`refs/library.md`) are read alongside the award sheets, with no priority.
 - **Below the hero,** every variant brainstorms its own layout and motion (the rest phase of its brief). V1-V2 grow
-  each section out of its reference, with no travelling thread; V3-V5 invent theirs around a thread, with references
-  setting the level of craft and motion (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference's images, logo, words or code.
+  each section out of its reference, with no travelling thread; V3-V4 craft each section out of its reference into
+  something new; V5 invents its own, with references setting the level of craft and motion. V3-V5 run a travelling
+  thread only when it makes the site more beautiful, never forced (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference's images, logo, words or code.
 - **Colour, optional (any variant):** `prompts/office/colour.md` is a palette move (a mood pair of one colour family
   plus one strong accent from the other side of the wheel). Read it and decide for yourself: use it when the client's
   products, brand or design fit it well, and skip it otherwise. Nobody assigns it.
-- **Generated media needs the user.** Don't generate images or video yourself. One crafted hero (V3) proposes 1-2
+- **Generated media needs the user.** Don't generate images or video yourself. One hero (V3) proposes 1-2
   generated objects or scenes (what it shows, where it goes, a ready prompt, a rough mock-up); every hero works
   without them. The user makes simple images in a free tool (for example Gemini); a paid generator (for example
   Higgsfield) costs credits and only runs with the user's approval. Generated media is never passed off as the client's work,

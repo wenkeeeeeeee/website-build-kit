@@ -23,10 +23,13 @@ Start a build in any thread with:
 1. **Research** (about 10 minutes): the client's facts, prepared photos and videos, and a tone for each variant.
 2. **Heroes:** five builders at once. Variants 1 and 2 each go through Awwwards' award winners first (Sites of the
    Year, of the Month, Honors, of the Day), then other lists and 21st.dev, and rebuild a different hero that fits this
-   business best with the client's own material. Variants 3-5 each brainstorm 5-6 hero objects or scenes from the client's world, claim
-   one no other variant uses, and build it to the level of award winners (studied for finish, not layout); that
-   object then travels the whole page as its thread. A corporate tone stays calm and precise.
-3. **Review:** each hero is shown beside its lead or level references. You approve, change or redo.
+   business best with the client's own material. Variants 3-4 go through references the same way, then craft a new
+   hero for this business from what makes them work (blended). Variant 5 brainstorms 5-6 hero objects or scenes from
+   the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
+   finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
+   winners. A travelling thread (the hero object carried through the page) is optional, used only where it makes the
+   site more beautiful. A corporate tone stays calm and precise.
+3. **Review:** each hero is shown beside its lead, source or level references. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
 ## Showcase (formerly WV)

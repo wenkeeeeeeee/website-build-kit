@@ -1,6 +1,6 @@
 ---
 name: build
-description: Build a client's website variants end to end (short research, 5 variants: two heroes from the best-fitting references and three crafted from the client's world, hero review, full sites, publish to Vercel). Use when the user gives a client name with links or notes and asks to build websites for them, or types /website-build-kit:build.
+description: Build a client's website variants end to end (short research, 5 variants: two heroes from the best-fitting references, two blended (crafted from references) and one crafted from the client's world, hero review, full sites, publish to Vercel). Use when the user gives a client name with links or notes and asks to build websites for them, or types /website-build-kit:build.
 argument-hint: "Client: <name> Links: <links> References: <optional> Variants: 5 Notes: <optional>"
 ---
 
@@ -30,7 +30,7 @@ You are the lead: you research, send the builders, show the user their work and 
 3. **Heroes.** Send every builder in one message, so they run at the same time:
    - All five use `KIT/prompts/brief.md`, each with its own tone from FACTS.md, `Phase: hero`, and under "Hero ideas
      already used" this client's earlier rounds and what the user rejected.
-   - V1-V2: `Hero: reference`. V3-V5: `Hero: crafted`.
+   - V1-V2: `Hero: reference`. V3-V4: `Hero: blended`. V5: `Hero: crafted`.
    - Fill the brief with the user's words only. Never add tone words, a corporate label or don'ts of your own: the
      brief already carries the aim.
    Folders `variants/01-<name>` to `05-<name>` (short names, changeable later). Before any Higgsfield spend, ask the
@@ -40,11 +40,11 @@ You are the lead: you research, send the builders, show the user their work and 
    you in the browser, then you browse that site for the builder and pass on what it needs.
 
 4. **Show the user the heroes, then wait.** Per variant: its `hero-*.jpg` sheet as an image (the hero beside its
-   lead reference, or a crafted hero beside its level references) and its motion sheet, the idea in one line, the
+   lead reference, a blended hero beside the references it grew from, or a crafted hero beside its level references) and its motion sheet, the idea in one line, the
    reference links and what each gave, and the local link. For V3, also its 1-2 generated proposals (each mock-up as
    an image, with its ready prompt) for the user to decide whether to spend on. Before you
    show them, hold each hero against the user's words in FACTS.md: if one goes against them (a feel, a rejected idea,
-   a client who would not be proud of it, a playful hero for a corporate tone), say so beside it. Send a crafted hero
+   a client who would not be proud of it, a playful hero for a corporate tone), say so beside it. Send a blended or crafted hero
    back if its first screen reads as a usual website (a photo and a headline, or a headline block). If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes".
@@ -55,7 +55,7 @@ You are the lead: you research, send the builders, show the user their work and 
 6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone) yourself. Send a builder back,
    naming the section, if one reads like a template, shares its neighbour's layout, lists every item as rows or logo
    grids, or hides anything until the visitor turns, drags or taps; a V1-V2 section that drifted from its reference;
-   a V3-V5 thread that shrank to a marker. Check the variants don't all feel alike. Then
+   a V3-V5 thread that shrank to a marker or feels forced (a thread is optional; leaving it out is fine). Check the variants don't all feel alike. Then
    `node tools/check-pages.cjs <every page> --phone --out check`. Look at the shots and fix anything broken
    (sideways scroll, overlaps, dead links, default browser controls).
 

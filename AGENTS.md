@@ -11,10 +11,12 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 - `skills/build/SKILL.md`: the run order, from lead to live site.
 - `prompts/research.md`: facts, material and tones (about 10 minutes).
 - `prompts/brief.md`: the builder brief for all five variants. V1 and V2 each build a hero from the Awwwards or
-  21st.dev hero that fits this business best (award winners first), adapted closely. V3-V5 each brainstorm a hero object or scene
-  from the client's world, with references setting only the level of finish. Every variant claims what it uses, so no
-  two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each section out of its
-  reference, V3-V5 invent theirs around a thread. Interaction is always optional. The aim is something rarely seen; a corporate tone (only from
+  21st.dev hero that fits this business best (award winners first), adapted closely. V3-V4 blend: they go through
+  references the same way, then craft a new hero for this business from what makes them work. V5 brainstorms a hero
+  object or scene from the client's world, with references setting only the level of finish. Every variant claims
+  what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each
+  section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. A travelling thread
+  is optional (V3-V5, only where it makes the site more beautiful). Interaction is always optional. The aim is something rarely seen; a corporate tone (only from
   the user's words) keeps it calm, never playful.
 - `skills/showcase/SKILL.md` and `prompts/showcase/`: **Showcase** (formerly WV, and "wv" still starts it), a
   separate flow. It builds four crafted show-off sites made to stop a scroll, for a real business or for a made-up
@@ -24,6 +26,8 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 - `skills/setup/SKILL.md`: first-time setup of a computer (tools, sign-ins, installing the kit, a work folder).
 - `prompts/setup.md`: tools, logins, preview server and award pool, run at the start of both flows.
 - `prompts/rules.md`: the few musts every variant follows.
+- `refs/library.md`: sites the user saved for their components, animation and motion. Builders read it alongside
+  the award sheets, with no priority. Add a site with a link and a short note on what stands out.
 - `prompts/office/colour.md`: an optional palette move (mood pair plus accent); each builder decides whether it fits.
 - `prompts/methods.md`: technical lookup (layout, media, bugs, publishing, sourcing).
 - `starter/`: working plumbing (basket with WhatsApp/marketplace checkout, catalogue, product page, quote form,
@@ -39,7 +43,8 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 
 ## Writing kit rules
 - Keep the kit short. Design comes from each builder's own references, never from the kit: no design examples, layout
-  advice, font lists or style rules.
+  advice, font lists or style rules. The one exception is `refs/library.md`, the user's own saved sites, which
+  builders weigh like any other reference.
 - A new lesson fixes the rule it belongs to and deletes any rule it contradicts.
 
 ## Don't use these skills for website builds
