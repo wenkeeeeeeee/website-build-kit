@@ -15,7 +15,8 @@ builder's references and ideas, adapted to the client.
    least 40px.
 
 ## Also
-- **Aim:** something rarely seen, in every variant and every section. Never a usual website.
+- **Aim:** something rarely seen, in every variant and every section, through its layout and motion. Never a usual
+  website. Below the hero, every section and page reaches the approved hero's standard.
 - **Motion:** creative, smooth and interactive. It runs smoothly both ways on scroll and never blocks the page. A
   corporate tone comes only from the user's own words; then it stays calm and precise, never playful, in the hero and
   below it, and is still rarely seen.

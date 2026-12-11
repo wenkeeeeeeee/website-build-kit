@@ -152,9 +152,15 @@ and what each supporting one gave. Blended hero: the references you went through
 what each reference gave and what is new. Crafted hero: the 5-6 ideas and which you built, the thread sentence and
 route or why you left it out, and each level reference and what it set.
 
-## Rest phase (about 55 minutes)
+## Rest phase (about 80 minutes)
 The approved hero stays as it is, apart from the user's changes above. Everything below it, and the pages this
-business really needs:
+business really needs.
+
+**Your hero is the standard.** The user approved the hero and won't review the rest, so the rest must reach its level
+on its own. Before anything else, write 3-4 lines for yourself on what makes your hero special: how it stages the
+client's material, its scale, its motion, its finish, how much text it carries. Every section and every page below
+meets that bar and feels like the same world carried on, not the hero's object repeated in every section.
+
 - **Reference hero (V1-V2):** starts from section references found the way the hero's were, then you brainstorm each
   section's layout and motion around its reference (step 5, part 2): keep the reference's layout where it serves,
   reshape it or invent your own where that serves the section better. Hand-overs come from a hand-over reference. No
@@ -168,7 +174,8 @@ business really needs:
   beautiful (step 5, part 1).
 
 ### 1. References for the rest (about 15 minutes)
-1. List the sections and pages this business needs, and what each must show or do.
+1. List the sections and pages this business needs, in the order its customer would want them: for each, what the
+   customer needs at that point and what the client's material can show there.
 2. Start with your lead or level references: scroll their whole home pages and open their inner pages. Then the award pool
    in `{{PROJECT}}/references/awards/` and the library (`{{KIT}}/refs/library.md`) again, then design-craft lists: `aw:3d`, `aw:webgl`, `aw:experimental`,
    `aw:transitions`, `aw:scrolling`, `aw:animation`, and Codrops demos. Not sites from the client's own industry: they
@@ -176,12 +183,13 @@ business really needs:
 3. Study them moving: `node {{PROJECT}}/tools/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
    takes a frame every half screen while the page is still scrolling, so you see how each section enters and how it
    hands over to the next, not just where it rests.
-4. Pick one reference for each section, and for a reference or blended hero or a corporate tone one more for how
-   sections hand over to each other.
+4. Note which references could serve each section and what each would give (a layout, a way of staging media, a
+   motion), and for a reference or blended hero or a corporate tone one more for how sections hand over to each other.
+   References feed your ideas; they don't each dictate a section.
    Add one line to `{{PROJECT}}/references/claims.md`:
    `V{{N}} rest | <section>: <url> | <section>: <url> | ... | hand-over: <url, or "none">`. A site another variant
    already claimed is off-limits.
-5. **Brainstorm the layout and motion together (about 15 minutes).** Crafted hero: the references set the level;
+5. **Brainstorm the layout and motion together (about 30 minutes).** Crafted hero: the references set the level;
    the layout, scrolling animation and interaction through the rest of the site are yours to invent. Reference hero:
    start from each section's reference and make it yours. Blended hero: grow each section out of its reference into
    something new for this business. Interaction is an offer, never a gate: scrolling alone shows
@@ -197,14 +205,17 @@ business really needs:
       margin: each layout gives it its own space, so it never covers text. The visitor may use it at one or two
       stations, never has to. It is best when it collects what the visitor chose on the way and hands that to the
       contact or brief form.
-   2. **Then each section (every variant).** Write its layout and how it moves as the visitor scrolls, designed as one
-      idea with the thread's station (if you run one) or growing out of its reference (reference or blended hero), and built from the
-      client's own material, its photos and video first. The scroll should feel like part of the client's world:
+   2. **Then each section (every variant).** Write 2-3 layout ideas that suit this business and what its customer
+      needs there, each with how it moves as the visitor scrolls, designed as one idea with the thread's station (if
+      you run one) or growing out of its references (reference or blended hero), and built from the client's own
+      material, its photos and video first. Pick the one that fits this business best and would stand beside your
+      hero, not the safest. The scroll should feel like part of the client's world:
       - Most sections move with the scroll alone. Two or three offer something to do (drag, hover, tap, scrub), each
         optional and working by touch.
       - The hero's world can come back as a stage once or twice, where it fits.
       - Show a few chosen items, not every item as rows, tables or logo grids; a full list belongs on an inner page.
-      - Neighbouring sections never share a layout, and scale and background change between them.
+      - Neighbouring sections never share a layout. Decide how each hands over to the next in a way that suits your
+        hero and this business.
       - Photos show whole at their own ratio, never cropped into thin strips.
    3. **Corporate tone: calmer, still your own.** When the user's own words ask for a corporate tone, still
       brainstorm each section's layout, motion and interaction as in part 2, but make all of it calm, smooth and clean:
@@ -218,20 +229,21 @@ of its reference. Reference hero: where the idea keeps the reference's layout, a
 scale, motion), and the hand-overs follow the hand-over reference. Blended hero: each section is crafted from its
 reference, and the hand-overs follow the hand-over reference. A thread, if you run one, travels its route ("Travelling thread" in
 `{{KIT}}/prompts/methods.md`), for a corporate tone as calmly as the hand-over reference. No section simply stops where the next
-one starts. The whole site keeps the hero's type, colours and feel.
+one starts. Every section and page reaches your hero's standard and keeps its type, colours and feel.
 
 The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, product page, quote form) is in
 `{{PROJECT}}/variants/_shared/starter`: copy the parts you need into your site, keep them working, redesign everything
 visible. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
 
-### 3. Look at it beside the references
-`node {{PROJECT}}/tools/contact-sheet.cjs <your home page> <your section references> --moving --out {{VARIANT}}/ref/rest`
-and look at `all.jpg`, then run your home page again with `--moving --phone --out {{VARIANT}}/ref/rest-phone` (its own folder, so
+### 3. Look at it beside your hero
+`node {{PROJECT}}/tools/contact-sheet.cjs <every page> --moving --out {{VARIANT}}/ref/rest`
+and look at `all.jpg`, then run them again with `--moving --phone --out {{VARIANT}}/ref/rest-phone` (its own folder, so
 it doesn't overwrite `all.jpg`). These frames are the screen while
-scrolling, the only place pinned sections show right (full-page shots show them wrong). Fix any section that lost its
-step 5 idea or drifted from its reference, reads like a template, shares its neighbour's layout, sits still where its
-reference moves, or hides anything until the visitor acts; and, with a thread, where it drops out, shrinks to a
-marker, misses its station, passes over text or looks forced. Then
+scrolling, the only place pinned sections show right (full-page shots show them wrong). Hold every section and page
+against your hero: would it stand beside it? Fix any that falls below it, lost its step 5 idea, reads like a
+template, shares its neighbour's layout, sits still where its reference moves, or hides anything until the visitor
+acts; and, with a thread, where it drops out, shrinks to a marker, misses its station, passes over text or looks
+forced. Then
 `node {{PROJECT}}/tools/check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
 looks wrong.
 

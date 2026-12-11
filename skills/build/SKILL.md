@@ -49,11 +49,12 @@ You are the lead: you research, send the builders, show the user their work and 
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes".
 
-5. **Build the rest.** Send the approved variants' briefs again with `Phase: rest` and the user's changes. When the
-   user supplies generated images, pass them to the builder that asked.
+5. **Build the rest.** Send the approved variants' briefs again with `Phase: rest` and the user's changes. The user
+   doesn't review the rest: the approved hero is its standard. When the user supplies generated images, pass them to
+   the builder that asked.
 
-6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone) yourself. Send a builder back,
-   naming the section, if one reads like a template, shares its neighbour's layout, lists every item as rows or logo
+6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone, every page) yourself. Send a
+   builder back, naming the section or page, if one falls below its approved hero's standard, reads like a template, shares its neighbour's layout, lists every item as rows or logo
    grids, or hides anything until the visitor turns, drags or taps; a V1-V2 section that drifted from its reference;
    a V3-V5 thread that shrank to a marker or feels forced (a thread is optional; leaving it out is fine). Check the variants don't all feel alike. Then
    `node tools/check-pages.cjs <every page> --phone --out check`. Look at the shots and fix anything broken
