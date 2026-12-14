@@ -8,7 +8,9 @@
 // <listing> is a full URL or a shortcut:
 //   aw:<category or tag>   https://www.awwwards.com/websites/<slug>/   (e.g. aw:events, aw:sites_of_the_day, aw:scrolling)
 //   aw?<words>             https://www.awwwards.com/websites/?text=<words>
-//   21st:<section>         https://21st.dev/community/components/s/<section>   (e.g. 21st:hero, 21st:background)
+//   21st:<section>         https://21st.dev/community/components/s/<section>   (e.g. 21st:hero, 21st:gallery, 21st:timeline)
+//   21st?<words>           https://21st.dev/community/components?q=<words>     (e.g. 21st?sticky+scroll)
+// 21st.dev sections: open https://21st.dev/community/components and read the category list.
 // Category and tag slugs: open https://www.awwwards.com/websites/ and read the Category and Tag filters.
 // @pages walks the listing's numbered pages: aw:sites_of_the_month@all, aw:sites_of_the_day@10 (default: 1 page).
 //
@@ -49,6 +51,7 @@ const expand = (s) => {
   if (/^https?:\/\//.test(s)) return s;
   if (s.startsWith('aw:')) return `https://www.awwwards.com/websites/${s.slice(3).replace(/^\/|\/$/g, '')}/`;
   if (s.startsWith('aw?')) return `https://www.awwwards.com/websites/?text=${encodeURIComponent(s.slice(3))}`;
+  if (s.startsWith('21st?')) return `https://21st.dev/community/components?q=${encodeURIComponent(s.slice(5).replace(/\+/g, ' '))}`;
   if (s.startsWith('21st:')) return `https://21st.dev/community/components/s/${s.slice(5)}`;
   return s;
 };

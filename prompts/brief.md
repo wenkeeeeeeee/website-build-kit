@@ -161,11 +161,11 @@ on its own. Before anything else, write 3-4 lines for yourself on what makes you
 client's material, its scale, its motion, its finish, how much text it carries. Every section and every page below
 meets that bar and feels like the same world carried on, not the hero's object repeated in every section.
 
-- **Reference hero (V1-V2):** starts from section references found the way the hero's were, then you brainstorm each
+- **Reference hero (V1-V2):** starts from a reference found for each section (step 1), then you brainstorm each
   section's layout and motion around its reference (step 5, part 2): keep the reference's layout where it serves,
   reshape it or invent your own where that serves the section better. Hand-overs come from a hand-over reference. No
   travelling thread (skip part 1), and interaction only where it helps.
-- **Blended hero (V3-V4):** starts from section references found the way the hero's were, then you craft each section
+- **Blended hero (V3-V4):** starts from a reference found for each section (step 1), then you craft each section
   out of its reference (step 5, part 2): take what makes it work and make something new from it for this business,
   further from the reference than V1-V2 go. Hand-overs come from a hand-over reference.
 - **Crafted hero (V5):** your own layout, motion and interaction (step 5). References set the level of craft and
@@ -176,13 +176,26 @@ meets that bar and feels like the same world carried on, not the hero's object r
 ### 1. References for the rest (about 15 minutes)
 1. List the sections and pages this business needs, in the order its customer would want them: for each, what the
    customer needs at that point and what the client's material can show there.
-2. Start with your lead or level references: scroll their whole home pages and open their inner pages. Then the award pool
-   in `{{PROJECT}}/references/awards/` and the library (`{{KIT}}/refs/library.md`) again, then design-craft lists: `aw:3d`, `aw:webgl`, `aw:experimental`,
-   `aw:transitions`, `aw:scrolling`, `aw:animation`, and Codrops demos. Not sites from the client's own industry: they
-   pull you back to its usual pages. 21st.dev only for a component's code.
+2. **Find references section by section,** never by taking one site's home page as yours: a site picked for its hero
+   rarely has the sections this business needs below it. For each section, look for how the best sites handle that
+   kind of content (for listings, how they show a set of items; for a team, how they show people). Look in the award
+   pool in `{{PROJECT}}/references/awards/` and the library (`{{KIT}}/refs/library.md`), inner pages included, then
+   design-craft lists (`aw:3d`, `aw:webgl`, `aw:experimental`, `aw:transitions`, `aw:scrolling`, `aw:animation`),
+   Codrops demos and 21st.dev's section categories:
+   ```
+   node {{PROJECT}}/tools/find-refs.cjs 21st:gallery 21st:carousel 21st?sticky+scroll --out {{VARIANT}}/ref/browse
+   ```
+   Categories include `features`, `gallery`, `carousel`, `testimonials`, `team`, `timeline`, `stat`, `cta`, `footer`,
+   `faq`, `comparison`, `pricing-section`, `clients`, `map`, `marquee`, `image`, `video`, `text`, `grid`,
+   `scroll-area`, `background`, `shader`, `globe` and `cursor` (all at https://21st.dev/community/components).
+   `21st?<words>` searches it: motion words ("scroll", "sticky", "horizontal", "parallax", "stack", "reveal") find more
+   than business words. A 21st.dev section must be as modern and creative as the award sites (many are plain SaaS
+   templates). Your hero's references can serve a section too, where that section of theirs fits. Not sites from the
+   client's own industry: they pull you back to its usual pages.
 3. Study them moving: `node {{PROJECT}}/tools/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
    takes a frame every half screen while the page is still scrolling, so you see how each section enters and how it
-   hands over to the next, not just where it rests.
+   hands over to the next, not just where it rests. For a 21st.dev component, run `hero-frames.cjs --motion`
+   on its demo full screen: the address behind the Preview button on its page (`cdn.21st.dev/...html`).
 4. Note which references could serve each section and what each would give (a layout, a way of staging media, a
    motion), and for a reference or blended hero or a corporate tone one more for how sections hand over to each other.
    References feed your ideas; they don't each dictate a section.
