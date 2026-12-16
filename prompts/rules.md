@@ -15,11 +15,13 @@ builder's references and ideas, adapted to the client.
    least 40px.
 
 ## Also
-- **Aim:** something rarely seen, in every variant and every section, through its layout and motion. Never a usual
-  website. Below the hero, every section and page reaches the approved hero's standard.
-- **Motion:** creative, smooth and interactive. It runs smoothly both ways on scroll and never blocks the page. A
-  corporate tone comes only from the user's own words; then it stays calm and precise, never playful, in the hero and
-  below it, and is still rarely seen.
+- **Fit, then aim:** first, the hero shows what the customer buys or gets, in a way a buyer in this trade would see as
+  meant for them; a prop or process the customer doesn't buy never leads it. Within that, something rarely seen, in
+  every variant and every section, through its layout and motion. Never a usual website. Below the hero, every section and page reaches the approved hero's standard.
+- **Motion:** creative, smooth and interactive. It runs smoothly both ways on scroll and never blocks the page.
+- **Tone level:** research sets it from the category (professional, luxury or open); the user's words override it
+  either way. Professional stays calm and precise, luxury unhurried and rich, both never playful (no games, jokes or
+  role-play), in the hero and below it, and still rarely seen.
 - **Heroes (usual build):** V1 and V2 each build theirs from the one reference that fits this business best (a different one each),
   adapted closely: its layout, proportions, type scale, staging and motion carry over. V3 and V4 blend: they go
   through references the same way, then craft a new hero for this business from what makes those references work,
@@ -31,11 +33,14 @@ builder's references and ideas, adapted to the client.
   home page. V1-V2 grow
   each section out of its reference, with no travelling thread; V3-V4 craft each section out of its reference into
   something new; V5 invents its own, with references setting the level of craft and motion. V3-V5 run a travelling
-  thread only when it makes the site more beautiful, never forced (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference's images, logo, words or code.
+  thread only when it makes the site more beautiful, never forced (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference site's images, logo, words or code; 21st.dev components are shared to be used, so port their
+  code. Build every component or effect from its real source (its code, or its frames stepped through), never from
+  memory or a still.
 - **Colour, optional (any variant):** `prompts/office/colour.md` is a palette move (a mood pair of one colour family
   plus one strong accent from the other side of the wheel). Read it and decide for yourself: use it when the client's
   products, brand or design fit it well, and skip it otherwise. Nobody assigns it.
-- **Generated media needs the user.** Don't generate images or video yourself. One hero (V3) proposes 1-2
+- **Generated media needs the user.** Don't generate images or video yourself. When research rates the material thin
+  or unusable, the lead sends the user its image prompts before any hero is built. One hero (V3) proposes 1-2
   generated objects or scenes (what it shows, where it goes, a ready prompt, a rough mock-up); every hero works
   without them. The user makes simple images in a free tool (for example Gemini); a paid generator (for example
   Higgsfield) costs credits and only runs with the user's approval. Generated media is never passed off as the client's work,

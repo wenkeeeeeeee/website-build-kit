@@ -21,22 +21,41 @@ while sharp, cut-outs where the edge is clean (`tools/cutout.py`), short clips c
 Then list it in `docs/FACTS.md` under **Material**: each file with its path, size, orientation (portrait or landscape)
 and what it shows, and one honest line on what the material is good for and what it lacks.
 
+Then rate it for a hero, at the top of **Material**: `Hero material: strong | thin | unusable`, with one line why.
+Strong: at least one sharp, well-lit photo or clip that shows what the customer buys at full screen. Thin: only small,
+dark, cluttered or phone-quality shots of it. Unusable: none at all. If it is thin or unusable, write 2-4 ready image
+prompts under **Image prompts** for what is missing: what the customer buys or gets, shown as it really is (the
+client's own product, place or result, never invented people), each with where it would go. The lead sends them to the
+user before any hero is built.
+
 ## 3. The tones
+First the **tone level**, from the category, written as `Tone level: professional | luxury | open` with one line why:
+- **professional** for businesses people trust with money, health or safety, or buy from as a company: property,
+  auctions, law, finance, insurance, health and clinics, B2B, contractors, engineering, logistics, schools.
+- **luxury** for premium goods and homes: perfume, jewellery, watches, fashion houses, premium property and hotels.
+- **open** for everything else (food, cafes, events, retail, entertainment, creative work): the category's own
+  atmosphere leads, playful where the business is fun.
+The user's words in the lead always win over it, in either direction.
+
 Most businesses can honestly be shown in more than one tone. Work out which tones this business's customers would
 believe, from what it sells, its price level, who buys and how it already presents itself. Never pick one that would
 misrepresent it. Write up to five different tones, each in 3-5 words of this business's own character (not a generic
 label), and give one to each of variants 1-5. If fewer tones honestly fit, variants may share a tone; the user's notes
-in the lead always win. Never write "corporate", "professional" or "calm" as a tone, and add no don'ts of your own:
-a corporate tone comes only from the user's words.
+in the lead always win. Every tone stays inside the tone level: a professional business gets five professional tones,
+never a playful one. Add no don'ts of your own.
 
 ## 4. The seeds
-Under **Seeds** in `docs/FACTS.md`, list 8-10 concrete things from the client's world that a builder could start an
-idea from: its materials, tools, signature products, places, rituals, how the work gets done, what it is known for.
-Things, one line each, never ideas or designs.
+Under **Seeds** in `docs/FACTS.md`, list concrete things from the client's world that a builder could start an idea
+from, in two lists, one line each, never ideas or designs:
+- **What the customer buys or gets** (4-6): its products, services, the result the customer ends up with, the places
+  they experience it. Only these can lead a hero.
+- **Props and process** (3-5): tools, materials, rituals, how the work gets done. They support a hero or a section,
+  never lead it, unless the customer buys them.
 
 Add them to `docs/FACTS.md`:
 ```
 ## Tones
+Tone level: <professional | luxury | open>: <why, one line>
 V1: <tone, 3-5 words>
 V2: <tone, 3-5 words>
 V3: <tone, 3-5 words>

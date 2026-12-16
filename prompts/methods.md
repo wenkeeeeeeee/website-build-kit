@@ -59,6 +59,12 @@ WebsiteProjects/<Client>/
 | Menu leaves the page scrolling | Lock scroll while open (stop Lenis too); close on link, Esc and resize |
 | Browser-default controls | Build dropdowns, dates and steppers in the site's design; hide number spinners |
 | No preview when shared | `og:title`, `og:description`, a 1200x630 `og:image` (`og-images.cjs`), full `https://` once live |
+| Haze, grey or washed-out media | No `filter`, `backdrop-filter`, blur, fog or tinted layer on or over a photo or video; grade the file itself (`content/`) |
+| Laggy film | Never blur or filter over playing video; animate `transform` and `opacity` only |
+| Gap or jump on Android | Pinned stages use `100vh` or a JS-measured height, never `100svh` |
+| Clipped g, p, y in titles | Mask wrappers on text get `padding-bottom: 0.15em` (and a matching negative margin), never a tight `overflow: hidden` |
+| Heads cut off, words over faces | Set `object-position` so the people in a photo keep their whole head in every crop, desktop and phone; text never sits over a face |
+| Dark corners on rounded sections | The page background behind a rounded section matches the section it sits on, not the body colour |
 
 ## Agents and browsers
 - Parallel agents each run their own headless browser (`find-refs.cjs`, `hero-frames.cjs`, `check-pages.cjs`). The

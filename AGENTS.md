@@ -16,8 +16,9 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
   object or scene from the client's world, with references setting only the level of finish. Every variant claims
   what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each
   section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. A travelling thread
-  is optional (V3-V5, only where it makes the site more beautiful). Interaction is always optional. The aim is something rarely seen; a corporate tone (only from
-  the user's words) keeps it calm, never playful.
+  is optional (V3-V5, only where it makes the site more beautiful). Interaction is always optional. The aim is fit first (the hero shows what the customer
+  buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
+  user's words override it): professional and luxury stay calm, never playful.
 - `skills/showcase/SKILL.md` and `prompts/showcase/`: **Showcase** (formerly WV, and "wv" still starts it), a
   separate flow. It builds four crafted show-off sites made to stop a scroll, for a real business or for a made-up
   brand in a new business line every round (`world.md` invents the brand, `brief.md` builds it, `social.md` holds what

@@ -9,8 +9,9 @@ variants at the same time: stay in your own folder. **Phase: {{hero | rest}}. He
 blended (V3-V4) | crafted (V5)}}.**
 
 Your job is a site the owner approves on sight: modern, creative, and the best way to show what this business offers.
-**Aim for something rarely seen**, from the first screen to the footer: never a usual website, and never safe because
-nobody asked for more. A **reference hero** is built from the one Awwwards or 21st.dev hero that shows this business best, adapted closely. A
+**Fit comes first:** the hero shows what this business's customer buys or gets, in a way a buyer in this trade would
+see and think "this is for me". Within that, **aim for something rarely seen**, from the first screen to the footer:
+never a usual website, and never safe because nobody asked for more. A **reference hero** is built from the one Awwwards or 21st.dev hero that shows this business best, adapted closely. A
 **blended hero** starts from references too, but instead of rebuilding one, you take what makes them work (a layout,
 a way of staging media, a motion, an interaction, a component) and craft something new from it for this business. A
 **crafted hero** is your own object or scene from the client's world, with references setting only the level of
@@ -21,10 +22,14 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
 - Facts and material: `{{PROJECT}}/docs/FACTS.md` (read all of it) and the files in `{{PROJECT}}/content/`.
 - Your tone: {{the V{{N}} line from "Tones" in FACTS.md}}.
 - What the user said before: {{from FACTS.md, in full and word for word, or "none"}}.
-- Changes from the user: {{their words for a repeat round or the rest phase; otherwise "none"}}.
+- Changes from the user: {{their words for a repeat round or the rest phase; otherwise "none"}}. If they ask for a
+  redo, first write two lines for yourself: what went wrong against the user's words, and what you will change in
+  references or approach. Then use new references, never the ones that failed.
 - Hero ideas already used: {{this client's earlier rounds and the user's rejections, or "none"}}. The other
   variants' ideas are in `{{PROJECT}}/references/claims.md`. Never repeat either.
-- Seeds: the "Seeds" list in FACTS.md, things from the client's world to start your ideas from.
+- Tone level: {{professional | luxury | open, from FACTS.md, or the user's words where they differ}}.
+- Seeds: the "Seeds" lists in FACTS.md. A hero's subject comes from "What the customer buys or gets"; "Props and
+  process" only support it.
 
 ## Hero phase (about 45 minutes)
 
@@ -33,9 +38,10 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
    people, places, logo), in what orientation and quality. You can only build what this material can carry.
 2. **Write the customer line:** in one sentence, what a customer must understand and feel within 5 seconds of landing.
 
-**Corporate tone** only when the user's own words above ask for it (never a guess of yours, the lead's or research's),
-either hero: you still brainstorm and build your own idea as below; only the feel changes. Not playful: calm, smooth,
-precise motion, and an interaction that shows the business rather than a game. Calm is still rarely seen.
+**Professional or luxury tone level,** either hero: you still brainstorm and build your own idea as below; only the
+feel changes. Never playful: no games, jokes or role-play. Professional: calm, smooth, precise motion, and an
+interaction that shows the business rather than play. Luxury: unhurried motion, generous space, rich material and
+light, as the category's best present themselves. Both are still rarely seen.
 
 The awards: Awwwards' award winners (Sites of the Year, Sites of the Month, every Honors category, Sites of the Day)
 are saved as numbered sheets in `{{PROJECT}}/references/awards/` (if that folder is missing, run
@@ -92,8 +98,9 @@ business out of what makes your references work.
    business doesn't have: when it has no single natural object, its photos, footage, places, process or wordmark can
    carry the hero.
 5. **Cut and pick.** Drop any that is a reference rebuilt with new photos (that is V1-V2's job), a photo and a
-   headline in a new arrangement, or a hero idea already used (above, and in `{{PROJECT}}/references/claims.md`). Pick
-   the one that shows this business best and is most rarely seen. Claim it:
+   headline in a new arrangement, a hero idea already used (above, and in `{{PROJECT}}/references/claims.md`), or one
+   that doesn't show what the customer buys or gets. Ask of each: would a buyer in this trade see this and think it's
+   for them? Drop any that fails. Of the rest, pick the most rarely seen. Claim it:
    `V{{N}} | <the idea in one line> | <the reference(s) it grew from and what each gave>`. Read the file again: if a
    line above yours took the same reference, layout or idea, pick again.
 6. **Build (about 20 minutes).** Your own composition, grown from the references and finished to their level: their
@@ -105,13 +112,14 @@ business out of what makes your references work.
    not a copy. Fix what falls short.
 
 ### 2c. Crafted hero (V5, about 40 minutes)
-1. **Ideas.** Start from the seeds. Write 5-6 hero objects or scenes from the client's world: its materials, tools,
-   workplace, signature product, awards, places. Never force a product or object the business doesn't have: a scene,
+1. **Ideas.** Start from the seeds. Write 5-6 hero objects or scenes from what the customer buys or gets: its
+   products, services, results and places, with its props and process only in support. Never force a product or object the business doesn't have: a scene,
    a place, a process or its own footage can be the subject. For each, one line: what the visitor sees, how it moves on its own, what
    they may do with it, and what they understand about the business within 5 seconds.
 2. **Cut and pick.** Drop any that is a photo and a headline in a new arrangement, or that repeats a hero idea already
-   used (above, and in `{{PROJECT}}/references/claims.md`). Pick the most creative one that still plainly reads as this
-   business. Differ in kind from the lines above yours: if one is already an object the visitor handles (turns, drags,
+   used (above, and in `{{PROJECT}}/references/claims.md`), or that is led by a prop or a process the customer doesn't
+   buy. Ask of each: would a buyer in this trade see this and think it's for them? Drop any that fails. Of the rest,
+   pick the most creative. Differ in kind from the lines above yours: if one is already an object the visitor handles (turns, drags,
    folds), make yours a different kind of experience. Claim it:
    `V{{N}} | <the idea in one line> | <its kind of experience>`. Read the file again: if a line above yours is the
    same idea or close to it, you pick again, not them.
@@ -137,6 +145,10 @@ business out of what makes your references work.
   material copied into `site/assets/`. Everything visible is the client's: their photos, words and brand.
 - Libraries are in `{{PROJECT}}/tools/node_modules` (GSAP with all plugins, Lenis, three.js, ogl). Copy what you use
   into `site/js/vendor/`. 21st.dev components are React: port the part you need to plain JS.
+- **Build any component or effect from its real source,** never from memory or a still: a 21st.dev component from its
+  code and its full-screen demo (the address behind its Preview button), a site's effect from its frames stepped
+  through (`hero-frames.cjs --motion` or `--video`). Before coding a motion, write its timed steps: what moves, when,
+  how far, how fast. Then compare yours beside it with `hero-frames.cjs`.
 - Skills: `impeccable` or `frontend-design` for polish once your direction is set. Don't use skills that hand out
   ready-made directions or generate design images (taste-skill and its variants, imagegen, image-to-code, brandkit).
 - **V3 only: propose 1-2 generated objects or scenes** that would lift the hero beyond the client's photos, each with a ready
@@ -197,7 +209,8 @@ meets that bar and feels like the same world carried on, not the hero's object r
    hands over to the next, not just where it rests. For a 21st.dev component, run `hero-frames.cjs --motion`
    on its demo full screen: the address behind the Preview button on its page (`cdn.21st.dev/...html`).
 4. Note which references could serve each section and what each would give (a layout, a way of staging media, a
-   motion), and for a reference or blended hero or a corporate tone one more for how sections hand over to each other.
+   motion), and for a reference or blended hero or a professional or luxury tone level one more for how sections hand
+   over to each other.
    References feed your ideas; they don't each dictate a section.
    Add one line to `{{PROJECT}}/references/claims.md`:
    `V{{N}} rest | <section>: <url> | <section>: <url> | ... | hand-over: <url, or "none">`. A site another variant
@@ -230,8 +243,8 @@ meets that bar and feels like the same world carried on, not the hero's object r
       - Neighbouring sections never share a layout. Decide how each hands over to the next in a way that suits your
         hero and this business.
       - Photos show whole at their own ratio, never cropped into thin strips.
-   3. **Corporate tone: calmer, still your own.** When the user's own words ask for a corporate tone, still
-      brainstorm each section's layout, motion and interaction as in part 2, but make all of it calm, smooth and clean:
+   3. **Professional or luxury tone level: calmer, still your own.** Still brainstorm each section's layout, motion
+      and interaction as in part 2, but make all of it calm, smooth and clean (luxury: unhurried and rich):
       calm reveals, gentle movement in the photos, precise transitions between sections (from the hand-over reference),
       and interactions that show information rather than play. A thread, if you run one, travels its route calmly and
       precisely, never playfully.
@@ -241,7 +254,7 @@ Build each section from your step 5 idea, filled with the client's material and 
 of its reference. Reference hero: where the idea keeps the reference's layout, adapt it closely (proportions, type
 scale, motion), and the hand-overs follow the hand-over reference. Blended hero: each section is crafted from its
 reference, and the hand-overs follow the hand-over reference. A thread, if you run one, travels its route ("Travelling thread" in
-`{{KIT}}/prompts/methods.md`), for a corporate tone as calmly as the hand-over reference. No section simply stops where the next
+`{{KIT}}/prompts/methods.md`), for a professional or luxury tone level as calmly as the hand-over reference. No section simply stops where the next
 one starts. Every section and page reaches your hero's standard and keeps its type, colours and feel.
 
 The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, product page, quote form) is in

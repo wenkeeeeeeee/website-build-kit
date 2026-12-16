@@ -24,14 +24,18 @@ You are the lead: you research, send the builders, show the user their work and 
      `references/claims.md` and copy the starter (step 3), then run only the phases the notes ask for. Publishing is
      a commit and push to the same repo.
 
-2. **Research (about 10 minutes):** run `KIT/prompts/research.md`. It writes `docs/FACTS.md` (facts, material, tones,
-   seeds) and prepares `content/`.
+2. **Research (about 10 minutes):** run `KIT/prompts/research.md`. It writes `docs/FACTS.md` (facts, material and its
+   hero rating, tone level, tones, seeds) and prepares `content/`.
+   **If the hero material is thin or unusable,** send the user the image prompts from FACTS.md (what each shows and
+   where it goes) before any builder starts, and wait for the images or "go without". Put the images in `content/`
+   and add them to the Material list. If you were given a FRONT_DESK thread, also send it a message starting
+   `MATERIAL` with the same.
 
 3. **Heroes.** Send every builder in one message, so they run at the same time:
    - All five use `KIT/prompts/brief.md`, each with its own tone from FACTS.md, `Phase: hero`, and under "Hero ideas
      already used" this client's earlier rounds and what the user rejected.
    - V1-V2: `Hero: reference`. V3-V4: `Hero: blended`. V5: `Hero: crafted`.
-   - Fill the brief with the user's words only. Never add tone words, a corporate label or don'ts of your own: the
+   - Fill the brief with the user's words and FACTS.md's tone level. Never add tone words or don'ts of your own: the
      brief already carries the aim.
    Folders `variants/01-<name>` to `05-<name>` (short names, changeable later). Before any Higgsfield spend, ask the
    user. While they work, copy `KIT/starter`
@@ -44,10 +48,12 @@ You are the lead: you research, send the builders, show the user their work and 
    reference links and what each gave, and the local link. For V3, also its 1-2 generated proposals (each mock-up as
    an image, with its ready prompt) for the user to decide whether to spend on. Before you
    show them, hold each hero against the user's words in FACTS.md: if one goes against them (a feel, a rejected idea,
-   a client who would not be proud of it, a playful hero for a corporate tone), say so beside it. Send a blended or crafted hero
+   a client who would not be proud of it, a playful hero for a professional or luxury tone level, a hero led by a prop
+   the customer doesn't buy), say so beside it. Send a blended or crafted hero
    back if its first screen reads as a usual website (a photo and a headline, or a headline block). If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
-   same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes".
+   same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
+   will change, and picks new references. Its report starts with those two lines; pass them on with the new hero.
 
 5. **Build the rest.** Send the approved variants' briefs again with `Phase: rest` and the user's changes. The user
    doesn't review the rest: the approved hero is its standard. When the user supplies generated images, pass them to
@@ -67,7 +73,8 @@ You are the lead: you research, send the builders, show the user their work and 
    If the user wants it kept local (or has no GitHub or Vercel login), make only the hub page and send the local links.
 
 After that the user sends tweaks in this thread: pass each to the builder brief of that variant (`Phase: rest`, the
-user's words in "Changes"), or fix small things yourself.
+user's words in "Changes"; for a redo the builder starts with its two lines and new references, as in step 4), or fix
+small things yourself.
 
 Keep updates short. No gates, long plans, TDD, reports or worktrees: skip the unlazy skill and the superpowers
 planning, TDD, verification and worktree skills.

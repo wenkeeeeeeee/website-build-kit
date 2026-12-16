@@ -28,7 +28,9 @@ Start a build in any thread with:
    the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
    finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
    winners. A travelling thread (the hero object carried through the page) is optional, used only where it makes the
-   site more beautiful. A corporate tone stays calm and precise.
+   site more beautiful. Research sets a tone level from the category
+   (professional, luxury or open; your words override it): professional and luxury stay calm, never playful. Thin photos
+   get image prompts sent to you before any hero is built.
 3. **Review:** each hero is shown beside its lead, source or level references. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
