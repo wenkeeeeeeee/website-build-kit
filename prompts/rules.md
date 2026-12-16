@@ -8,20 +8,22 @@ builder's references and ideas, adapted to the client.
 2. **It sells.** Within seconds a visitor knows what the business is (a blended or crafted hero's subject and wordmark can say it,
    with one short line: no headline block needed) and has one clear action (WhatsApp, book, buy, call) that stays in
    reach on a phone, in the header if nowhere else. Every link, number and button works.
-3. **The client's real material leads.** Their own photos, videos, products, people and places, prepared properly:
-   cropped clean, one grade across the site, sharp, cut out only where the edge is clean. Anything added (3D, stock,
-   shaders, illustration) must look as good as a good photo, or leave it out.
+3. **The client's real material leads.** Their own photos, videos, products, people and places, shown as delivered:
+   cropped clean and sharp, cut out only where the edge is clean, never graded, tinted, dimmed or changed in exposure.
+   Never model the client's product in code: its photos show it. Anything added (a 3D scene, a drawn world, stock,
+   shaders, illustration, generated media) must be as finished as the best award sites of its kind, or leave it out.
 4. **Works on a phone.** No sideways scroll, nothing broken, overlapping or hidden under the header. Tap targets at
    least 40px.
 
 ## Also
 - **Fit, then aim:** first, the hero shows what the customer buys or gets, in a way a buyer in this trade would see as
-  meant for them; a prop or process the customer doesn't buy never leads it. Within that, something rarely seen, in
+  meant for them; a prop or process leads only when it plainly stands for what the customer buys (a key for a home, a
+  crew pass for an events crew). Within that, something rarely seen, in
   every variant and every section, through its layout and motion. Never a usual website. Below the hero, every section and page reaches the approved hero's standard.
 - **Motion:** creative, smooth and interactive. It runs smoothly both ways on scroll and never blocks the page.
 - **Tone level:** research sets it from the category (professional, luxury or open); the user's words override it
-  either way. Professional stays calm and precise, luxury unhurried and rich, both never playful (no games, jokes or
-  role-play), in the hero and below it, and still rarely seen.
+  either way. Professional stays calm and precise, luxury unhurried and rich, both never jokey, in the hero and below it,
+  and still rarely seen. A game, toy, metaphor or something the visitor does is welcome in any tone when it shows what the customer buys or how the business works and passes the buyer test; at professional or luxury it stays calm and precise.
 - **Heroes (usual build):** V1 and V2 each build theirs from the one reference that fits this business best (a different one each),
   adapted closely: its layout, proportions, type scale, staging and motion carry over. V3 and V4 blend: they go
   through references the same way, then craft a new hero for this business from what makes those references work,
@@ -40,8 +42,12 @@ builder's references and ideas, adapted to the client.
   plus one strong accent from the other side of the wheel). Read it and decide for yourself: use it when the client's
   products, brand or design fit it well, and skip it otherwise. Nobody assigns it.
 - **Generated media needs the user.** Don't generate images or video yourself. When research rates the material thin
-  or unusable, the lead sends the user its image prompts before any hero is built. One hero (V3) proposes 1-2
-  generated objects or scenes (what it shows, where it goes, a ready prompt, a rough mock-up); every hero works
-  without them. The user makes simple images in a free tool (for example Gemini); a paid generator (for example
-  Higgsfield) costs credits and only runs with the user's approval. Generated media is never passed off as the client's work,
-  product, people or place.
+  or unusable, the lead sends the user its image prompts before any hero is built. Any variant may build its hero or a
+  section around generated media (a scroll film, a time-lapse, a before image, a mascot, footage inside the wordmark):
+  it builds a working stand-in from the client's material and writes the ready prompts (image and clip); the user
+  makes the ones they like in a free tool (for example Gemini or Flow) and the builder swaps them in. A paid generator
+  (for example Higgsfield) costs credits and only runs with the user's approval. Generated media is labelled
+  "Illustration" and never passed off as the client's work, product, people or place.
+- **Sound and live touches, optional.** Sound only where the business is about sound or atmosphere (a venue, music,
+  film): off until the visitor turns it on, with a clear toggle, free-licence audio only. Live touches (open now,
+  today's date, moon phase, Hijri month) are real, worked out in the browser, never invented.

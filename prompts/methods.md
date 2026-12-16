@@ -28,9 +28,10 @@ WebsiteProjects/<Client>/
   screen and give looping film a pause button (`film-control.js`).
 - **Scroll-scrubbed video:** `frames.py` cuts 100-150 webp frames (desktop and phone sets); `scrub.js` draws them on a
   sticky canvas. One continuous shot with slow, one-direction camera motion.
-- **3D:** a real model (the client's file, a licensed model, or image-to-3D from the client's photo, cleaned up), lit
+- **3D:** never the client's product modelled in code; its photos show it. For scenes, mascots and objects that
+  aren't the product: a real model (a licensed model, the client's own 3D file, or image-to-3D from a generated image, cleaned up), lit
   by an HDRI (`RGBELoader`) or `RoomEnvironment`, soft contact shadow, tone mapping, sRGB output. Compress with
-  `npx gltf-transform optimize`. Render it beside the product photo: if it looks worse, use the photo. Sources: Sketchfab
+  `npx gltf-transform optimize`. Compare it beside the best award sites of its kind: if it looks worse, leave it out. Sources: Sketchfab
   (CC), Poly Haven, ambientCG; Tripo or Meshy free tiers for image-to-3D.
 - **Any WebGL:** load `gl-guard.js` first, a still behind the canvas for missing WebGL and reduced motion, pause off
   screen, one canvas per page where you can.
@@ -41,6 +42,11 @@ WebsiteProjects/<Client>/
   shape or role at each station. Measure again on resize. On a phone use fewer stations; with reduced motion the pieces
   sit at their stations without travelling. Each layout gives the thread its own space at its station, so it stays
   full size and never crosses text: check both in the `--moving` frames, desktop and `--phone`.
+- **Generated film** (when the user supplies it): `frames.py` turns a clip into scroll frames; `film.py stitch` joins
+  clips. Encode with a keyframe every second (`-g` at the frame rate) so seeking stays smooth.
+- **Sound** (optional): one `<audio>` that starts muted, a visible sound toggle, pause off screen, free-licence audio.
+- **Live touches:** work them out in the browser (`Date`, `Intl.DateTimeFormat('en-u-ca-islamic')` for the Hijri month,
+  moon phase from the date); never call an API that needs a key.
 - **Weight:** about 1-3.5 MB of images and under 4 MB of video on a home page. Over that, lazy-load before cutting
   quality.
 
@@ -59,10 +65,10 @@ WebsiteProjects/<Client>/
 | Menu leaves the page scrolling | Lock scroll while open (stop Lenis too); close on link, Esc and resize |
 | Browser-default controls | Build dropdowns, dates and steppers in the site's design; hide number spinners |
 | No preview when shared | `og:title`, `og:description`, a 1200x630 `og:image` (`og-images.cjs`), full `https://` once live |
-| Haze, grey or washed-out media | No `filter`, `backdrop-filter`, blur, fog or tinted layer on or over a photo or video; grade the file itself (`content/`) |
+| Haze, grey or washed-out media | No `filter`, `backdrop-filter`, blur, fog or tinted layer on or over a photo or video; show the file as delivered |
 | Laggy film | Never blur or filter over playing video; animate `transform` and `opacity` only |
-| Gap or jump on Android | Pinned stages use `100vh` or a JS-measured height, never `100svh` |
-| Clipped g, p, y in titles | Mask wrappers on text get `padding-bottom: 0.15em` (and a matching negative margin), never a tight `overflow: hidden` |
+| Gap or jump on Android | Pinned stages use `100lvh` (with a `100vh` fallback), never `100svh`; captions at the bottom sit above the browser bar |
+| Clipped g, p, y in titles | Mask wrappers on text get `padding-bottom: 0.25em` (0.3em at line-height 0.9 or under, with a matching negative margin), never a tight `overflow: hidden` |
 | Heads cut off, words over faces | Set `object-position` so the people in a photo keep their whole head in every crop, desktop and phone; text never sits over a face |
 | Dark corners on rounded sections | The page background behind a rounded section matches the section it sits on, not the body colour |
 

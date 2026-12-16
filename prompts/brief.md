@@ -29,9 +29,9 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
   variants' ideas are in `{{PROJECT}}/references/claims.md`. Never repeat either.
 - Tone level: {{professional | luxury | open, from FACTS.md, or the user's words where they differ}}.
 - Seeds: the "Seeds" lists in FACTS.md. A hero's subject comes from "What the customer buys or gets"; "Props and
-  process" only support it.
+  process" only support it, unless one plainly stands for what is bought.
 
-## Hero phase (about 45 minutes)
+## Hero phase (about 45 minutes; up to 65 for a 3D scene or drawn world)
 
 ### 1. Know the client (about 5 minutes)
 1. **Know your material.** Read the Material list in FACTS.md: what the client really has (photos, videos, products,
@@ -39,7 +39,8 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
 2. **Write the customer line:** in one sentence, what a customer must understand and feel within 5 seconds of landing.
 
 **Professional or luxury tone level,** either hero: you still brainstorm and build your own idea as below; only the
-feel changes. Never playful: no games, jokes or role-play. Professional: calm, smooth, precise motion, and an
+feel changes. Never jokey; a game, toy or metaphor is fine when it shows what the customer buys or how the business
+works and passes the buyer test, kept calm and precise. Professional: calm, smooth, precise motion, and an
 interaction that shows the business rather than play. Luxury: unhurried motion, generous space, rich material and
 light, as the category's best present themselves. Both are still rarely seen.
 
@@ -103,7 +104,7 @@ business out of what makes your references work.
    for them? Drop any that fails. Of the rest, pick the most rarely seen. Claim it:
    `V{{N}} | <the idea in one line> | <the reference(s) it grew from and what each gave>`. Read the file again: if a
    line above yours took the same reference, layout or idea, pick again.
-6. **Build (about 20 minutes).** Your own composition, grown from the references and finished to their level: their
+6. **Build (about 20 minutes; up to 40 for a 3D scene or drawn world).** Your own composition, grown from the references and finished to their level: their
    care for layout, type, staging and motion, with the client's material and the client's name or wordmark. It reads
    as this business within 5 seconds, plays on its own, and any interaction is an offer.
 7. **Look at it beside its references:**
@@ -117,8 +118,8 @@ business out of what makes your references work.
    a place, a process or its own footage can be the subject. For each, one line: what the visitor sees, how it moves on its own, what
    they may do with it, and what they understand about the business within 5 seconds.
 2. **Cut and pick.** Drop any that is a photo and a headline in a new arrangement, or that repeats a hero idea already
-   used (above, and in `{{PROJECT}}/references/claims.md`), or that is led by a prop or a process the customer doesn't
-   buy. Ask of each: would a buyer in this trade see this and think it's for them? Drop any that fails. Of the rest,
+   used (above, and in `{{PROJECT}}/references/claims.md`), or that is led by a prop or a process that doesn't
+   plainly stand for what the customer buys. Ask of each: would a buyer in this trade see this and think it's for them? Drop any that fails. Of the rest,
    pick the most creative. Differ in kind from the lines above yours: if one is already an object the visitor handles (turns, drags,
    folds), make yours a different kind of experience. Claim it:
    `V{{N}} | <the idea in one line> | <its kind of experience>`. Read the file again: if a line above yours is the
@@ -130,11 +131,12 @@ business out of what makes your references work.
 4. **A thread, only if it fits.** Ask whether your hero's object or scene travelling through the page (rest phase,
    step 5) would make this site more beautiful, or feel forced. Choose it only when it adds to the look; otherwise
    leave it out. If you choose it, write its sentence and route now, so the hero is built to travel.
-5. **Build (about 20 minutes).** One strong subject, with the client's name or wordmark built into it rather than set
+5. **Build (about 20 minutes; up to 40 for a 3D scene or drawn world).** One strong subject, with the client's name or wordmark built into it rather than set
    beside it, and a load-in. It plays on its own and reads without being touched; the cursor or a drag (with a touch
    version) adds to it, but is never needed to see the business. The object and the wordmark say what
    the business is, with at most one short line beside them; the action sits in the header. No headline block. Use
-   the client's photos or renders as textures; a 3D product built in code only if it looks as good as a photo.
+   the client's photos or renders as textures, never the client's product modelled in code. A 3D scene or drawn world is
+   judged against the best award sites of its kind, not against a photo.
 6. **Look at it beside the level:**
    `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <your level references> --motion --out {{VARIANT}}/ref`. Is
    yours as finished and alive as they are, in its own layout? Does it read as this business within 5 seconds? Fix
@@ -151,14 +153,15 @@ business out of what makes your references work.
   how far, how fast. Then compare yours beside it with `hero-frames.cjs`.
 - Skills: `impeccable` or `frontend-design` for polish once your direction is set. Don't use skills that hand out
   ready-made directions or generate design images (taste-skill and its variants, imagegen, image-to-code, brandkit).
-- **V3 only: propose 1-2 generated objects or scenes** that would lift the hero beyond the client's photos, each with a ready
-  prompt and a rough mock-up (built in code or from the client's photos, saved as `{{VARIANT}}/ref/proposal-<n>.jpg`).
-  Don't generate them yourself: the lead shows them to the user, who decides whether to spend (rules.md). Your hero
-  works without them.
+- **Generated media, any variant, optional:** if a scroll film, a time-lapse, a before image, a mascot or footage
+  inside the wordmark would lift your hero beyond the client's photos, build it on a working stand-in from the client's
+  material and write the ready prompts (image and clip, what each shows and where it goes), with a rough mock-up saved
+  as `{{VARIANT}}/ref/proposal-<n>.jpg`. Don't generate them yourself: the lead shows them to the user, who makes the
+  ones they like (rules.md). Your hero works without them.
 - No console errors; it works at phone width.
 
-**Report** (under 150 words): the hero URL; the customer line; the `hero-*.jpg` and `motion-*.jpg` paths; V3: your 1-2
-generated proposals (what, where, the ready prompt, the mock-up path). Reference hero: the three candidates,
+**Report** (under 150 words): the hero URL; the customer line; the `hero-*.jpg` and `motion-*.jpg` paths; any generated
+media you planned (what, where, the ready prompts, the mock-up path). Reference hero: the three candidates,
 the lead (URL, and the award list it came from, or why nothing in the pool fit), what you changed from it and why,
 and what each supporting one gave. Blended hero: the references you went through, the 4-5 ideas and which you built,
 what each reference gave and what is new. Crafted hero: the 5-6 ideas and which you built, the thread sentence and
@@ -242,7 +245,8 @@ meets that bar and feels like the same world carried on, not the hero's object r
       - Show a few chosen items, not every item as rows, tables or logo grids; a full list belongs on an inner page.
       - Neighbouring sections never share a layout. Decide how each hands over to the next in a way that suits your
         hero and this business.
-      - Photos show whole at their own ratio, never cropped into thin strips.
+      - Every photo is seen whole at its own ratio at least once; strips or slices only as a motion that ends in the
+        whole photo.
    3. **Professional or luxury tone level: calmer, still your own.** Still brainstorm each section's layout, motion
       and interaction as in part 2, but make all of it calm, smooth and clean (luxury: unhurried and rich):
       calm reveals, gentle movement in the photos, precise transitions between sections (from the hand-over reference),

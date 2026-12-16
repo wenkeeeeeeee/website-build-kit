@@ -16,7 +16,7 @@ Maps, marketplaces, reviews; "Sourcing" in `methods.md` has the tricks). Write, 
   or paraphrase it: a trimmed quote can turn "more professional" into "playful". Or "none".
 
 ## 2. The material (`content/`)
-Download every usable photo and video (yt-dlp for reels). Prepare the best of it: crop clean, one grade, upscale only
+Download every usable photo and video (yt-dlp for reels). Prepare the best of it: crop clean (never grade, tint or change exposure), upscale only
 while sharp, cut-outs where the edge is clean (`tools/cutout.py`), short clips cut from long ones (`tools/film.py`).
 Then list it in `docs/FACTS.md` under **Material**: each file with its path, size, orientation (portrait or landscape)
 and what it shows, and one honest line on what the material is good for and what it lacks.
@@ -50,7 +50,7 @@ from, in two lists, one line each, never ideas or designs:
 - **What the customer buys or gets** (4-6): its products, services, the result the customer ends up with, the places
   they experience it. Only these can lead a hero.
 - **Props and process** (3-5): tools, materials, rituals, how the work gets done. They support a hero or a section,
-  never lead it, unless the customer buys them.
+  never lead it, unless one plainly stands for what is bought (a key for a home).
 
 Add them to `docs/FACTS.md`:
 ```

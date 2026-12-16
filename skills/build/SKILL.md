@@ -45,11 +45,11 @@ You are the lead: you research, send the builders, show the user their work and 
 
 4. **Show the user the heroes, then wait.** Per variant: its `hero-*.jpg` sheet as an image (the hero beside its
    lead reference, a blended hero beside the references it grew from, or a crafted hero beside its level references) and its motion sheet, the idea in one line, the
-   reference links and what each gave, and the local link. For V3, also its 1-2 generated proposals (each mock-up as
+   reference links and what each gave, and the local link. Any generated media a builder planned, also its proposals (each mock-up as
    an image, with its ready prompt) for the user to decide whether to spend on. Before you
    show them, hold each hero against the user's words in FACTS.md: if one goes against them (a feel, a rejected idea,
-   a client who would not be proud of it, a playful hero for a professional or luxury tone level, a hero led by a prop
-   the customer doesn't buy), say so beside it. Send a blended or crafted hero
+   a client who would not be proud of it, a loud or jokey hero for a professional or luxury tone level, a hero led by a
+   prop that doesn't stand for what the customer buys), say so beside it. Send a blended or crafted hero
    back if its first screen reads as a usual website (a photo and a headline, or a headline block). If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
