@@ -14,6 +14,23 @@ Maps, marketplaces, reviews; "Sourcing" in `methods.md` has the tricks). Write, 
 - What the user said before about this client: every message, in full and word for word (from `LEAD.md`, earlier
   rounds' notes and the thread), each with which variant it was about, and what was rejected and why. Never shorten
   or paraphrase it: a trimmed quote can turn "more professional" into "playful". Or "none".
+- **Client's brief:** anything the client itself asked for (a brief, a deck, concepts, messages in the chat, sites it
+  named as references, words like "push", "surprise us", "3D", "cinematic"), word for word, with where it came from.
+  Or "none".
+- **Client references:** every site, video or image the lead's References field or the client named, with what was
+  said about each. Or "none".
+- **Site type**, with one line why (it sets the pages and the main action, never the look):
+  - **Shop:** many products with prices. Catalogue, product pages, basket to WhatsApp or the marketplace.
+  - **Booking:** people come in person (restaurants, cafes, clinics, salons, hotels, venues). Booking or finding a
+    branch is one tap away.
+  - **Services:** expertise or project work (contractors, consultants, emcees, B2B suppliers). The work, the process,
+    proof, then one clear enquiry or quote form.
+  - **Brand:** premium or heritage goods the client wants told as a story; the shop comes after the story.
+  - **Company:** a group, holding company or institution that sells no product on the site. Main action: an enquiry
+    or "partner with us". The pages it really has, such as about and leadership, portfolio or businesses,
+    governance, sustainability or Shariah, reports and news, careers, contact.
+- **Scale:** `standard`, or `flagship` when the client or user asks for 3D, immersive or cinematic work, or calls the
+  site a flagship.
 
 ## 2. The material (`content/`)
 Download every usable photo and video (yt-dlp for reels). Prepare the best of it: crop clean (never grade, tint or change exposure), upscale only
@@ -24,9 +41,10 @@ and what it shows, and one honest line on what the material is good for and what
 Then rate it for a hero, at the top of **Material**: `Hero material: strong | thin | unusable`, with one line why.
 Strong: at least one sharp, well-lit photo or clip that shows what the customer buys at full screen. Thin: only small,
 dark, cluttered or phone-quality shots of it. Unusable: none at all. If it is thin or unusable, write 2-4 ready image
-prompts under **Image prompts** for what is missing: what the customer buys or gets, shown as it really is (the
-client's own product, place or result, never invented people), each with where it would go. The lead sends them to the
-user before any hero is built.
+prompts under **Image prompts** for plain shots of what is missing: what the customer buys or gets, shown as it really
+is (the client's own product, place or result, never invented people), each with where it would go. Never scenes,
+films or concepts: those are each builder's storyboard, written after its idea is picked. The lead sends these to the
+user; the builders don't wait for them.
 
 ## 3. The tones
 First the **tone level**, from the category, written as `Tone level: professional | luxury | open` with one line why:
@@ -35,14 +53,18 @@ First the **tone level**, from the category, written as `Tone level: professiona
 - **luxury** for premium goods and homes: perfume, jewellery, watches, fashion houses, premium property and hotels.
 - **open** for everything else (food, cafes, events, retail, entertainment, creative work): the category's own
   atmosphere leads, playful where the business is fun.
-The user's words in the lead always win over it, in either direction.
+The user's and the client's words always win over it, in either direction. When they ask for different feels or
+propose concepts at different levels (an institutional one, a luxury one, an ambitious one), each variant takes the
+level of its own feel or concept; otherwise every variant takes the client's level.
 
 Most businesses can honestly be shown in more than one tone. Work out which tones this business's customers would
 believe, from what it sells, its price level, who buys and how it already presents itself. Never pick one that would
 misrepresent it. Write up to five different tones, each in 3-5 words of this business's own character (not a generic
 label), and give one to each of variants 1-5. If fewer tones honestly fit, variants may share a tone; the user's notes
-in the lead always win. Every tone stays inside the tone level: a professional business gets five professional tones,
-never a playful one. Add no don'ts of your own.
+in the lead always win. When the client proposed concepts, give each concept at least one variant (V1-V2 for a concept
+with a model site it names, V3-V5 for one that asks for invention, 3D or immersion) and write the concept on its line.
+Each tone stays inside its variant's level: a professional variant never gets a playful tone. Add no don'ts of your
+own.
 
 ## 4. The seeds
 Under **Seeds** in `docs/FACTS.md`, list concrete things from the client's world that a builder could start an idea
@@ -56,7 +78,7 @@ Add them to `docs/FACTS.md`:
 ```
 ## Tones
 Tone level: <professional | luxury | open>: <why, one line>
-V1: <tone, 3-5 words>
+V1: <tone, 3-5 words> (<level, if not the client's>) <concept, if the client proposed one>
 V2: <tone, 3-5 words>
 V3: <tone, 3-5 words>
 V4: <tone, 3-5 words>

@@ -45,7 +45,7 @@ const checks = [
         : ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium'];
     return { ok: spots.some((p) => fs.existsSync(p)) };
   }, `${install('winget install Google.Chrome', 'brew install --cask google-chrome', 'see https://www.google.com/chrome')}`
-    + ' (optional: the checkers can also use Playwright\'s Chromium)'],
+    + ' (needed when the material has video: Playwright\'s Chromium cannot play MP4 and reports false video errors)'],
   ['Git', () => {
     const r = run('git', ['--version']);
     return { ok: r.ok, info: r.ok ? first(r.out) : '' };

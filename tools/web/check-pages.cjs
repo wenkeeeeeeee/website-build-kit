@@ -6,7 +6,8 @@
 // For every page and size it saves a screenshot and reports:
 //   - console errors and failed requests (404s)
 //   - sections taller than one screen below the sticky header (main > section, header-level panels, footer)
-//   - a footer that does not reach the bottom of the window when scrolled to the end (white strip above it)
+//   - blank page (no element, only the body showing) around the footer when scrolled to the end; a coloured band
+//     or section above a short footer is fine
 //   - horizontal overflow, naming the elements that stick out furthest
 //   - words colliding with a button or link on the first screen
 //   - header links that wrap onto a second row (desktop sizes)
@@ -199,12 +200,26 @@ if (!urls.length) {
             .sort((a, b) => b.r.right - a.r.right).slice(0, 5).map(({ e, r }) => `${tagName(e)} (right edge ${Math.round(r.right + scrollX)}px)`);
         }
         scrollTo(0, document.documentElement.scrollHeight);
+        // The footer's place on screen at the end, and the page's own background, for the blank-strip check below.
         const f = document.querySelector('footer');
-        const gap = f ? Math.round(f.getBoundingClientRect().top) : null;
-        return { tall, collisions, small, tags, footerTopAtEnd: gap, overflowPx, wide, navWraps, videos, brokenImages, loaded, h1Font };
+        const fr = f ? f.getBoundingClientRect() : null;
+        const bgOf = (e) => getComputedStyle(e).backgroundColor;
+        const bg = [document.body, document.documentElement].map(bgOf).find((c) => !/rgba\(.*, 0\)|transparent/.test(c)) || 'rgb(255, 255, 255)';
+        const endView = fr ? { top: fr.top, bottom: fr.bottom, bg: bg.match(/\d+/g).slice(0, 3).map(Number) } : null;
+        return { tall, collisions, small, tags, endView, overflowPx, wide, navWraps, videos, brokenImages, loaded, h1Font };
       }, { hdr: header, w, isPhone });
       await page.waitForTimeout(300);
-      const footerGap = report.footerTopAtEnd > 0 && report.footerTopAtEnd < h ? report.footerTopAtEnd : 0;
+      // A white strip: rows of nothing but the page's own background next to the footer at the end of the page (any
+      // below it; a quarter screen or more above it). A coloured band or a section with content above it is fine.
+      let footerGap = 0;
+      if (report.endView && pngjs) {
+        const { width, height, data } = pngjs.PNG.sync.read(await page.screenshot());
+        const k = height / h, [br, bgc, bb] = report.endView.bg;
+        const plain = (y) => { for (let x = 2; x < width; x += 6) { const i = (y * width + x) * 4; if (Math.abs(data[i] - br) + Math.abs(data[i + 1] - bgc) + Math.abs(data[i + 2] - bb) > 12) return false; } return true; };
+        const run = (from, to) => { let best = 0, cur = 0; for (let y = Math.max(0, Math.round(from * k)); y < Math.min(height, Math.round(to * k)); y += 2) { cur = plain(y) ? cur + 2 : 0; best = Math.max(best, cur); } return Math.round(best / k); };
+        const above = run(0, report.endView.top), below = run(report.endView.bottom + 1, h);
+        footerGap = below >= 4 ? below : above >= h / 4 ? above : 0;
+      }
       const videoIssues = report.videos.filter((v) => v.error !== null || (v.autoplay && v.paused && v.onScreen)).map((v) =>
         v.error !== null
           ? `video ${v.src} failed (error ${v.error}${v.error === 4 && !realChrome ? ': this Chromium cannot play MP4, check in Chrome' : ''})`
@@ -215,7 +230,7 @@ if (!urls.length) {
         ...(isPhone ? [] : report.tall.map((t) => `taller than one screen: ${t}`)),
         ...report.collisions.slice(0, 5).map((c) => `collision on the first screen: ${c}`),
         ...(report.small.length ? [`${report.small.length} tap target(s) under 40px tall, e.g. ${report.small.slice(0, 3).join(' | ')}`] : []),
-        ...(footerGap ? [`page shows ${footerGap}px above the footer when scrolled to the end (white strip?)`] : []),
+        ...(footerGap ? [`${footerGap}px of blank page around the footer when scrolled to the end (white strip)`] : []),
         ...(report.overflowPx > 1 ? [`horizontal overflow: page is ${report.overflowPx}px wider than the window` + (report.wide.length ? `; sticking out: ${report.wide.join(', ')}` : '')] : []),
         ...[...new Set(report.navWraps)].slice(0, 3).map((n) => `header nav wraps: ${n}`),
         ...videoIssues,

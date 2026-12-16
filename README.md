@@ -29,9 +29,11 @@ Start a build in any thread with:
    finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
    winners. A travelling thread (the hero object carried through the page) is optional, used only where it makes the
    site more beautiful. Research sets a tone level from the category
-   (professional, luxury or open; your words override it): professional and luxury stay calm, never jokey; games, toys and metaphors only when they show the business. Any
-   variant may plan generated media (a scroll film, a time-lapse), with ready prompts for you to make. Thin photos
-   get image prompts sent to you before any hero is built.
+   (professional, luxury or open; your and the client's words override it, per variant when the client's concepts
+   differ): professional and luxury are never jokey, and bold when the client asks to push; games, toys and metaphors
+   only when they show the business. References and concepts the client names come first, each concept in its own
+   variant. Any variant may plan generated media (a scroll film, a time-lapse) once its idea is picked, as a
+   storyboard of ready prompts for you to make. Thin photos get image prompts sent to you while the heroes start.
 3. **Review:** each hero is shown beside its lead, source or level references. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 

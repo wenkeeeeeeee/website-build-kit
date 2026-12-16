@@ -9,17 +9,21 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 
 ## Where things are
 - `skills/build/SKILL.md`: the run order, from lead to live site.
-- `prompts/research.md`: facts, material and tones (about 10 minutes).
+- `prompts/research.md`: facts, the client's brief and references, site type, scale, material and tones (about 10
+  minutes).
 - `prompts/brief.md`: the builder brief for all five variants. V1 and V2 each build a hero from the Awwwards or
-  21st.dev hero that fits this business best (award winners first), adapted closely. V3-V4 blend: they go through
+  21st.dev hero that fits this business best (client references first, then award winners), adapted closely. V3-V4 blend: they go through
   references the same way, then craft a new hero for this business from what makes them work. V5 brainstorms a hero
   object or scene from the client's world, with references setting only the level of finish. Every variant claims
   what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each
   section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. A travelling thread
   is optional (V3-V5, only where it makes the site more beautiful). Interaction is always optional. The aim is fit first (the hero shows what the customer
   buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
-  user's words override it): professional and luxury stay calm, never jokey. Games,
-  toys and metaphors only when they show the business. Any variant may plan generated media (the user makes it).
+  user's and client's words override it, per variant when the client's concepts differ): professional stays precise
+  and luxury unhurried, both never jokey, and bold when the client asks to push. Concepts the client proposes each
+  get a variant. Games, toys and metaphors only when they show the business. Any variant may plan generated media
+  once its idea is picked, as a storyboard (the user makes it). Flagship scale (3D, immersive, cinematic) gives more
+  time.
 - `skills/showcase/SKILL.md` and `prompts/showcase/`: **Showcase** (formerly WV, and "wv" still starts it), a
   separate flow. It builds four crafted show-off sites made to stop a scroll, for a real business or for a made-up
   brand in a new business line every round (`world.md` invents the brand, `brief.md` builds it, `social.md` holds what

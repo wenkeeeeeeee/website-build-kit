@@ -10,7 +10,7 @@ blended (V3-V4) | crafted (V5)}}.**
 
 Your job is a site the owner approves on sight: modern, creative, and the best way to show what this business offers.
 **Fit comes first:** the hero shows what this business's customer buys or gets, in a way a buyer in this trade would
-see and think "this is for me". Within that, **aim for something rarely seen**, from the first screen to the footer:
+see and think "this is for me" (for a company: a partner or investor). Within that, **aim for something rarely seen**, from the first screen to the footer:
 never a usual website, and never safe because nobody asked for more. A **reference hero** is built from the one Awwwards or 21st.dev hero that shows this business best, adapted closely. A
 **blended hero** starts from references too, but instead of rebuilding one, you take what makes them work (a layout,
 a way of staging media, a motion, an interaction, a component) and craft something new from it for this business. A
@@ -22,16 +22,26 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
 - Facts and material: `{{PROJECT}}/docs/FACTS.md` (read all of it) and the files in `{{PROJECT}}/content/`.
 - Your tone: {{the V{{N}} line from "Tones" in FACTS.md}}.
 - What the user said before: {{from FACTS.md, in full and word for word, or "none"}}.
+- The client's brief: {{"Client's brief" from FACTS.md, word for word, or "none"}}. Your concept: {{the concept on your
+  tone line, or "none"}}. When you have one, your hero carries it.
+- Client references: {{from FACTS.md, with what was said about each, or "none"}}. Open these live first, before the
+  award pool, even when they are from the client's own industry; a V1-V2 hero whose concept names one takes it as its
+  lead reference.
+- Site type and scale: {{from FACTS.md}}. The site type sets the pages and the main action, never the look.
 - Changes from the user: {{their words for a repeat round or the rest phase; otherwise "none"}}. If they ask for a
   redo, first write two lines for yourself: what went wrong against the user's words, and what you will change in
   references or approach. Then use new references, never the ones that failed.
 - Hero ideas already used: {{this client's earlier rounds and the user's rejections, or "none"}}. The other
   variants' ideas are in `{{PROJECT}}/references/claims.md`. Never repeat either.
-- Tone level: {{professional | luxury | open, from FACTS.md, or the user's words where they differ}}.
+- Tone level: {{your variant's level from FACTS.md (your tone line, else the client's), or the user's words where they
+  differ}}.
 - Seeds: the "Seeds" lists in FACTS.md. A hero's subject comes from "What the customer buys or gets"; "Props and
   process" only support it, unless one plainly stands for what is bought.
 
-## Hero phase (about 45 minutes; up to 65 for a 3D scene or drawn world)
+## Hero phase (about 45 minutes; up to 65 for a 3D scene or drawn world; up to 2 hours at flagship scale)
+
+At **flagship scale** every step below may take as long as the work needs within that time, and the variant whose
+concept asks for 3D or immersion (V5 if none does) builds a real 3D or WebGL scene.
 
 ### 1. Know the client (about 5 minutes)
 1. **Know your material.** Read the Material list in FACTS.md: what the client really has (photos, videos, products,
@@ -40,13 +50,15 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
 
 **Professional or luxury tone level,** either hero: you still brainstorm and build your own idea as below; only the
 feel changes. Never jokey; a game, toy or metaphor is fine when it shows what the customer buys or how the business
-works and passes the buyer test, kept calm and precise. Professional: calm, smooth, precise motion, and an
-interaction that shows the business rather than play. Luxury: unhurried motion, generous space, rich material and
-light, as the category's best present themselves. Both are still rarely seen.
+works and passes the buyer test, kept precise. Professional: smooth, precise motion, and an interaction that shows
+the business rather than play. Luxury: unhurried motion, generous space, rich material and light, as the category's
+best present themselves. Both are still rarely seen. When the client's brief or the user asks to push, surprise, or
+for 3D, immersive or cinematic work, go as bold and as moving as the best award sites; only jokey stays out.
 
 The awards: Awwwards' award winners (Sites of the Year, Sites of the Month, every Honors category, Sites of the Day)
 are saved as numbered sheets in `{{PROJECT}}/references/awards/` (if that folder is missing, run
-`node {{PROJECT}}/tools/find-refs.cjs awards --out {{PROJECT}}/references/awards`). Look there first.
+`node {{PROJECT}}/tools/find-refs.cjs awards --out {{PROJECT}}/references/awards`). Look there first, after any
+client references.
 The library: `{{KIT}}/refs/library.md` lists sites the user saved for their components, animation and motion, each
 with a note on what stands out. Go through it alongside the award sheets wherever this brief sends you to them. It has
 no priority over them: judge every site on fit, as usual.
@@ -57,7 +69,8 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
 1. **Decide what you're looking for.** Ask what this business really delivers to its customer and what would show
    that best: what the customer gets, where it happens, what it looks and sounds like, how it feels. A site from any
    category can be right if it shows that kind of thing well; the client's own category is only one of them.
-2. **Go through every award sheet and the library** and note every site that could deliver that and suits your material. Only if the
+2. **Open the client references first** (if any): when your concept names one, it is your lead (skip to step 5).
+   Then **go through every award sheet and the library** and note every site that could deliver that and suits your material. Only if the
    pool has too few that fit, look further, as an alternative:
    ```
    node {{PROJECT}}/tools/find-refs.cjs aw:sites_of_the_day@30 aw:<category or tag> aw?<words> 21st:hero --out {{VARIANT}}/ref/browse
@@ -89,7 +102,8 @@ wall or blocks you, stop and tell whoever sent you which site: the user will log
 References lead you to the idea, then you craft. Unlike V1-V2 you don't rebuild one hero: you grow a new one for this
 business out of what makes your references work.
 1. **Decide what you're looking for,** as in 2a step 1: what this business delivers and what would show it best.
-2. **Go through every award sheet and the library,** then further lists if too few fit (2a step 2). Note every site
+2. **Go through the client references (if any), every award sheet and the library,** then further lists if too few
+   fit (2a step 2). Note every site
    whose hero, structure, staging, motion or components could carry this business and suit your material.
 3. **Open 6-8 live** with `hero-frames.cjs --motion`: the opening, the scroll and the hover.
 4. **Ideas.** Write 4-5 hero ideas, each grown from one or two of those references: take what makes them work and turn
@@ -124,8 +138,8 @@ business out of what makes your references work.
    folds), make yours a different kind of experience. Claim it:
    `V{{N}} | <the idea in one line> | <its kind of experience>`. Read the file again: if a line above yours is the
    same idea or close to it, you pick again, not them.
-3. **The level (about 10 minutes).** Find 3-5 heroes that set how finished and alive yours must be: the award sheets
-   and the library first, then `find-refs.cjs aw:3d aw:webgl aw:experimental aw:<category or tag> --out {{VARIANT}}/ref/browse` and
+3. **The level (about 10 minutes).** Find 3-5 heroes that set how finished and alive yours must be: the client references,
+   the award sheets and the library first, then `find-refs.cjs aw:3d aw:webgl aw:experimental aw:<category or tag> --out {{VARIANT}}/ref/browse` and
    Codrops demos (tympanus.net/codrops) for technique. Study them with `hero-frames.cjs --motion`: how they load in,
    how they answer the cursor, how finished their materials and light are. They never set your layout.
 4. **A thread, only if it fits.** Ask whether your hero's object or scene travelling through the page (rest phase,
@@ -153,21 +167,23 @@ business out of what makes your references work.
   how far, how fast. Then compare yours beside it with `hero-frames.cjs`.
 - Skills: `impeccable` or `frontend-design` for polish once your direction is set. Don't use skills that hand out
   ready-made directions or generate design images (taste-skill and its variants, imagegen, image-to-code, brandkit).
-- **Generated media, any variant, optional:** if a scroll film, a time-lapse, a before image, a mascot or footage
-  inside the wordmark would lift your hero beyond the client's photos, build it on a working stand-in from the client's
-  material and write the ready prompts (image and clip, what each shows and where it goes), with a rough mock-up saved
-  as `{{VARIANT}}/ref/proposal-<n>.jpg`. Don't generate them yourself: the lead shows them to the user, who makes the
-  ones they like (rules.md). Your hero works without them.
+- **Generated media, any variant, optional:** once your idea is picked, if a scroll film, a time-lapse, a before
+  image, a mascot or footage inside the wordmark would lift it beyond the client's photos, build it on a working
+  stand-in from the client's material and write its storyboard: the shots in order, each with its ready image or clip
+  prompt, where it goes and how it hands over to the next, with rough mock-ups saved as
+  `{{VARIANT}}/ref/proposal-<n>.jpg`. Don't generate them yourself: the lead shows them to the user, who makes the
+  ones they like (rules.md). Your hero works without them. Plain shots research already asked for may arrive while
+  you work: swap them in.
 - No console errors; it works at phone width.
 
 **Report** (under 150 words): the hero URL; the customer line; the `hero-*.jpg` and `motion-*.jpg` paths; any generated
-media you planned (what, where, the ready prompts, the mock-up path). Reference hero: the three candidates,
+media you planned (the storyboard: shots in order, prompts, mock-up paths). Reference hero: the three candidates,
 the lead (URL, and the award list it came from, or why nothing in the pool fit), what you changed from it and why,
 and what each supporting one gave. Blended hero: the references you went through, the 4-5 ideas and which you built,
 what each reference gave and what is new. Crafted hero: the 5-6 ideas and which you built, the thread sentence and
 route or why you left it out, and each level reference and what it set.
 
-## Rest phase (about 80 minutes)
+## Rest phase (about 80 minutes; up to 3 hours at flagship scale)
 The approved hero stays as it is, apart from the user's changes above. Everything below it, and the pages this
 business really needs.
 
@@ -205,8 +221,8 @@ meets that bar and feels like the same world carried on, not the hero's object r
    `scroll-area`, `background`, `shader`, `globe` and `cursor` (all at https://21st.dev/community/components).
    `21st?<words>` searches it: motion words ("scroll", "sticky", "horizontal", "parallax", "stack", "reveal") find more
    than business words. A 21st.dev section must be as modern and creative as the award sites (many are plain SaaS
-   templates). Your hero's references can serve a section too, where that section of theirs fits. Not sites from the
-   client's own industry: they pull you back to its usual pages.
+   templates). Your hero's references can serve a section too, where that section of theirs fits. Client references
+   come first. Otherwise not sites from the client's own industry: they pull you back to its usual pages.
 3. Study them moving: `node {{PROJECT}}/tools/contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`
    takes a frame every half screen while the page is still scrolling, so you see how each section enters and how it
    hands over to the next, not just where it rests. For a 21st.dev component, run `hero-frames.cjs --motion`
@@ -248,10 +264,11 @@ meets that bar and feels like the same world carried on, not the hero's object r
       - Every photo is seen whole at its own ratio at least once; strips or slices only as a motion that ends in the
         whole photo.
    3. **Professional or luxury tone level: calmer, still your own.** Still brainstorm each section's layout, motion
-      and interaction as in part 2, but make all of it calm, smooth and clean (luxury: unhurried and rich):
+      and interaction as in part 2, but make all of it smooth, precise and clean (luxury: unhurried and rich):
       calm reveals, gentle movement in the photos, precise transitions between sections (from the hand-over reference),
       and interactions that show information rather than play. A thread, if you run one, travels its route calmly and
-      precisely, never playfully.
+      precisely, never playfully. Where the client's brief or the user asks to push, it may be as bold as the hero;
+      only jokey stays out.
 
 ### 2. Build the rest
 Build each section from your step 5 idea, filled with the client's material and words, at the craft and motion level
@@ -262,8 +279,8 @@ reference, and the hand-overs follow the hand-over reference. A thread, if you r
 one starts. Every section and page reaches your hero's standard and keeps its type, colours and feel.
 
 The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, product page, quote form) is in
-`{{PROJECT}}/variants/_shared/starter`: copy the parts you need into your site, keep them working, redesign everything
-visible. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
+`{{PROJECT}}/variants/_shared/starter`: copy only the parts your site type needs (a company usually needs only the
+quote form, as an enquiry), keep them working, redesign everything visible. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
 
 ### 3. Look at it beside your hero
 `node {{PROJECT}}/tools/contact-sheet.cjs <every page> --moving --out {{VARIANT}}/ref/rest`
