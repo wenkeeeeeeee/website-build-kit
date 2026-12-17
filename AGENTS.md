@@ -22,8 +22,8 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
   buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
   user's and client's words override it, per variant when the client's concepts differ): professional stays precise
   and luxury unhurried, both never jokey, and bold when the client asks to push. Concepts the client proposes each
-  get a variant. Games, toys and metaphors only when they show the business. Any variant may plan generated media
-  once its idea is picked, as a storyboard (the user makes it). Flagship scale (3D, immersive, cinematic) gives more
+  get a variant. Games, toys and metaphors only when they show the business. At least one variant each round
+  proposes generated media once its idea is picked, as a storyboard (the user makes it); the others may share it. Flagship scale (3D, immersive, cinematic) gives more
   time.
 - `skills/showcase/SKILL.md` and `prompts/showcase/`: **Showcase** (formerly WV, and "wv" still starts it), a
   separate flow. It builds four crafted show-off sites made to stop a scroll, for a real business or for a made-up

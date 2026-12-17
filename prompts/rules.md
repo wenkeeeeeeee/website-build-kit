@@ -53,8 +53,9 @@ builder's references and ideas, adapted to the client.
   products, brand or design fit it well, and skip it otherwise. Nobody assigns it.
 - **Generated media needs the user.** Don't generate images or video yourself. When research rates the material thin
   or unusable, the lead sends the user its prompts for plain shots of what the customer buys; nobody waits for them.
-  Any variant may build its hero or a section around generated media (a scroll film, a time-lapse, a before image, a
-  mascot, footage inside the wordmark), but only once its idea is picked: it builds a working stand-in from the
+  Every round at least one builder (the lead names it) proposes generated media (a scroll film, a time-lapse, a
+  before image, a mascot, footage inside the wordmark, a generated picture) for its hero or a section; the others may too,
+  and any variant may use what the user made (`content/generated/`). Only once its idea is picked: it builds a working stand-in from the
   client's material and writes a storyboard (the shots in order, each with its image or clip prompt, where it goes
   and how it hands over to the next); the user
   makes the ones they like in a free tool (for example Gemini or Flow) and the builder swaps them in. A paid generator

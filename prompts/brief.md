@@ -35,6 +35,7 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
   variants' ideas are in `{{PROJECT}}/references/claims.md`. Never repeat either.
 - Tone level: {{your variant's level from FACTS.md (your tone line, else the client's), or the user's words where they
   differ}}.
+- Generated media: {{"you propose it" for this round's media proposer, otherwise "shared"}}.
 - Seeds: the "Seeds" lists in FACTS.md. A hero's subject comes from "What the customer buys or gets"; "Props and
   process" only support it, unless one plainly stands for what is bought.
 
@@ -167,9 +168,12 @@ business out of what makes your references work.
   how far, how fast. Then compare yours beside it with `hero-frames.cjs`.
 - Skills: `impeccable` or `frontend-design` for polish once your direction is set. Don't use skills that hand out
   ready-made directions or generate design images (taste-skill and its variants, imagegen, image-to-code, brandkit).
-- **Generated media, any variant, optional:** once your idea is picked, if a scroll film, a time-lapse, a before
-  image, a mascot or footage inside the wordmark would lift it beyond the client's photos, build it on a working
-  stand-in from the client's material and write its storyboard: the shots in order, each with its ready image or clip
+- **Generated media:** a scroll film, a time-lapse, a before image, a mascot, footage inside the wordmark or a
+  generated picture for the hero or a section can lift a site beyond the client's photos. **If your brief says "you
+  propose it", you must propose at least one** (for your hero, a scroll film or any section), grown from your picked
+  idea, never stuck on. Otherwise it is optional, and you may use what another builder's proposal produced: the files
+  the user makes land in `{{PROJECT}}/content/generated/`, named after what each shows. Once your idea is picked,
+  build it on a working stand-in from the client's material and write its storyboard: the shots in order, each with its ready image or clip
   prompt, where it goes and how it hands over to the next, with rough mock-ups saved as
   `{{VARIANT}}/ref/proposal-<n>.jpg`. Don't generate them yourself: the lead shows them to the user, who makes the
   ones they like (rules.md). Your hero works without them. Plain shots research already asked for may arrive while
@@ -194,8 +198,9 @@ Take its system, never its content. Not the usual stack (a header, full-width se
 centred column, a footer listing every page, inner pages opening on a title banner), unless your reference truly is
 that.
 
-**Report** (under 150 words): the hero URL; the customer line; the page system line and its reference; the `hero-*.jpg` and `motion-*.jpg` paths; any generated
-media you planned (the storyboard: shots in order, prompts, mock-up paths). Reference hero: the three candidates,
+**Report** (under 150 words): the hero URL; the customer line; the page system line and its reference; the `hero-*.jpg` and `motion-*.jpg` paths; the generated
+media you propose (required when your brief says "you propose it"; the storyboard: shots in order, prompts, mock-up
+paths). Reference hero: the three candidates,
 the lead (URL, and the award list it came from, or why nothing in the pool fit), what you changed from it and why,
 and what each supporting one gave. Blended hero: the references you went through, the 4-5 ideas and which you built,
 what each reference gave and what is new. Crafted hero: the 5-6 ideas and which you built, the thread sentence and
