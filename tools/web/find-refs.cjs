@@ -3,6 +3,7 @@
 //
 //   node find-refs.cjs <listing>[@pages] [<listing> ...] [--scrolls 5] [--out refs/browse]
 //   node find-refs.cjs awards [--out refs/awards]
+//   node find-refs.cjs deep <n> [--out refs/awards]
 //   node find-refs.cjs live <awwwards site page> [...]
 //
 // <listing> is a full URL or a shortcut:
@@ -18,6 +19,11 @@
 // pages), then the newest 10 pages of Sites of the Day. A site already shown in an earlier list is not shown again.
 // Keep it in one folder per machine: the next run reuses it and only fetches winners added since (seconds, not minutes).
 // For older Sites of the Day: aw:sites_of_the_day@30.
+//
+// `deep <n>` reads the pool in the same folder and, for its first n sites (best first), saves a whole-site sheet of the
+// live home page and one inner page, scrolled while moving (contact-sheet.cjs --moving), in <out>/systems/<site>/, and
+// lists them in <out>/systems/systems.md. These show how each site is put together: its page system, not just its
+// first screen. Sites already done are skipped, so later runs only add new ones.
 //
 // For each listing it scrolls the page, saves numbered sheets of the thumbnails (<name>-1.jpg ..., 24 per sheet) and
 // writes <name>.md: every entry by number with its link. Look at the sheets, pick, then:
@@ -262,17 +268,83 @@ async function awardsPool(browser) {
   fs.writeFileSync(file, JSON.stringify(cache));
 }
 
+async function liveHref(page, u) {
+  await page.goto(expand(u), { waitUntil: 'commit', timeout: 60000 });
+  await page.waitForSelector('a', { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  return page.$$eval('a', (as) => {
+    const a = as.find((x) => /visit (the )?site|view site|live site|open site/i.test(x.textContent));
+    return a ? a.href : '';
+  });
+}
+
+// One inner page of a live site: the first link to another page on the same site, header and nav first.
+async function innerHref(page, home) {
+  await page.goto(home, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForTimeout(4000);
+  return page.evaluate(() => {
+    const here = location.pathname.replace(/\/$/, '');
+    const ok = (a) => {
+      try {
+        const u = new URL(a.href);
+        return u.origin === location.origin && u.pathname.replace(/\/$/, '') !== here && !/\.(jpg|png|pdf|mp4|zip)$/i.test(u.pathname)
+          && !/(login|signup|cart|account|privacy|terms|cookie)/i.test(u.pathname);
+      } catch (e) { return false; }
+    };
+    const a = [...document.querySelectorAll('header a, nav a')].find(ok) || [...document.querySelectorAll('a')].find(ok);
+    return a ? a.href.split('#')[0] : '';
+  });
+}
+
+async function deep(browser, n) {
+  let pool = {};
+  try { pool = JSON.parse(fs.readFileSync(path.join(out, 'pool.json'), 'utf8')); } catch (e) {
+    console.log(`No award pool in ${out}: run \`find-refs.cjs awards --out ${out}\` first.`);
+    return;
+  }
+  const seen = new Set();
+  const picks = [];
+  for (const l of AWARDS) {
+    for (const e of (pool[expand(l.replace(/@(\d+|all)$/, ''))] || {}).entries || []) {
+      if (!seen.has(e.href)) { seen.add(e.href); picks.push(e); }
+    }
+  }
+  const dir = path.join(out, 'systems');
+  fs.mkdirSync(dir, { recursive: true });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  const rows = [];
+  for (const [i, e] of picks.slice(0, n).entries()) {
+    const name = slug(e.href);
+    const meta = path.join(dir, name, 'site.json');
+    let site = null;
+    try { site = JSON.parse(fs.readFileSync(meta, 'utf8')); } catch (err) { /* not done yet */ }
+    if (!site) {
+      try {
+        const home = await liveHref(page, e.href);
+        if (!home) { console.log(`${e.href}: no live link`); continue; }
+        const inner = await innerHref(page, home).catch(() => '');
+        require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'contact-sheet.cjs'), home,
+          ...(inner ? [inner] : []), '--moving', '--out', path.join(dir, name)], { stdio: 'inherit', timeout: 300000 });
+        site = { label: e.label, award: e.href, home, inner };
+        fs.writeFileSync(meta, JSON.stringify(site, null, 1));
+      } catch (err) {
+        console.log(`${e.href}: FAILED ${err.message.split('\n')[0]}`);
+        continue;
+      }
+    }
+    rows.push(`${i + 1}. ${site.label || '(no label)'} | ${site.home} | inner: ${site.inner || 'none found'} | sheets: ${name}/`);
+  }
+  await page.close();
+  fs.writeFileSync(path.join(dir, 'systems.md'), ['# Whole-site sheets of the award pool, best first', '',
+    'Each folder holds a --moving sheet of the home page and one inner page (all.jpg shows both as rows).', '', ...rows].join('\n'));
+  console.log(`${rows.length} sites -> ${path.join(dir, 'systems.md')}`);
+}
+
 async function live(browser, urls) {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   for (const u of urls) {
     try {
-      await page.goto(expand(u), { waitUntil: 'commit', timeout: 60000 });
-      await page.waitForSelector('a', { timeout: 30000 }).catch(() => {});
-      await page.waitForTimeout(2500);
-      const href = await page.$$eval('a', (as) => {
-        const a = as.find((x) => /visit (the )?site|view site|live site|open site/i.test(x.textContent));
-        return a ? a.href : '';
-      });
+      const href = await liveHref(page, u);
       console.log(`${u} -> ${href || 'no live link found: open the page and look'}`);
     } catch (e) {
       console.log(`${u} -> FAILED ${e.message.split('\n')[0]}`);
@@ -291,6 +363,7 @@ async function live(browser, urls) {
   try {
     if (args[0] === 'live') await live(browser, args.slice(1));
     else if (args[0] === 'awards') await awardsPool(browser);
+    else if (args[0] === 'deep') await deep(browser, Math.max(1, parseInt(args[1], 10) || 40));
     else for (const l of args) await browse(browser, l);
   } finally {
     await browser.close();

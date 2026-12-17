@@ -27,8 +27,9 @@ Start a build in any thread with:
    hero for this business from what makes them work (blended). Variant 5 brainstorms 5-6 hero objects or scenes from
    the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
    finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
-   winners. A travelling thread (the hero object carried through the page) is optional, used only where it makes the
-   site more beautiful. Research sets a tone level from the category
+   winners. Each variant also takes its page system (how a visitor moves through the whole site) from one
+   whole-site reference, so no two variants share a structure. A travelling thread (the hero object carried through
+   the page) is optional, used only where it makes the site more beautiful. Research sets a tone level from the category
    (professional, luxury or open; your and the client's words override it, per variant when the client's concepts
    differ): professional and luxury are never jokey, and bold when the client asks to push; games, toys and metaphors
    only when they show the business. References and concepts the client names come first, each concept in its own
@@ -53,7 +54,7 @@ and `prompts/showcase/`.
 | `skills/showcase/SKILL.md` | The showcase flow (`skills/wv` is its older name) |
 | `skills/setup/SKILL.md` | First-time setup: installs the tools, sign-ins, the kit itself and a work folder |
 | `prompts/` | Setup, research, the builder briefs, the rules and the technical methods |
-| `starter/` | Static shop plumbing: basket with WhatsApp/marketplace checkout, catalogue filters, product page, quote form, stores. All business details in `starter/data/` |
+| `starter/` | Static shop plumbing: basket with WhatsApp/marketplace checkout, catalogue filters, product page, quote form, stores. All business details in `starter/data/`. Only `js/` and `data/` are copied; the pages are a demo of the hooks |
 | `tools/web/` | Preview server, reference browser, hero and page checkers, publisher, film, scroll and 3D helpers, cut-outs |
 | `.claude/skills/` | Polish, accessibility and debugging skills, see `THIRD_PARTY.md` |
 

@@ -36,9 +36,13 @@ builder's references and ideas, adapted to the client.
   never a rebuild of one. V5 builds its own object or scene from the client's world; its references set only the
   level of finish. Never force a product or object the business doesn't have. In showcase, every hero is built the
   V5 way. The user's saved sites (`refs/library.md`) are read alongside the award sheets, with no priority.
-- **Below the hero,** every variant brainstorms its own layout and motion (the rest phase of its brief), from
-  references found for each section on its own (award sites, the library, 21st.dev sections), never from one site's
-  home page. V1-V2 grow
+- **Page system:** every variant takes how a visitor moves through the whole site (the structure, what stays fixed,
+  what scrolls, how pages connect) from one whole-site reference, its system and never its content, and claims it so
+  no two variants share one. Never the usual stack (a header, full-width sections one under another in the same
+  centred column, a footer listing every page, inner pages opening on a title banner) unless the reference truly is it.
+- **Below the hero,** inside that system, every variant brainstorms its own layout and motion (the rest phase of its
+  brief), from references found for each part on its own (award sites, the library, 21st.dev's craft and motion
+  categories, never its page-slot ones). V1-V2 grow
   each section out of its reference, with no travelling thread; V3-V4 craft each section out of its reference into
   something new; V5 invents its own, with references setting the level of craft and motion. V3-V5 run a travelling
   thread only when it makes the site more beautiful, never forced (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference site's images, logo, words or code; 21st.dev components are shared to be used, so port their

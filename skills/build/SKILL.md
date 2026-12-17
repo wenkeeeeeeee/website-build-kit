@@ -41,14 +41,15 @@ You are the lead: you research, send the builders, show the user their work and 
    - Fill the brief with the user's and client's words, the client references, and FACTS.md's site type, scale and
      the variant's tone level. Never add tone words or don'ts of your own: the brief already carries the aim.
    Folders `variants/01-<name>` to `05-<name>` (short names, changeable later). Before any Higgsfield spend, ask the
-   user. While they work, copy `KIT/starter`
-   into `variants/_shared/starter` with the client's data (`data/`), for the rest phase.
+   user. While they work, copy the plumbing only, for the rest phase: `KIT/starter/js` and `KIT/starter/data` (with the
+   client's data) and `KIT/tools/web/controls.js` into `variants/_shared/plumbing`. Never copy the starter's pages or
+   CSS: they are a demo of the hooks, and each variant's page system sets its structure.
    If a builder says a site blocked it or asked for a login, tell the user which site and wait: the user logs in for
    you in the browser, then you browse that site for the builder and pass on what it needs.
 
 4. **Show the user the heroes, then wait.** Per variant: its `hero-*.jpg` sheet as an image (the hero beside its
    lead reference, a blended hero beside the references it grew from, or a crafted hero beside its level references) and its motion sheet, the idea in one line, the
-   reference links and what each gave, and the local link. Any generated media a builder planned: its storyboard (the shots in
+   reference links and what each gave, its page system line, and the local link. Any generated media a builder planned: its storyboard (the shots in
    order, each mock-up as an image with its ready prompt) for the user to decide whether to make. Before you
    show them, hold each hero against the user's and client's words in FACTS.md. Send it back once, naming what is
    wrong, if it goes against them (a feel, a rejected idea, a concept it was meant to carry, a client who would not be
@@ -60,7 +61,9 @@ You are the lead: you research, send the builders, show the user their work and 
    same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
    will change, and picks new references. Its report starts with those two lines; pass them on with the new hero.
 
-5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Send the approved variants'
+5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Read the `system` lines in
+   `references/claims.md`: if two variants share a page system, or one is the usual stack, send that builder back to
+   hero phase step 4 before the rest starts. Send the approved variants'
    briefs again with `Phase: rest` and the user's changes. The user
    doesn't review the rest: the approved hero is its standard. When the user supplies generated images, pass them to
    the builder that asked.
@@ -68,13 +71,19 @@ You are the lead: you research, send the builders, show the user their work and 
 6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone, every page) yourself. Send a
    builder back, naming the section or page, if one falls below its approved hero's standard, reads like a template, shares its neighbour's layout, lists every item as rows or logo
    grids, or hides anything until the visitor turns, drags or taps; a V1-V2 section that drifted from its reference;
-   a V3-V5 thread that shrank to a marker or feels forced (a thread is optional; leaving it out is fine). Check the variants don't all feel alike. Then
+   a V3-V5 thread that shrank to a marker or feels forced (a thread is optional; leaving it out is fine). Then put the
+   variants side by side: `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving
+   --out check/body` (`all.jpg`: one row per page) and `node tools/layout-probe.cjs <every variant's home>`. Send a
+   builder back if two variants share a page system, or if one is the usual stack (a header, full-width sections one
+   under another in the same centred column, a footer listing every page, inner pages opening on a title banner).
+   Then
    `node tools/check-pages.cjs <every page> --phone --out check`. Look at the shots and fix anything broken
    (sideways scroll, overlaps, dead links, default browser controls).
 
 7. **Publish.** A hub page linking every variant, then a private GitHub repo and Vercel project with this machine's
    logins ("Publishing" in `KIT/prompts/methods.md`). Don't publish docs, content, tools or `ref/` folders (`export-site.py` leaves them out). Check every
-   page opens, then send the user the live links, the local link and what to confirm with the client. If you were
+   page opens, then send the user the live links, the local link, `check/body/all.jpg` (every variant side by side) and
+   what to confirm with the client. If you were
    given a FRONT_DESK thread, also send it a message starting `LIVE` with the same.
    If the user wants it kept local (or has no GitHub or Vercel login), make only the hub page and send the local links.
 

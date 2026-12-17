@@ -38,7 +38,7 @@ references, and the content is always the client's. The only rules are `{{KIT}}/
 - Seeds: the "Seeds" lists in FACTS.md. A hero's subject comes from "What the customer buys or gets"; "Props and
   process" only support it, unless one plainly stands for what is bought.
 
-## Hero phase (about 45 minutes; up to 65 for a 3D scene or drawn world; up to 2 hours at flagship scale)
+## Hero phase (about 55 minutes with the page system; up to 75 for a 3D scene or drawn world; up to 2 hours at flagship scale)
 
 At **flagship scale** every step below may take as long as the work needs within that time, and the variant whose
 concept asks for 3D or immersion (V5 if none does) builds a real 3D or WebGL scene.
@@ -176,7 +176,25 @@ business out of what makes your references work.
   you work: swap them in.
 - No console errors; it works at phone width.
 
-**Report** (under 150 words): the hero URL; the customer line; the `hero-*.jpg` and `motion-*.jpg` paths; any generated
+### 4. Your page system (about 10 minutes)
+The hero is one screen. The page system is how a visitor moves through the whole site to the contact: the structure,
+what stays fixed, what scrolls, how the pages connect and where the action sits. It is what sets award sites apart
+from templates, so pick it now, from **one whole-site reference**, and let the hero be built for it.
+1. Look at whole sites, not first screens: `{{PROJECT}}/../_awards/systems/systems.md` (the award pool's home and inner
+   pages, scrolled while moving; still filling on a machine's first build), the client references, the library, and
+   your lead or level references (V1-V2: usually your lead's own system).
+2. Study your pick's home and one inner page:
+   `node {{PROJECT}}/tools/contact-sheet.cjs <home> <inner page> --moving --out {{VARIANT}}/ref/system` and measure them:
+   `node {{PROJECT}}/tools/layout-probe.cjs <home> <inner page>` (each section's height, pinning, columns, type size,
+   media share and words).
+3. Write it in one line and claim it in `{{PROJECT}}/references/claims.md`:
+   `V{{N}} system | <url> | <how the visitor moves, what stays fixed, how pages connect>`. Read the file again: if a
+   line above yours has the same system, pick again.
+Take its system, never its content. Not the usual stack (a header, full-width sections one under another in the same
+centred column, a footer listing every page, inner pages opening on a title banner), unless your reference truly is
+that.
+
+**Report** (under 150 words): the hero URL; the customer line; the page system line and its reference; the `hero-*.jpg` and `motion-*.jpg` paths; any generated
 media you planned (the storyboard: shots in order, prompts, mock-up paths). Reference hero: the three candidates,
 the lead (URL, and the award list it came from, or why nothing in the pool fit), what you changed from it and why,
 and what each supporting one gave. Blended hero: the references you went through, the 4-5 ideas and which you built,
@@ -192,6 +210,9 @@ on its own. Before anything else, write 3-4 lines for yourself on what makes you
 client's material, its scale, its motion, its finish, how much text it carries. Every section and every page below
 meets that bar and feels like the same world carried on, not the hero's object repeated in every section.
 
+**Your page system holds it all** (hero phase step 4): every variant builds inside the system it claimed, and every
+section and page takes its place in it. Section references (step 1) fill the system; they never replace it.
+
 - **Reference hero (V1-V2):** starts from a reference found for each section (step 1), then you brainstorm each
   section's layout and motion around its reference (step 5, part 2): keep the reference's layout where it serves,
   reshape it or invent your own where that serves the section better. Hand-overs come from a hand-over reference. No
@@ -199,26 +220,25 @@ meets that bar and feels like the same world carried on, not the hero's object r
 - **Blended hero (V3-V4):** starts from a reference found for each section (step 1), then you craft each section
   out of its reference (step 5, part 2): take what makes it work and make something new from it for this business,
   further from the reference than V1-V2 go. Hand-overs come from a hand-over reference.
-- **Crafted hero (V5):** your own layout, motion and interaction (step 5). References set the level of craft and
-  motion, not the layout.
+- **Crafted hero (V5):** inside your system, your own layout, motion and interaction (step 5). Section references set
+  the level of craft and motion, not the layout.
 - **The travelling thread is never required.** A blended or crafted builder runs one only where it makes the site more
   beautiful (step 5, part 1).
 
 ### 1. References for the rest (about 15 minutes)
-1. List the sections and pages this business needs, in the order its customer would want them: for each, what the
-   customer needs at that point and what the client's material can show there.
-2. **Find references section by section,** never by taking one site's home page as yours: a site picked for its hero
-   rarely has the sections this business needs below it. For each section, look for how the best sites handle that
-   kind of content (for listings, how they show a set of items; for a team, how they show people). Look in the award
+1. List what the customer needs at each point on the way to the contact, and what the client's material can show
+   there. Your page system decides where each need sits and which pages exist, not a list of usual sections.
+2. **Find a reference for each part on its own,** inside your system: your system's reference rarely has every part
+   this business needs. For each part, look for how the best sites handle that kind of content (for listings, how they show a set of items; for a team, how they show people). Look in the award
    pool in `{{PROJECT}}/references/awards/` and the library (`{{KIT}}/refs/library.md`), inner pages included, then
    design-craft lists (`aw:3d`, `aw:webgl`, `aw:experimental`, `aw:transitions`, `aw:scrolling`, `aw:animation`),
-   Codrops demos and 21st.dev's section categories:
+   Codrops demos and 21st.dev's craft and motion categories:
    ```
-   node {{PROJECT}}/tools/find-refs.cjs 21st:gallery 21st:carousel 21st?sticky+scroll --out {{VARIANT}}/ref/browse
+   node {{PROJECT}}/tools/find-refs.cjs 21st:gallery 21st:scroll-area 21st?sticky+scroll --out {{VARIANT}}/ref/browse
    ```
-   Categories include `features`, `gallery`, `carousel`, `testimonials`, `team`, `timeline`, `stat`, `cta`, `footer`,
-   `faq`, `comparison`, `pricing-section`, `clients`, `map`, `marquee`, `image`, `video`, `text`, `grid`,
-   `scroll-area`, `background`, `shader`, `globe` and `cursor` (all at https://21st.dev/community/components).
+   Those are `gallery`, `carousel`, `scroll-area`, `marquee`, `image`, `video`, `text`, `background`, `shader`, `globe`
+   and `cursor` (all at https://21st.dev/community/components), never its page-slot categories (features,
+   testimonials, team, stats, call to action, FAQ, pricing, clients, footer): searching by slot rebuilds a usual page.
    `21st?<words>` searches it: motion words ("scroll", "sticky", "horizontal", "parallax", "stack", "reveal") find more
    than business words. A 21st.dev section must be as modern and creative as the award sites (many are plain SaaS
    templates). Your hero's references can serve a section too, where that section of theirs fits. Client references
@@ -278,23 +298,26 @@ reference, and the hand-overs follow the hand-over reference. A thread, if you r
 `{{KIT}}/prompts/methods.md`), for a professional or luxury tone level as calmly as the hand-over reference. No section simply stops where the next
 one starts. Every section and page reaches your hero's standard and keeps its type, colours and feel.
 
-The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, product page, quote form) is in
-`{{PROJECT}}/variants/_shared/starter`: copy only the parts your site type needs (a company usually needs only the
-quote form, as an enquiry), keep them working, redesign everything visible. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
+The working plumbing (basket ending in a filled-in WhatsApp message, catalogue, product page, quote form) is code and
+data only, in `{{PROJECT}}/variants/_shared/plumbing`; `{{KIT}}/starter/*.html` is a demo showing how each part's
+`data-*` hooks are wired. Copy only the parts your site type needs (a company usually needs only the quote form, as an
+enquiry) and put their hooks into your own markup, never the demo's pages or CSS: your page system sets the structure. Every control (dropdown, date picker, stepper) is built in the site's design, never the browser's default.
 
 ### 3. Look at it beside your hero
 `node {{PROJECT}}/tools/contact-sheet.cjs <every page> --moving --out {{VARIANT}}/ref/rest`
 and look at `all.jpg`, then run them again with `--moving --phone --out {{VARIANT}}/ref/rest-phone` (its own folder, so
-it doesn't overwrite `all.jpg`). These frames are the screen while
+it doesn't overwrite `all.jpg`), and measure your home and one inner page beside your system's reference with
+`node {{PROJECT}}/tools/layout-probe.cjs <your home> <your inner page> <reference home> <reference inner page>`. These frames are the screen while
 scrolling, the only place pinned sections show right (full-page shots show them wrong). Hold every section and page
 against your hero: would it stand beside it? Fix any that falls below it, lost its step 5 idea, reads like a
-template, shares its neighbour's layout, sits still where its reference moves, or hides anything until the visitor
+template, left your page system (or became the usual stack), sits in the same column as every other section, shares its
+neighbour's layout, sits still where its reference moves, or hides anything until the visitor
 acts; and, with a thread, where it drops out, shrinks to a marker, misses its station, passes over text or looks
 forced. Then
 `node {{PROJECT}}/tools/check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
 looks wrong.
 
-**Report** (under 180 words): the URL, the pages, the thread sentence or why you left it out (blended or crafted), each section with its
+**Report** (under 180 words): the URL, the pages, the page system line, the thread sentence or why you left it out (blended or crafted), each section with its
 reference and its layout and motion idea, the `all.jpg` path, anything
 `[client to confirm]`.
 

@@ -16,7 +16,8 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
   references the same way, then craft a new hero for this business from what makes them work. V5 brainstorms a hero
   object or scene from the client's world, with references setting only the level of finish. Every variant claims
   what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each
-  section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. A travelling thread
+  section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. Every variant takes its page system (how a visitor moves through the whole site) from
+  one whole-site reference and claims it, so no two share one and none is the usual stack. A travelling thread
   is optional (V3-V5, only where it makes the site more beautiful). Interaction is always optional. The aim is fit first (the hero shows what the customer
   buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
   user's and client's words override it, per variant when the client's concepts differ): professional stays precise
@@ -37,9 +38,9 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 - `prompts/office/colour.md`: an optional palette move (mood pair plus accent); each builder decides whether it fits.
 - `prompts/methods.md`: technical lookup (layout, media, bugs, publishing, sourcing).
 - `starter/`: working plumbing (basket with WhatsApp/marketplace checkout, catalogue, product page, quote form,
-  stores). Copy it into a project, swap the data, redesign everything visible.
+  stores). Only its `js/` and `data/` go into a project; its pages are a demo of the `data-*` hooks, never a skeleton.
 - `tools/web/`: preview server, `find-refs.cjs` (browse Awwwards and 21st.dev), `hero-frames.cjs` (a hero beside its
-  reference, moving), `check-pages.cjs`, export, film, scroll and 3D helpers, cut-outs (`npm install` in it once).
+  reference, moving), `layout-probe.cjs` (a page's layout in numbers), `check-pages.cjs`, export, film, scroll and 3D helpers, cut-outs (`npm install` in it once).
 - `.claude/skills/`: polish, accessibility and debugging skills.
 
 ## Which rule wins
