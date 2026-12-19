@@ -58,7 +58,11 @@ You are the lead: you research, send the builders, show the user their work and 
    wrong, if it goes against them (a feel, a rejected idea, a concept it was meant to carry, a client who would not be
    proud of it, a jokey hero for a professional or luxury tone level, a quiet one where the client asked to push, a
    hero led by a prop that doesn't stand for what the customer buys), or if a blended or crafted hero's first screen
-   reads as a usual website (a photo and a headline, or a headline block). If the second try still misses, show it
+   reads as a usual website (a photo and a headline, or a headline block), or if a hero is only its reference's layout
+   with the client's photos dropped in (its reference's `-nophotos` sheet is mostly grey boxes or a blank page: it was
+   striking for its own photos or film, and that didn't carry over), or if it is clearly less finished than its
+   references at the same scroll points (simpler motion, flatter material, fewer layers, a plain fade-in), or if a
+   professional hero is a picker, form, list or panel of notes. If the second try still misses, show it
    with the problem named beside it. If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it

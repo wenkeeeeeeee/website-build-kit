@@ -11,8 +11,9 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 - `skills/build/SKILL.md`: the run order, from lead to live site.
 - `prompts/research.md`: facts, the client's brief and references, site type, scale, material and tones (about 10
   minutes).
-- `prompts/brief.md`: the builder brief for all five variants. V1 and V2 each build a hero from the Awwwards or
-  21st.dev hero that fits this business best (client references first, then award winners), adapted closely. V3-V4 blend: they go through
+- `prompts/brief.md`: the builder brief for all five variants. V1 and V2 each build a hero from the award-winning
+  hero whose trick fits this business best (client references first, then award winners only, never searched by
+  trade or topic), adapted closely. V3-V4 blend: they go through
   references the same way, then craft a new hero for this business from what makes them work. V5 brainstorms a hero
   object or scene from the client's world, with references setting only the level of finish. Every variant claims
   what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each

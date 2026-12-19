@@ -1,6 +1,7 @@
 // Show what a scroll hero does, frame by frame, so a person can judge it from pictures, not from a description.
 //
 //   node hero-frames.cjs <url> [<url> ...] [--out shots] [--screens 3] [--size 1536x700] [--motion] [--video]
+//                        [--no-photos] [--headed] [--wait 6]
 //
 // For each page: frames at 0, 33, 66 and 100% of the first --screens screens of scrolling, one frame on the way back up
 // at 33% (a scrubbed hero must look the same in both directions), and a phone frame at the top. Writes
@@ -11,6 +12,11 @@
 // the hero is still scrolling (never settled), and a hover on the first button at 0.12 and 0.4 seconds. Stills hide
 // cheap motion; this sheet shows the in-between states a visitor actually sees.
 // --video also records <out>/video-<slug>.webm of the load, the scroll and the hover, for a person to watch.
+// --no-photos greys out every photo and video (img, video, picture, CSS background images) and keeps everything else:
+// layout, type, colour, motion, canvas and WebGL. Run it on a reference to see what is left of its hero once its own
+// photography is gone: that is what will carry over to a client. Files get a -nophotos suffix.
+// --headed opens a visible browser, for sites that show a blank page, a loader or a block to a headless one.
+// --wait <seconds> waits longer for a slow site to load before capturing (default 6).
 const path = require('path');
 const fs = require('fs');
 
@@ -30,6 +36,30 @@ const [width, height] = opt('--size', '1536x700').split('x').map(Number);
 const flag = (name) => { const i = args.indexOf(name); if (i >= 0) args.splice(i, 1); return i >= 0; };
 const motion = flag('--motion');
 const video = flag('--video');
+const noPhotos = flag('--no-photos');
+const headed = flag('--headed');
+const wait = Number(opt('--wait', '6')) * 1000;
+const tag = noPhotos ? '-nophotos' : '';
+const giveUp = 120000 + Math.max(0, wait - 6000) * 3;
+// Greys out photos and videos, keeps layout, type, colour, motion, canvas and WebGL (--no-photos).
+const hidePhotos = () => {
+  const run = () => {
+    if (!document.getElementById('__nophotos')) {
+      const s = document.createElement('style');
+      s.id = '__nophotos';
+      s.textContent = 'img,video,picture,object,embed,image{filter:brightness(0) invert(.55)!important}';
+      (document.head || document.documentElement).appendChild(s);
+    }
+    for (const el of document.querySelectorAll('body *')) {
+      if ((getComputedStyle(el).backgroundImage || '').includes('url(')) {
+        el.style.setProperty('background-image', 'none', 'important');
+        el.style.setProperty('background-color', '#8c8c8c', 'important');
+      }
+    }
+  };
+  document.addEventListener('DOMContentLoaded', run);
+  setInterval(run, 1000);
+};
 const urls = args;
 if (!urls.length) { console.error('Usage: node hero-frames.cjs <url> [<url> ...] [--out shots] [--screens 3]'); process.exit(1); }
 fs.mkdirSync(out, { recursive: true });
@@ -73,9 +103,10 @@ async function open(browser, url, phone) {
   const context = await browser.newContext(phone
     ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, userAgent: PHONE_UA }
     : { viewport: { width, height }, userAgent: USER_AGENT });
+  if (noPhotos) await context.addInitScript(hidePhotos);
   const page = await context.newPage();
   await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch((e) => { if (/net::ERR/.test(e.message)) throw e; });
-  await page.waitForTimeout(6000);
+  await page.waitForTimeout(wait);
   await clearGates(page);
   await page.waitForTimeout(1500);
   return { context, page };
@@ -103,6 +134,7 @@ async function captureMotion(browser, url) {
   const frames = [];
   const context = await browser.newContext({ viewport: { width, height }, userAgent: USER_AGENT,
     ...(video ? { recordVideo: { dir: out, size: { width: Math.round(width / 2), height: Math.round(height / 2) } } } : {}) });
+  if (noPhotos) await context.addInitScript(hidePhotos);
   const page = await context.newPage();
   const start = Date.now();
   await page.goto(url, { waitUntil: 'commit', timeout: 60000 }).catch((e) => { if (/net::ERR/.test(e.message)) throw e; });
@@ -110,7 +142,7 @@ async function captureMotion(browser, url) {
     await page.waitForTimeout(Math.max(0, t - (Date.now() - start)));
     frames.push({ label: `opening ${t / 1000}s`, shot: await page.screenshot({ type: 'jpeg', quality: 58 }) });
   }
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(Math.max(3000, wait - 3000));
   await clearGates(page);
   await page.mouse.move(width / 2, height / 2);
   const step = (screens * height) / 48;
@@ -138,7 +170,7 @@ async function captureMotion(browser, url) {
   const rec = page.video();
   await context.close();
   if (rec) {
-    const file = path.join(out, `video-${slug(url)}.webm`);
+    const file = path.join(out, `video-${slug(url)}${tag}.webm`);
     await rec.saveAs(file).catch(() => {});
     await rec.delete().catch(() => {});
     console.log(`  video: ${file}`);
@@ -146,10 +178,11 @@ async function captureMotion(browser, url) {
   return frames;
 }
 
-const motionHtml = (url, frames) => `<h2>${url}: motion</h2><div class="m">${frames.map((f) => `<figure><img src="data:image/jpeg;base64,${f.shot.toString('base64')}"><figcaption>${f.label}</figcaption></figure>`).join('')}</div>`;
+const named = (url) => (noPhotos ? `${url} (photos removed)` : url);
+const motionHtml = (url, frames) => `<h2>${named(url)}: motion</h2><div class="m">${frames.map((f) => `<figure><img src="data:image/jpeg;base64,${f.shot.toString('base64')}"><figcaption>${f.label}</figcaption></figure>`).join('')}</div>`;
 
 const cell = (f) => `<figure${f.phone ? ' class="p"' : ''}><img src="data:image/jpeg;base64,${f.shot.toString('base64')}"><figcaption>${f.label}</figcaption></figure>`;
-const row = (url, frames) => `<h2>${url}</h2><div class="r">${frames.map(cell).join('')}</div>`;
+const row = (url, frames) => `<h2>${named(url)}</h2><div class="r">${frames.map(cell).join('')}</div>`;
 
 async function sheet(browser, html, file) {
   const page = await browser.newPage({ viewport: { width: 2600, height: 800 } });
@@ -163,10 +196,10 @@ async function sheet(browser, html, file) {
 
 (async () => {
   const { chromium } = loadPlaywright();
-  const launch = () => chromium.launch({ channel: 'chrome' }).catch(() => chromium.launch());
+  const launch = () => chromium.launch({ channel: 'chrome', headless: !headed }).catch(() => chromium.launch({ headless: !headed }));
   const results = await Promise.all(urls.map(async (url) => {
     const browser = await launch();
-    const r = await limit(capture(browser, url).catch((e) => ({ error: e.message.split('\n')[0] })), 120000, { error: 'gave up after 120 seconds' });
+    const r = await limit(capture(browser, url).catch((e) => ({ error: e.message.split('\n')[0] })), giveUp, { error: `gave up after ${giveUp / 1000} seconds` });
     await limit(browser.close(), 5000);
     return r;
   }));
@@ -174,22 +207,22 @@ async function sheet(browser, html, file) {
   const rows = [];
   for (const [i, url] of urls.entries()) {
     const r = results[i];
-    if (r.error) { console.log(`${url}\n  FAILED: ${r.error}`); continue; }
-    const file = path.join(out, `hero-${slug(url)}.jpg`);
+    if (r.error) { console.log(`${url}\n  FAILED: ${r.error}\n  Try it again on its own with --wait 15, then --headed, before dropping it.`); continue; }
+    const file = path.join(out, `hero-${slug(url)}${tag}.jpg`);
     await sheet(browser, row(url, r), file);
     rows.push(row(url, r));
     console.log(`${url}\n  ${file}`);
     if (motion) {
-      const m = await limit(captureMotion(browser, url).catch((e) => ({ error: e.message.split('\n')[0] })), 120000, { error: 'gave up after 120 seconds' });
+      const m = await limit(captureMotion(browser, url).catch((e) => ({ error: e.message.split('\n')[0] })), giveUp, { error: `gave up after ${giveUp / 1000} seconds` });
       if (m.error) console.log(`  motion FAILED: ${m.error}`);
-      else { const mf = path.join(out, `motion-${slug(url)}.jpg`); await sheet(browser, motionHtml(url, m), mf); console.log(`  motion: ${mf}`); }
+      else { const mf = path.join(out, `motion-${slug(url)}${tag}.jpg`); await sheet(browser, motionHtml(url, m), mf); console.log(`  motion: ${mf}`); }
     }
     const still = Math.abs(r[0].shot.length - r[3].shot.length) < r[0].shot.length * 0.01;
     if (still) console.log('  NOTE: the first and last frames look the same. Either the hero is static, or a gate or intro (click, bounce, hold) is in front: get past it by hand and judge the hero, not the gate.');
   }
   if (rows.length) {
-    await sheet(browser, rows.join(''), path.join(out, 'hero-all.jpg'));
-    console.log(`side by side: ${path.join(out, 'hero-all.jpg')}`);
+    await sheet(browser, rows.join(''), path.join(out, `hero-all${tag}.jpg`));
+    console.log(`side by side: ${path.join(out, `hero-all${tag}.jpg`)}`);
   }
   await limit(browser.close(), 5000);
   process.exit(0);

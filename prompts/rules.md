@@ -24,7 +24,9 @@ builder's references and ideas, adapted to the client.
 - **Motion:** creative, smooth and interactive. It runs smoothly both ways on scroll and never blocks the page.
 - **Tone level:** research sets it from the category (professional, luxury or open), per variant where the client's
   concepts differ; the user's and client's words override it either way. Professional stays precise, luxury unhurried
-  and rich, both never jokey, in the hero and below it, and still rarely seen. When the client or user asks to push,
+  and rich, both never jokey, in the hero and below it, and still rarely seen. Precise means calm, exact motion and
+  finish, never information: no picker, form, list or panel of notes standing in for a hero; both reach the award
+  winners' level. When the client or user asks to push,
   surprise, or for 3D, immersive or cinematic work, there is no limit on how much moves or how bold it is; only jokey
   stays out. A game, toy, metaphor or something the visitor does is welcome in any tone when it shows what the customer buys or how the business works and passes the buyer test; at professional or luxury it stays precise, never jokey.
 - **References the client or user named come first,** for the hero and the sections, even from the client's own
@@ -36,13 +38,18 @@ builder's references and ideas, adapted to the client.
   never a rebuild of one. V5 builds its own object or scene from the client's world; its references set only the
   level of finish. Never force a product or object the business doesn't have. In showcase, every hero is built the
   V5 way. The user's saved sites (`refs/library.md`) are read alongside the award sheets, with no priority.
+- **References come only from award winners** (Sites of the Year, Month and Day, Awwwards Honors), the library and
+  the client's or user's own; never searched by the client's trade, category, tag or topic. Each is picked for what
+  its hero does, not what it is about: with its own photos, film, product and words swapped for this client's, it must
+  still be striking, checked with `hero-frames.cjs --no-photos`, not guessed. A capture that fails is retried
+  (`--wait`, `--headed`) before a candidate is dropped. 21st.dev and Codrops only give the code for an effect already
+  chosen. Every hero is finished to its references' level before it is reported.
 - **Page system:** every variant takes how a visitor moves through the whole site (the structure, what stays fixed,
   what scrolls, how pages connect) from one whole-site reference, its system and never its content, and claims it so
   no two variants share one. Never the usual stack (a header, full-width sections one under another in the same
   centred column, a footer listing every page, inner pages opening on a title banner) unless the reference truly is it.
 - **Below the hero,** inside that system, every variant brainstorms its own layout and motion (the rest phase of its
-  brief), from references found for each part on its own (award sites, the library, 21st.dev's craft and motion
-  categories, never its page-slot ones). V1-V2 grow
+  brief), from references found for each part on its own (award winners and the library only). V1-V2 grow
   each section out of its reference, with no travelling thread; V3-V4 craft each section out of its reference into
   something new; V5 invents its own, with references setting the level of craft and motion. V3-V5 run a travelling
   thread only when it makes the site more beautiful, never forced (in showcase, every variant has a thread). Interaction is always an offer: scrolling alone shows everything. Never take a reference site's images, logo, words or code; 21st.dev components are shared to be used, so port their

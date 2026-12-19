@@ -22,8 +22,8 @@ Start a build in any thread with:
 ## How a build runs
 1. **Research** (about 10 minutes): the client's facts, prepared photos and videos, and a tone for each variant.
 2. **Heroes:** five builders at once. Variants 1 and 2 each go through Awwwards' award winners first (Sites of the
-   Year, of the Month, Honors, of the Day), then other lists and 21st.dev, and rebuild a different hero that fits this
-   business best with the client's own material. Variants 3-4 go through references the same way, then craft a new
+   Year, of the Month, Honors, of the Day; never searched by trade or topic), pick a hero whose trick still works with
+   this client's material, and rebuild a different hero that fits this business best with the client's own material. Variants 3-4 go through references the same way, then craft a new
    hero for this business from what makes them work (blended). Variant 5 brainstorms 5-6 hero objects or scenes from
    the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
    finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award

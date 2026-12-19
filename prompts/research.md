@@ -60,7 +60,9 @@ level of its own feel or concept; otherwise every variant takes the client's lev
 Most businesses can honestly be shown in more than one tone. Work out which tones this business's customers would
 believe, from what it sells, its price level, who buys and how it already presents itself. Never pick one that would
 misrepresent it. Write up to five different tones, each in 3-5 words of this business's own character (not a generic
-label), and give one to each of variants 1-5. If fewer tones honestly fit, variants may share a tone; the user's notes
+label), and give one to each of variants 1-5. A tone is how the site feels (its mood, material, light, pace), never
+a job the page does: "guided routine", "steps made plain" or "results you track" are jobs, and they belong to the site
+type and the sections, not the tone. If fewer tones honestly fit, variants may share a tone; the user's notes
 in the lead always win. When the client proposed concepts, give each concept at least one variant (V1-V2 for a concept
 with a model site it names, V3-V5 for one that asks for invention, 3D or immersion) and write the concept on its line.
 Each tone stays inside its variant's level: a professional variant never gets a playful tone. Add no don'ts of your
