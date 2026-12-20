@@ -11,17 +11,15 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
 - `skills/build/SKILL.md`: the run order, from lead to live site.
 - `prompts/research.md`: facts, the client's brief and references, site type, scale, material and tones (about 10
   minutes).
-- `prompts/brief.md`: the builder brief for all five variants. V1 and V2 each build a hero from the award-winning
-  hero whose trick fits this business best (client references first, then award winners only, never searched by
-  trade or topic), adapted closely. V3-V4 blend: they go through
-  references the same way, then craft a new hero for this business from what makes them work. V5 brainstorms a hero
-  object or scene from the client's world, with references setting only the level of finish. Every variant claims
-  what it uses, so no two share. Below the hero, every variant brainstorms its own layout and motion: V1-V2 grow each
-  section out of its reference, V3-V4 craft each section out of its reference, V5 invents its own. Every variant takes its page system (how a visitor moves through the whole site) from
-  one whole-site reference and claims it, so no two share one and none is the usual stack. Every variant names what carries its
-  reference's wow and builds it, and claims its staging (how it delivers the client's photos), so no two variants
-  look alike; the hero's world carries on through the site. The brief is short: one claim line per variant, six hero
-  steps, three rest steps. Interaction is always optional. The aim is fit first (the hero shows what the customer
+- `prompts/brief.md`: the builder brief for all five variants. V1-V4 each adapt one award-winning lead site whole
+  (client references first, then award winners only, never searched by trade or topic): its hero, page system,
+  sections, motion and finish, as if that studio made a site for this client, never a mix of sites or a piece of one.
+  V1-V2 adapt closely; V3-V4 keep the lead's craft and system and rebuild its central object or scene from the
+  client's world. V5 brainstorms its own object or scene from the client's world, one level site setting only the
+  finish. A helper site only fills a kind of section the lead lacks, redrawn in its language. Each builder writes a
+  translation sheet (each lead section and what it becomes) before building, and compares whole site against whole
+  site. Every variant claims its lead and direction, so no two share a lead and no two directions read alike; the
+  lead checks the leads side by side, and research spreads the five tones across different directions. Interaction is always optional. The aim is fit first (the hero shows what the customer
   buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
   user's and client's words override it, per variant when the client's concepts differ): professional stays precise
   and luxury unhurried, both never jokey, and bold when the client asks to push. Concepts the client proposes each

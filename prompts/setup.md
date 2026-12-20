@@ -20,4 +20,4 @@ Run inside the project folder, once per project. Both the usual build and showca
   before looking anywhere else, so it must be there before the heroes start.
 - Then start the whole-site sheets in the background: `node tools/find-refs.cjs deep 40 --out ../_awards` (the first 40
   award sites' home and inner pages, moving, in `../_awards/systems/`). Nobody waits for it: builders read it when they
-  pick their page system. The first run on a machine takes about 40 minutes; later runs only add new sites.
+  study their lead sites whole. The first run on a machine takes about 40 minutes; later runs only add new sites.

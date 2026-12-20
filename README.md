@@ -21,24 +21,21 @@ Start a build in any thread with:
 
 ## How a build runs
 1. **Research** (about 10 minutes): the client's facts, prepared photos and videos, and a tone for each variant.
-2. **Heroes:** five builders at once. Variants 1 and 2 each go through Awwwards' award winners first (Sites of the
-   Year, of the Month, Honors, of the Day; never searched by trade or topic), pick a hero whose trick still works with
-   this client's material, and rebuild a different hero that fits this business best with the client's own material. Variants 3-4 go through references the same way, then craft a new
-   hero for this business from what makes them work (blended). Variant 5 brainstorms 5-6 hero objects or scenes from
-   the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
-   finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
-   winners. Each variant also takes its page system (how a visitor moves through the whole site) from one
-   whole-site reference, so no two variants share a structure. Every variant names what carries its
-   reference's wow and builds that, not only its layout, and claims its own way of delivering the client's photos
-   (staging), so no two variants show the same photos the same way. The hero's world carries on through the whole
-   site. Research sets a tone level from the category
+2. **Heroes:** five builders at once. Variants 1-4 each go through Awwwards' award winners first (Sites of the Year,
+   of the Month, Honors, of the Day; never searched by trade or topic) and the user's saved sites in
+   `refs/library.md`, pick one lead site whose whole design still works with this client's material, and adapt it
+   whole: hero, page system, sections, motion and finish, never a mix of sites or a piece of one. Variants 1-2 adapt
+   it closely; variants 3-4 rebuild its central object or scene from the client's world. Variant 5 brainstorms 5-6
+   hero objects or scenes from the client's world and builds one to the level of an award winner (studied for
+   finish, not layout). No two variants share a lead, and the five tones and leads are spread across different
+   directions. Research sets a tone level from the category
    (professional, luxury or open; your and the client's words override it, per variant when the client's concepts
    differ): professional and luxury are never jokey, and bold when the client asks to push; games, toys and metaphors
    only when they show the business. References and concepts the client names come first, each concept in its own
    variant. At least one variant each round proposes generated media (a hero picture, a scroll film, a
    section) once its idea is picked, as a storyboard of ready prompts for you to make; the others may use what you
    make. Thin or mixed photos get one art-directed set of image prompts sent to you while the heroes start.
-3. **Review:** the lead checks each hero frame against frame beside its references, then shows it to you. You approve, change or redo.
+3. **Review:** the lead puts the five leads side by side for spread, checks each hero frame against frame beside its lead, then shows it to you. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
 ## Showcase (formerly WV)

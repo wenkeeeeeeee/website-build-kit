@@ -63,8 +63,10 @@ believe, from what it sells, its price level, who buys and how it already presen
 misrepresent it. Write up to five different tones, each in 3-5 words of this business's own character (not a generic
 label), and give one to each of variants 1-5. A tone is how the site feels (its mood, material, light, pace), never
 a job the page does: "guided routine", "steps made plain" or "results you track" are jobs, and they belong to the site
-type and the sections, not the tone. If fewer tones honestly fit, variants may share a tone; the user's notes
-in the lead always win. When the client proposed concepts, give each concept at least one variant (V1-V2 for a concept
+type and the sections, not the tone. **Spread them:** the five point to different directions within the level
+(calm to lively, light to dark, a different type voice), never five shades of one mood, and at least one is the
+client's own everyday voice as it shows on its pages and posts. If fewer tones honestly fit, variants may share a
+tone; the user's notes in the lead always win. When the client proposed concepts, give each concept at least one variant (V1-V2 for a concept
 with a model site it names, V3-V5 for one that asks for invention, 3D or immersion) and write the concept on its line.
 Each tone stays inside its variant's level: a professional variant never gets a playful tone. Add no don'ts of your
 own.

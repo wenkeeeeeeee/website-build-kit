@@ -23,25 +23,23 @@ builder's references and ideas, adapted to the client.
   what it stands for), so a buyer in this trade sees it as meant for them; a prop or process leads only when it
   plainly stands for what is bought. Never force a product or object the business doesn't have. Within that,
   something rarely seen in every section. Never a usual website.
-- **The wow, not the frame.** Each builder names what carries its reference's wow (how it stages its pictures, a 3D
-  scene or material, a film or camera move, type, an interaction) and builds that at the reference's level, in code
-  or as generated media. A layout copied with the client's photos in boxes is sent back.
-- **No two variants alike.** Each claims its idea, lead reference, staging and page system in
-  `references/claims.md`; none shares any of them with another.
-- **The hero's world carries on** through the whole site: its object, material or staging returns in at least three
-  sections and at the hand-over. The usual blocks (card rows, accordions, price lists, logo grids) at most one per
-  page; a plain photo in a box beside text at most once per page.
+- **One lead site, adapted whole.** V1-V4 each adapt one award-winning site from top to bottom: its hero, page
+  system, sections, motion, depth, light and finish, with the client's subject, photos and words in place of its own.
+  Never a mix of several sites, never only a piece or the outline of one. A helper site only for a kind of section
+  the lead lacks, redrawn in the lead's language. A layout copied with the client's photos in boxes, where the lead
+  built something, is sent back.
+- **No two variants alike.** Each claims its lead and its direction (ground, type voice, energy, how it shows
+  pictures) in `references/claims.md`. No two share a lead, and no two directions read the same at a glance.
 - **References come only from award winners** (Sites of the Year, Month and Day, Awwwards Honors), the library
   (`refs/library.md`, no priority) and the client's or user's own, which come first, even from the client's
   industry. Never searched by trade or topic; picked for what they do, checked with `hero-frames.cjs --no-photos`. A
   capture that fails is retried; one that never loads is replaced, never built from memory. 21st.dev and Codrops only
   give the code for an effect already chosen. Never take a site's images, logo, words or code.
-- **Heroes:** V1-V2 rebuild one lead reference's wow for this client; V3-V4 blend references' wow with something the
-  business really has; V5 crafts its own object or scene, references setting only the level. In showcase, every hero
-  is built the V5 way and every variant runs a travelling thread.
-- **Page system:** every variant takes how a visitor moves through the whole site from one whole-site reference,
-  never its content, and never the usual stack (a header, sections in the same centred column, a footer listing every
-  page, inner pages opening on a title banner) unless the reference truly is that.
+- **Heroes:** V1-V2 adapt their lead closely; V3-V4 keep their lead's craft and system and rebuild its central
+  object or scene from something the business really has; V5 crafts its own object or scene, one level site setting
+  only the finish. In showcase, every hero is built the V5 way and every variant runs a travelling thread.
+- **Never the usual stack** (a header, sections in the same centred column, a footer listing every page, inner pages
+  opening on a title banner) unless the lead truly is that.
 - **Tone level:** set by research from the category (professional, luxury or open), per variant where the client's
   concepts differ; the user's and client's words win. Professional is precise, luxury unhurried and rich, both never
   jokey and never information standing in for a design, both at the award winners' level. When the client or user

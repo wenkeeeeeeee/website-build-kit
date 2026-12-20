@@ -9,7 +9,7 @@ WebsiteProjects/<Client>/
   index.html               hub: one <li><strong>V1 · Name</strong><span>one line</span><a class="go" href="variants/01-x/site/">Open</a></li> per variant
   docs/                    LEAD.md, FACTS.md
   content/                 the client's prepared photos, videos and data
-  references/claims.md     each variant's claim line (idea, lead, wow, staging, system, world) and section references
+  references/claims.md     each variant's claim line (lead, direction, what changes) and any helper sites
   tools/                   copy of the kit's tools/web, with node_modules
   variants/_shared/plumbing working plumbing (code and data, no pages) for the rest phase
   variants/<nn>-<name>/{site,ref}/   only site/ is published
@@ -38,7 +38,7 @@ WebsiteProjects/<Client>/
   photo shows true at rest.
 - **Any WebGL:** load `gl-guard.js` first, a still behind the canvas for missing WebGL and reduced motion, pause off
   screen, one canvas per page where you can.
-- **Travelling thread** (how V3-V5 usually carry the hero's world through the site; showcase always):
+- **Travelling thread** (how V5 can carry its object through the site, or a lead that has one; showcase always):
   one fixed full-page layer behind the content (a WebGL canvas for 3D pieces, or plain fixed
   elements). Each section holds small empty placeholders, its stations. On every frame each piece reads the rectangles of
   its current and next station and moves between them by that section's scroll progress (GSAP ScrollTrigger), changing

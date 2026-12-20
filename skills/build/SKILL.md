@@ -1,6 +1,6 @@
 ---
 name: build
-description: Build a client's website variants end to end (short research, 5 variants: two heroes from the best-fitting references, two blended (crafted from references) and one crafted from the client's world, hero review, full sites, publish to Vercel). Use when the user gives a client name with links or notes and asks to build websites for them, or types /website-build-kit:build.
+description: Build a client's website variants end to end (short research, 5 variants: V1-V4 each adapt one award-winning lead site whole (two closely, two with the client's own world in its centre) and V5 is crafted from the client's world, hero review, full sites, publish to Vercel). Use when the user gives a client name with links or notes and asks to build websites for them, or types /website-build-kit:build.
 argument-hint: "Client: <name> Links: <links> References: <optional> Variants: 5 Notes: <optional>"
 ---
 
@@ -45,50 +45,49 @@ You are the lead: you research, send the builders, show the user their work and 
    Folders `variants/01-<name>` to `05-<name>` (short names, changeable later). Before any Higgsfield spend, ask the
    user. While they work, copy the plumbing only, for the rest phase: `KIT/starter/js` and `KIT/starter/data` (with the
    client's data) and `KIT/tools/web/controls.js` into `variants/_shared/plumbing`. Never copy the starter's pages or
-   CSS: they are a demo of the hooks, and each variant's page system sets its structure.
+   CSS: they are a demo of the hooks, and each variant's lead sets its structure.
    If a builder says a site blocked it or asked for a login, tell the user which site and wait: the user logs in for
    you in the browser, then you browse that site for the builder and pass on what it needs.
 
-4. **Check the heroes, show the user, then wait.** First read every claim line in `references/claims.md`: two
-   variants with the same lead, staging or system, or a line with no wow or staging, go back before anything else.
-   Then open each `hero-*.jpg` and motion sheet (the hero beside its lead, blended or level references) and hold them
-   frame against frame. Send a hero back once, naming the frame and what is wrong, if:
+4. **Check the heroes, show the user, then wait.** First the spread: read every claim line in
+   `references/claims.md` and put the leads side by side,
+   `node tools/contact-sheet.cjs <every variant's lead or level site> --moving --out check/leads`. Two variants on the
+   same lead, or two leads that read as the same kind of site at a glance (same ground, type voice, energy and way of
+   showing pictures), send the later one back to pick another lead before anything else. Then open each `hero-*.jpg`
+   and motion sheet (the hero beside its lead or level site) and hold them frame against frame. Send a hero back once, naming the frame and what is wrong, if:
    - it goes against the user's or client's words in FACTS.md (a feel, a rejected idea, a concept it was meant to
      carry, a jokey hero at a professional or luxury level, a quiet one where the client asked to push, a hero led by
      a prop that doesn't stand for what the customer buys);
-   - it copies its reference's frame but not its wow: the layout is there and the client's photos sit in boxes where
-     the reference had its staging, 3D, glass or film;
-   - at the same moment it is clearly less finished than its reference (simpler motion, flatter material, fewer
-     layers, a plain fade-in);
+   - it takes only a piece or the outline of its lead: the layout is there but not its depth, light, material or
+     motion, the client's photos sit in boxes where the lead built something, or other sites are mixed in;
+   - at the same moment it is clearly less finished than its lead (simpler motion, flatter material, fewer layers, a
+     plain fade-in);
    - its first screen reads as a usual website (a photo and a headline, a headline block), or a professional hero is a
      picker, form, list or panel of notes.
    If the second try still misses, show it with the problem named beside it. Show the user, **first** the generated
    media proposed (at least one builder's; send the proposer back if its report has none): who proposed what, each
    mock-up as an image with its ready prompt, and how many images and clips there are to make. Then per variant: the
-   `hero-*.jpg` sheet as an image and its motion sheet, the claim line, the reference links and what each gave, and
-   the local link. If you were given
+   `hero-*.jpg` sheet as an image and its motion sheet, the claim line, the lead link, its `translation.md`, and the local link. If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. **When the user skipped hero review,** still send the proposed media (mock-ups as images, prompts, file
    names) as soon as the heroes are done, in the chat and to FRONT_DESK as a message starting `MEDIA`, then carry on. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
-   will change, and picks new references. Its report starts with those two lines; pass them on with the new hero.
+   will change, and picks a new lead. Its report starts with those two lines; pass them on with the new hero.
 
-5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Read the claim lines again: if
-   two variants share a page system or staging, or one system is the usual stack, send that builder back to hero
-   phase steps 3-4 before the rest starts. Send the approved variants'
+5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Read the claim lines again: two
+   variants on the same lead go back to hero phase step 2 before the rest starts. Send the approved variants'
    briefs again with `Phase: rest` and the user's changes. The user
    doesn't review the rest: the approved hero is its standard. When the user supplies generated images or clips, put them in
    `content/generated/` (named after what each shows), pass them to the builder that asked and tell the others they
    may use them too.
 
 6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone, every page) yourself. Send a
-   builder back, naming the section or page, if one falls below its approved hero's standard, reads like a template,
-   drops the hero's world (it should return in at least three sections and at the hand-over), shows its photos as
-   boxes instead of its claimed staging, uses more than one usual block (card rows, accordions, price lists, logo
-   grids) on a page, shares its neighbour's layout, or hides anything until the visitor turns, drags or taps; or a
-   thread that shrank to a marker or crosses text. Then put the variants side by side:
+   builder back, naming the section or page, if one falls below its lead at the same place (flatter, emptier, simpler),
+   reads like a template or like a different site than its lead, shows photos in boxes where the lead built
+   something, adds a usual block (card rows, accordions, price lists, logo grids) its lead doesn't have, mixes in a
+   site that isn't a claimed helper, or hides anything until the visitor turns, drags or taps. Then put the variants side by side:
    `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving --out check/body`
    (`all.jpg`: one row per page) and `node tools/layout-probe.cjs <every variant's home>`. Send a builder back if two
-   variants share a page system or deliver their photos the same way, or if one is the usual stack (a header,
+   variants read as the same kind of site, or if one is the usual stack and its lead is not (a header,
    sections in the same centred column, a footer listing every page, inner pages opening on a title banner).
    Then
    `node tools/check-pages.cjs <every page> --phone --out check`. Look at the shots and fix anything broken
@@ -103,7 +102,7 @@ You are the lead: you research, send the builders, show the user their work and 
    If the user wants it kept local (or has no GitHub or Vercel login), make only the hub page and send the local links.
 
 After that the user sends tweaks in this thread: pass each to the builder brief of that variant (`Phase: rest`, the
-user's words in "Changes"; for a redo the builder starts with its two lines and new references, as in step 4), or fix
+user's words in "Changes"; for a redo the builder starts with its two lines and a new lead, as in step 4), or fix
 small things yourself.
 
 Keep updates short. No gates, long plans, TDD, reports or worktrees: skip the unlazy skill and the superpowers

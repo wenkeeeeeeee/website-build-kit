@@ -13,29 +13,27 @@ A site the owner approves on sight. **Fit first:** the hero shows what this busi
 buyer in this trade thinks "this is for me" (for a company: a partner or investor). **Then rarely seen,** from the
 first screen to the footer.
 
-Award sites are striking for **how they deliver their pictures**, not for their layout: a sculpture moving through the
-type, a camera flying through a made world, a product inside real glass. Copying a winner's layout and putting the
-client's photos in boxes gives a plain site, and five variants that look alike. So in every variant:
-- you name what carries your reference's wow, and you build that, not only its frame;
-- you decide how each of the client's photos enters, moves and leaves (its **staging**), differently from the other
-  variants;
-- your hero's world carries on through the whole site.
+Award sites are striking **as a whole**: one hand from the first screen to the footer, every section in the same
+language of depth, light, material, type and timing. A site that takes a move from one winner and a section from
+another reads as a collage, and one that takes only the outline of a winner's idea reads as a plain site. So:
+- **V1-V4 each adapt one lead site whole:** its hero, its page system, its sections, its motion and its finish, as if
+  that studio had made a site for this client. Never a piece of it, never a mix of several.
+- **V5 crafts its own object or scene** and matches one level site's finish throughout.
 
-The client's photos are the material, and every variant uses them. Your job is to deliver them in a way nobody else
-does.
+The client's photos are the material, and every variant uses them, the way the lead uses its own.
 
 ## The client
 - Facts and material: `{{PROJECT}}/docs/FACTS.md` (read all of it) and `{{PROJECT}}/content/`.
 - Your tone: {{the V{{N}} line from "Tones" in FACTS.md}}. Tone level: {{your variant's level from FACTS.md, or the
-  user's words where they differ}}.
+  user's words where they differ}}. Your tone points to your direction; pick a lead site that has it.
 - What the user said before: {{from FACTS.md, word for word, or "none"}}.
 - The client's brief: {{word for word, or "none"}}. Your concept: {{the concept on your tone line, or "none"}}; when you
-  have one, your hero carries it.
+  have one, your site carries it.
 - Client references: {{from FACTS.md, with what was said about each, or "none"}}. Open them first, even from the
   client's own industry; a V1-V2 whose concept names one takes it as its lead.
 - Site type and scale: {{from FACTS.md}}. The site type sets the pages and the main action, never the look.
 - Changes from the user: {{their words, or "none"}}. For a redo, first write two lines: what went wrong against the
-  user's words, and what you will change. Then use new references, never the ones that failed.
+  user's words, and what you will change. Then pick a new lead, never the one that failed.
 - Hero ideas already used: {{earlier rounds and the user's rejections, or "none"}}, plus the other variants' lines in
   `{{PROJECT}}/references/claims.md`. Never repeat either.
 - Generated media: {{"you propose it" for this round's media proposer, otherwise "shared"}}.
@@ -53,116 +51,105 @@ A game, toy or metaphor is welcome when it shows what the customer buys or how t
   `{{PROJECT}}/../_awards/systems/systems.md`. Too few fit? Go further back:
   `node {{PROJECT}}/tools/find-refs.cjs aw:sites_of_the_day@30 aw:sites_of_the_month@all aw:sites_of_the_year@all --out {{VARIANT}}/ref/browse`.
   Never search by the client's trade, category or topic.
-- **Pick for what a site does, never what it is about.** Ask: take away its own photos, film, product and words and
-  put this client's in: is it still striking? Check it with
+- **Pick a lead for what the whole site does, never what it is about.** Ask: take away its own photos, film, product
+  and words and put this client's in: is it still striking, top to bottom? Check it with
   `hero-frames.cjs <url> [<url> ...] --no-photos --out {{VARIANT}}/ref` (photos and video greyed out). Grey boxes
-  where the wow was mean its own photography made it; a rendered effect (glass, 3D, light, shapes) or a way of moving
-  pictures is still there and carries over.
-- **Name what carries its wow,** in a few words: how it stages its pictures, a 3D scene or material, a film or camera
-  move, type, or an interaction. That is what you must reach. If it is a made world, 3D, glass or film, build it in
-  code (three.js, a shader, a built scene) or propose generated media for it; never fill it with a photo in a box.
-- `find-refs.cjs live <awwwards page>` gives a site's real address. A capture that comes back blank, stuck or blocked:
-  try again with `--wait 15`, then `--headed`. If it still won't load, pick another; never build from memory. A login
-  wall: tell whoever sent you which site.
-- 21st.dev and Codrops give only the code for an effect you already chose, built from its real source (its code, or
-  its demo's frames stepped through), never from memory or a still.
+  where the wow was mean its own photography made it: pick it only if generated media or code can stand in (step 3).
+  A rendered effect (glass, 3D, light, shapes) or a way of moving pictures is still there and carries over.
+- `find-refs.cjs live <awwwards page>` gives a site's real address. A capture that comes back blank, stuck or blocked
+  (a sound gate: click its "enter" first): try again with `--wait 15`, then `--headed`. If it still won't load, pick
+  another; never build from memory. A login wall: tell whoever sent you which site.
+- 21st.dev and Codrops give only the code for an effect your lead already has, built from its real source (its code,
+  or its demo's frames stepped through), never from memory or a still.
 
 ## What each hero type takes
 
-| Hero | References | What you build |
+| Hero | Lead | What you build |
 |---|---|---|
-| Reference (V1-V2) | One lead (from 3 candidates) plus up to two that each give one detail | The lead's wow, rebuilt for this client: its staging, motion, scale and material, at its level. Its layout where it serves. |
-| Blended (V3-V4) | 6-8 opened live; ideas from one or two | A new hero: one or two references' wow blended with something this business really has (its place, product, process, people, footage). Never a reference rebuilt. |
-| Crafted (V5) | 3-5 that set only the level, of the same kind as your idea | Your own object or scene from the client's world, the wordmark built into it, at most one short line beside it, no headline block. References never set the layout. |
+| Reference (V1-V2) | One lead site (from 3 candidates) | The lead adapted closely: its hero, system, sections, motion, material and light kept; its subject, photos and words become the client's. |
+| Blended (V3-V4) | One lead site (from 4-5 candidates) | The lead's craft, system and finish kept, its central object or scene rebuilt from something this business really has (its place, product, process, people, footage). The blend is the lead with the client's world, never with other sites. |
+| Crafted (V5) | One level site, of the same kind as your idea | Your own object or scene from the client's world, the wordmark built into it, at most one short line beside it, no headline block, kept through the site. The level site sets the finish, never the layout. |
 
-## Hero phase (about 55 minutes; up to 75 for a 3D scene or built world; up to 2 hours at flagship scale)
+**Helpers, only for a gap.** When the business needs a kind of section your lead has none of (a product list, a map,
+a form), take one helper site for it and redraw it in your lead's language (its type, colour, motion, spacing). Never
+a helper for variety or for a move you like.
+
+## Hero phase (about 75 minutes; up to 100 for a 3D scene or built world; up to 2.5 hours at flagship scale)
 At flagship scale, the variant whose concept asks for 3D or immersion (V5 if none does) builds a real 3D or WebGL
 scene, and every step may take as long as the work needs.
 
 1. **Know the client (5 minutes).** Read the Material list: what the client really has, its orientation and quality.
    Write the customer line: what a visitor must understand and feel within 5 seconds.
-2. **Find (20 minutes).** Client references first, then every award sheet and the library. Open your candidates
-   moving: `node {{PROJECT}}/tools/hero-frames.cjs <url> [<url> ...] --motion --out {{VARIANT}}/ref`, then run the
-   ones you like with `--no-photos`. Write ideas: reference 3 candidates, blended 4-5 ideas, crafted 5-6 objects or
-   scenes from the Seeds ("What the customer buys or gets" leads; props and process only support). Drop any that is a
-   photo and a headline in a new arrangement, repeats an idea already used, or that a buyer in this trade wouldn't see
-   as theirs. Pick the most rarely seen that fits, not the safest.
-3. **Pick your page system (10 minutes):** how a visitor moves through the whole site (what stays fixed, what
-   scrolls, how pages connect), from one whole-site reference (V1-V2: usually the lead's own). Study its home and one
-   inner page: `contact-sheet.cjs <home> <inner> --moving --out {{VARIANT}}/ref/system` and
-   `layout-probe.cjs <home> <inner>`. Take its system, never its content. Not the usual stack (a header, sections one
-   under another in the same centred column, a footer listing every page, inner pages opening on a title banner)
-   unless the reference truly is that.
+2. **Find your lead (20 minutes).** Client references first, then every award sheet and the library. Open your
+   candidates moving: `node {{PROJECT}}/tools/hero-frames.cjs <url> [<url> ...] --motion --out {{VARIANT}}/ref`, then
+   the ones you like with `--no-photos`. Reference: 3 candidates. Blended: 4-5, each with the client's object or scene
+   that would replace its own. Crafted: 5-6 objects or scenes from the Seeds ("What the customer buys or gets" leads;
+   props and process only support), then a level site for the one you pick. Drop any that a buyer in this trade
+   wouldn't see as theirs, that repeats an idea already used, or whose direction (ground, type voice, energy, how it
+   shows pictures) matches a line already in `{{PROJECT}}/references/claims.md`. Pick the most rarely seen that fits,
+   not the safest.
+3. **Study it whole and translate it (10 minutes).** Scroll your lead's home and one inner page:
+   `contact-sheet.cjs <home> <inner> --moving --out {{VARIANT}}/ref/lead` and `layout-probe.cjs <home> <inner>`.
+   Write `{{VARIANT}}/ref/translation.md`, one line per section in the lead's order: what it is there → what it
+   becomes for this client. Under it: what stays exactly (depth, light, material, type scale, spacing, timing, how
+   pictures enter and leave, how sections hand over, how a visitor moves between pages), and what stands in where the
+   lead relies on photography or film the client doesn't have (generated media you propose, or the same effect in
+   code). Nothing drops because it is hard. A lead section this business has no use for may go, with its reason.
+   Crafted: the same sheet for your own sections, holding the level site's finish.
 4. **Claim it.** One line in `{{PROJECT}}/references/claims.md` (create it if missing):
-   `V{{N}} | idea: <one line> | lead: <url> | wow: <what carries it> | staging: <how the photos enter, move and leave> | system: <url>, <how the visitor moves> | world: <what carries on through the site>`
-   Read the file again. If a line above yours has the same lead, idea, staging or system, change yours.
-   Staging is a way of delivering pictures, such as cut out and moving through the type, seen through a window and
-   zoomed into, mapped onto 3D planes that bend or refract, sliced into layers at different speeds, or hung inside a
-   built world. Take yours from your references; it must differ from every line above.
-5. **Build (20 minutes; up to 40 for a 3D scene or built world).**
+   `V{{N}} | lead: <url> | direction: <ground, type voice, energy, how it shows pictures> | becomes: <what changes for this client>`
+   Read the file again. If a line above yours has the same lead, or a direction that would read the same at a glance,
+   pick another lead.
+5. **Build (35 minutes; up to 60 for a 3D scene or built world).**
    - In `{{VARIANT}}/site/` (`index.html`, `css/`, `js/`, `assets/`), the client's material copied into `site/assets/`.
      Libraries are in `{{PROJECT}}/tools/node_modules` (GSAP, Lenis, three.js, ogl); copy what you use into
      `site/js/vendor/`.
-   - Before coding a motion, write its timed steps from the reference's frames: what moves, when, how far, how fast.
+   - Before coding a motion, write its timed steps from the lead's frames: what moves, when, how far, how fast.
    - It plays on its own and reads without being touched; interaction is an offer with a touch version.
    - **Generated media.** If your brief says "you propose it", you must propose at least one piece (for the hero, a
-     scroll film or a section), grown from your idea. Others may propose too. Build on a working stand-in from the
-     client's material and write a storyboard: the shots in order, each with its ready prompt, where it goes and how it
-     hands over, with rough mock-ups as `{{VARIANT}}/ref/proposal-<n>.jpg`. Never generate it yourself. Files the user
-     makes land in `{{PROJECT}}/content/generated/`; anyone may use them.
+     scroll film or a section), grown from your translation. Others may propose too, and every variant whose lead
+     relies on photography the client lacks proposes what stands in. Build on a working stand-in from the client's
+     material and write a storyboard: the shots in order, each with its ready prompt, where it goes and how it hands
+     over, with rough mock-ups as `{{VARIANT}}/ref/proposal-<n>.jpg`. Never generate it yourself. Files the user makes
+     land in `{{PROJECT}}/content/generated/`; anyone may use them.
    - Skills: `impeccable` or `frontend-design` for polish. Not skills that hand out directions or design images
      (taste-skill, imagegen, image-to-code, brandkit).
 6. **Compare frame against frame.**
-   `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <your lead or level references> --motion --out {{VARIANT}}/ref`.
-   At each moment, is yours as finished and alive as theirs? List every place yours is simpler (fewer layers, flatter
-   material, coarser timing, a missing step, a load-in that just fades, the wow replaced by a photo in a box), fix them
-   and compare again until a stranger couldn't tell which row is the award winner by its finish. No console errors; it
-   works at phone width.
+   `node {{PROJECT}}/tools/hero-frames.cjs <your hero url> <your lead or level site> --motion --out {{VARIANT}}/ref`.
+   At each moment, is yours as full, deep and alive as theirs? List every place yours is simpler (fewer layers, flatter
+   material, less light or depth, coarser timing, a missing step, a load-in that just fades, a photo in a box where
+   the lead had something built), fix them and compare again until a stranger couldn't tell which row is the award
+   winner by its finish. No console errors; it works at phone width.
 
-**Report** (under 170 words): the hero URL; your claim line; the customer line; the `hero-*.jpg`, `motion-*.jpg` and
-`-nophotos` paths; the minutes it took; what you found simpler and fixed; the ideas you dropped; the generated media
-you propose (required if "you propose it": storyboard, prompts, mock-up paths).
+**Report** (under 170 words): the hero URL; your claim line; the customer line; the `translation.md`, `hero-*.jpg`,
+`motion-*.jpg` and `-nophotos` paths; the minutes it took; what you found simpler and fixed; the leads you dropped;
+the generated media you propose (required if "you propose it": storyboard, prompts, mock-up paths).
 
-## Rest phase (about 80 minutes; up to 3 hours at flagship scale)
-The approved hero stays as it is, apart from the user's changes. The user won't review the rest, so **your hero is
-the standard**: first write 3-4 lines on what makes it special (its staging, scale, motion, finish, how little text).
-Every section and page meets that bar, inside the page system you claimed.
+## Rest phase (about 90 minutes; up to 3 hours at flagship scale)
+The approved hero stays as it is, apart from the user's changes. The user won't review the rest, so **your lead is
+the standard**: every section and page meets it, in its language.
 
-1. **Plan (15 minutes).**
-   - List what the customer needs at each point on the way to the contact, and what the client's material can show
-     there. Your system decides where each sits and which pages exist.
-   - **Your world carries on.** Your hero's object, material or staging returns in at least three sections and at the
-     hand-over to the contact, changing role as it goes. V3-V5 usually run it as a travelling thread ("Travelling
-     thread" in `{{KIT}}/prompts/methods.md`): it stays a real object with its own space, never a marker or over text.
-     V1-V2 carry the lead's staging and material through. Leave out a travelling object only when the business has no
-     object that stands for what is bought; its world still carries on.
-   - **Stage every key photo.** For each, one line: how it enters, what it does while scrolling, how it hands over.
-     Use your claimed staging; a plain photo in a box beside text at most once per page. The usual blocks (a row of
-     product cards, an accordion, a price list, a logo grid) at most one per page; a full list belongs on an inner page.
-   - **References for each part** (how the best sites show a set of items, people, places), award winners and the
-     library only, client references first, inner pages included. Study them moving:
-     `contact-sheet.cjs <url> [<url> ...] --moving --out {{VARIANT}}/ref/rest`. V1-V2 grow each section from its
-     reference; V3-V4 craft each into something new; V5 invents, references setting the level. One more reference for
-     how sections hand over.
-   - Claim one line: `V{{N}} rest | <section>: <url> | ... | hand-over: <url>`. A site another variant claimed is
-     off-limits.
-2. **Build (60 minutes).** Each section from its plan, the client's material and words, at its reference's craft and
-   motion level. Neighbouring sections never share a layout, and none simply stops where the next starts. Scrolling
-   alone shows everything; two or three sections offer something to do (drag, hover, tap, scrub), working by touch.
-   Professional and luxury: the same ideas, made smooth, precise and calm, never a plain list or form standing in for
-   a design.
+1. **Plan (10 minutes).** Go back to `translation.md`. List what the customer needs on the way to the contact and set
+   each against the lead section that carries it; the lead's order and rhythm lead, the client's needs fill them.
+   Each section keeps its lead section's layout, staging, motion and hand-over. A need the lead has no section for
+   gets a helper (one per kind, claimed: `V{{N}} rest | helpers: <section>: <url>`), redrawn in the lead's language.
+   The usual blocks (a row of product cards, an accordion, a price list, a logo grid) only where the lead has one; a
+   full list belongs on an inner page.
+2. **Build (65 minutes).** Section by section from the translation, at the lead's craft and motion level, the
+   client's material and words in place of the lead's. Inner pages follow the lead's inner page. Scrolling alone shows
+   everything; where the lead offers something to do (drag, hover, tap, scrub), yours does too, working by touch.
    The plumbing (basket to WhatsApp, catalogue, product page, quote form) is code and data in
    `{{PROJECT}}/variants/_shared/plumbing`; `{{KIT}}/starter/*.html` only demos its `data-*` hooks. Copy the parts your
    site type needs into your own markup, never the demo's pages or CSS. Every control is built in the site's design.
-3. **Compare.** `contact-sheet.cjs <every page> --moving --out {{VARIANT}}/ref/rest` and again with `--phone --out
-   {{VARIANT}}/ref/rest-phone`; `layout-probe.cjs <your home> <your inner page> <system home> <system inner page>`.
-   Fix any section that falls below your hero, reads like a template, drops your world, shows its photos as boxes,
-   shares its neighbour's layout, sits still where its reference moves, left your system, or hides anything until the
-   visitor acts. Then `check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what
-   looks wrong.
+3. **Compare whole against whole.** `contact-sheet.cjs <your home> <lead home> <your inner page> <lead inner page>
+   --moving --out {{VARIANT}}/ref/rest` and your pages again with `--phone --out {{VARIANT}}/ref/rest-phone`;
+   `layout-probe.cjs <your home> <lead home>`. Fix every point where yours is flatter, emptier or simpler than the
+   lead's at the same place, any section that reads like a template or a different site, a photo in a box where the
+   lead built something, or anything hidden until the visitor acts. Then
+   `check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what looks wrong.
 
-**Report** (under 180 words): the URL, the pages, your claim line, where your world returns, each section with its
-reference and staging, the `all.jpg` path, anything `[client to confirm]`.
+**Report** (under 180 words): the URL, the pages, your claim lines, each section with the lead section it came from
+(and any helper), the `all.jpg` path, anything `[client to confirm]`.
 
 ## Working rules
 - Your own headless browser only (`find-refs`, `hero-frames`, `contact-sheet`, `layout-probe`, `check-pages`), never
