@@ -33,18 +33,19 @@ Maps, marketplaces, reviews; "Sourcing" in `methods.md` has the tricks). Write, 
   site a flagship.
 
 ## 2. The material (`content/`)
-Download every usable photo and video (yt-dlp for reels). Prepare the best of it: crop clean (never grade, tint or change exposure), upscale only
-while sharp, cut-outs where the edge is clean (`tools/cutout.py`), short clips cut from long ones (`tools/film.py`).
+Download every usable photo and video (yt-dlp for reels). Prepare the best of it: crop clean, upscale only while sharp, cut-outs where the edge is clean (`tools/cutout.py`), short clips cut from long ones (`tools/film.py`).
 Then list it in `docs/FACTS.md` under **Material**: each file with its path, size, orientation (portrait or landscape)
 and what it shows, and one honest line on what the material is good for and what it lacks.
 
-Then rate it for a hero, at the top of **Material**: `Hero material: strong | thin | unusable`, with one line why.
+Then rate it for a hero, at the top of **Material**: `Hero material: strong | thin | mixed | unusable`, with one line why.
 Strong: at least one sharp, well-lit photo or clip that shows what the customer buys at full screen. Thin: only small,
-dark, cluttered or phone-quality shots of it. Unusable: none at all. If it is thin or unusable, write 2-4 ready image
-prompts under **Image prompts** for plain shots of what is missing: what the customer buys or gets, shown as it really
-is (the client's own product, place or result, never invented people), each with where it would go. Never scenes,
-films or concepts: those are each builder's storyboard, written after its idea is picked. The lead sends these to the
-user; the builders don't wait for them.
+dark, cluttered or phone-quality shots of it. Mixed: usable, but shot in different light, backgrounds and styles, so
+it doesn't read as one set. Unusable: none at all. If it is thin, mixed or unusable, write 6-8 ready image prompts
+under **Image prompts**, as **one art-directed set**: the same light, background, palette and lens in every prompt,
+written once at the top and repeated in each. They show what the customer buys or gets as it really is (the client's
+own product, place or result, never invented people), in use or in its setting where that helps, each with where it
+would go. Films and concepts stay each builder's storyboard. The lead sends the set to the user at the start; the
+builders start on stand-ins and swap the images in when they arrive.
 
 ## 3. The tones
 First the **tone level**, from the category, written as `Tone level: professional | luxury | open` with one line why:

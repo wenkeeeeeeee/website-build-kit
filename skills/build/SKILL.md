@@ -27,8 +27,8 @@ You are the lead: you research, send the builders, show the user their work and 
 2. **Research (about 10 minutes):** run `KIT/prompts/research.md`. It writes `docs/FACTS.md` (facts, the client's
    brief and references, site type, scale, material and its hero rating, tone levels, tones, seeds) and prepares
    `content/`. If the client sent a brief, a deck or concepts, make sure they are in FACTS.md word for word.
-   **If the hero material is thin or unusable,** send the user the image prompts from FACTS.md (what each shows and
-   where it goes) and start the builders anyway: they work on stand-ins. When images arrive, put them in `content/`,
+   **If the hero material is thin, mixed or unusable,** send the user the art-directed set of image prompts from
+   FACTS.md (what each shows and where it goes) and start the builders anyway: they work on stand-ins. When images arrive, put them in `content/`,
    add them to the Material list and pass them to the builders. If you were given a FRONT_DESK thread, also send it a
    message starting `MATERIAL` with the same.
 
@@ -49,48 +49,55 @@ You are the lead: you research, send the builders, show the user their work and 
    If a builder says a site blocked it or asked for a login, tell the user which site and wait: the user logs in for
    you in the browser, then you browse that site for the builder and pass on what it needs.
 
-4. **Show the user the heroes, then wait.** Per variant: its `hero-*.jpg` sheet as an image (the hero beside its
-   lead reference, a blended hero beside the references it grew from, or a crafted hero beside its level references) and its motion sheet, the idea in one line, the
-   reference links and what each gave, its page system line, and the local link. The generated media proposed (at least one builder's; send the
-   proposer back if its report has none): its storyboard (the shots in order, each mock-up as an image with its ready
-   prompt) for the user to decide whether to make. Before you
-   show them, hold each hero against the user's and client's words in FACTS.md. Send it back once, naming what is
-   wrong, if it goes against them (a feel, a rejected idea, a concept it was meant to carry, a client who would not be
-   proud of it, a jokey hero for a professional or luxury tone level, a quiet one where the client asked to push, a
-   hero led by a prop that doesn't stand for what the customer buys), or if a blended or crafted hero's first screen
-   reads as a usual website (a photo and a headline, or a headline block), or if a hero is only its reference's layout
-   with the client's photos dropped in (its reference's `-nophotos` sheet is mostly grey boxes or a blank page: it was
-   striking for its own photos or film, and that didn't carry over), or if it is clearly less finished than its
-   references at the same scroll points (simpler motion, flatter material, fewer layers, a plain fade-in), or if a
-   professional hero is a picker, form, list or panel of notes. If the second try still misses, show it
-   with the problem named beside it. If you were given
+4. **Check the heroes, show the user, then wait.** First read every claim line in `references/claims.md`: two
+   variants with the same lead, staging or system, or a line with no wow or staging, go back before anything else.
+   Then open each `hero-*.jpg` and motion sheet (the hero beside its lead, blended or level references) and hold them
+   frame against frame. Send a hero back once, naming the frame and what is wrong, if:
+   - it goes against the user's or client's words in FACTS.md (a feel, a rejected idea, a concept it was meant to
+     carry, a jokey hero at a professional or luxury level, a quiet one where the client asked to push, a hero led by
+     a prop that doesn't stand for what the customer buys);
+   - it copies its reference's frame but not its wow: the layout is there and the client's photos sit in boxes where
+     the reference had its staging, 3D, glass or film;
+   - at the same moment it is clearly less finished than its reference (simpler motion, flatter material, fewer
+     layers, a plain fade-in);
+   - its first screen reads as a usual website (a photo and a headline, a headline block), or a professional hero is a
+     picker, form, list or panel of notes.
+   If the second try still misses, show it with the problem named beside it. Show the user, **first** the generated
+   media proposed (at least one builder's; send the proposer back if its report has none): who proposed what, each
+   mock-up as an image with its ready prompt, and how many images and clips there are to make. Then per variant: the
+   `hero-*.jpg` sheet as an image and its motion sheet, the claim line, the reference links and what each gave, and
+   the local link. If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
-   same. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
+   same. **When the user skipped hero review,** still send the proposed media (mock-ups as images, prompts, file
+   names) as soon as the heroes are done, in the chat and to FRONT_DESK as a message starting `MEDIA`, then carry on. Then wait for "go", changes or a redo. A redo sends the brief again with the user's words in "Changes": the builder writes what went wrong and what it
    will change, and picks new references. Its report starts with those two lines; pass them on with the new hero.
 
-5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Read the `system` lines in
-   `references/claims.md`: if two variants share a page system, or one is the usual stack, send that builder back to
-   hero phase step 4 before the rest starts. Send the approved variants'
+5. **Build the rest.** Start the preview server again first (`KIT/prompts/setup.md`). Read the claim lines again: if
+   two variants share a page system or staging, or one system is the usual stack, send that builder back to hero
+   phase steps 3-4 before the rest starts. Send the approved variants'
    briefs again with `Phase: rest` and the user's changes. The user
    doesn't review the rest: the approved hero is its standard. When the user supplies generated images or clips, put them in
    `content/generated/` (named after what each shows), pass them to the builder that asked and tell the others they
    may use them too.
 
 6. **Review, then check.** Look at each variant's `--moving` sheets (desktop and phone, every page) yourself. Send a
-   builder back, naming the section or page, if one falls below its approved hero's standard, reads like a template, shares its neighbour's layout, lists every item as rows or logo
-   grids, or hides anything until the visitor turns, drags or taps; a V1-V2 section that drifted from its reference;
-   a V3-V5 thread that shrank to a marker or feels forced (a thread is optional; leaving it out is fine). Then put the
-   variants side by side: `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving
-   --out check/body` (`all.jpg`: one row per page) and `node tools/layout-probe.cjs <every variant's home>`. Send a
-   builder back if two variants share a page system, or if one is the usual stack (a header, full-width sections one
-   under another in the same centred column, a footer listing every page, inner pages opening on a title banner).
+   builder back, naming the section or page, if one falls below its approved hero's standard, reads like a template,
+   drops the hero's world (it should return in at least three sections and at the hand-over), shows its photos as
+   boxes instead of its claimed staging, uses more than one usual block (card rows, accordions, price lists, logo
+   grids) on a page, shares its neighbour's layout, or hides anything until the visitor turns, drags or taps; or a
+   thread that shrank to a marker or crosses text. Then put the variants side by side:
+   `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving --out check/body`
+   (`all.jpg`: one row per page) and `node tools/layout-probe.cjs <every variant's home>`. Send a builder back if two
+   variants share a page system or deliver their photos the same way, or if one is the usual stack (a header,
+   sections in the same centred column, a footer listing every page, inner pages opening on a title banner).
    Then
    `node tools/check-pages.cjs <every page> --phone --out check`. Look at the shots and fix anything broken
    (sideways scroll, overlaps, dead links, default browser controls).
 
 7. **Publish.** A hub page linking every variant, then a private GitHub repo and Vercel project with this machine's
    logins ("Publishing" in `KIT/prompts/methods.md`). Don't publish docs, content, tools or `ref/` folders (`export-site.py` leaves them out). Check every
-   page opens, then send the user the live links, the local link, `check/body/all.jpg` (every variant side by side) and
+   page opens, then send the user, first, any generated media still to make (who proposed it, each mock-up as an
+   image, its prompt and file name), then the live links, the local link, `check/body/all.jpg` (every variant side by side) and
    what to confirm with the client. If you were
    given a FRONT_DESK thread, also send it a message starting `LIVE` with the same.
    If the user wants it kept local (or has no GitHub or Vercel login), make only the hub page and send the local links.

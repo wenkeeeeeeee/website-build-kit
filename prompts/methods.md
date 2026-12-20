@@ -9,7 +9,7 @@ WebsiteProjects/<Client>/
   index.html               hub: one <li><strong>V1 · Name</strong><span>one line</span><a class="go" href="variants/01-x/site/">Open</a></li> per variant
   docs/                    LEAD.md, FACTS.md
   content/                 the client's prepared photos, videos and data
-  references/claims.md     each variant's hero idea, page system and section references
+  references/claims.md     each variant's claim line (idea, lead, wow, staging, system, world) and section references
   tools/                   copy of the kit's tools/web, with node_modules
   variants/_shared/plumbing working plumbing (code and data, no pages) for the rest phase
   variants/<nn>-<name>/{site,ref}/   only site/ is published
@@ -33,9 +33,12 @@ WebsiteProjects/<Client>/
   by an HDRI (`RGBELoader`) or `RoomEnvironment`, soft contact shadow, tone mapping, sRGB output. Compress with
   `npx gltf-transform optimize`. Compare it beside the best award sites of its kind: if it looks worse, leave it out. Sources: Sketchfab
   (CC), Poly Haven, ambientCG; Tripo or Meshy free tiers for image-to-3D.
+- **Photos in WebGL:** each photo a textured plane (three.js `PlaneGeometry`, `SRGBColorSpace` texture) that a shader
+  bends, ripples or refracts by scroll; glass with `MeshPhysicalMaterial` (`transmission`, `thickness`, an HDRI). The
+  photo shows true at rest.
 - **Any WebGL:** load `gl-guard.js` first, a still behind the canvas for missing WebGL and reduced motion, pause off
   screen, one canvas per page where you can.
-- **Travelling thread** (optional: only when a blended or crafted builder decides it makes the site more beautiful):
+- **Travelling thread** (how V3-V5 usually carry the hero's world through the site; showcase always):
   one fixed full-page layer behind the content (a WebGL canvas for 3D pieces, or plain fixed
   elements). Each section holds small empty placeholders, its stations. On every frame each piece reads the rectangles of
   its current and next station and moves between them by that section's scroll progress (GSAP ScrollTrigger), changing
@@ -65,7 +68,7 @@ WebsiteProjects/<Client>/
 | Menu leaves the page scrolling | Lock scroll while open (stop Lenis too); close on link, Esc and resize |
 | Browser-default controls | Build dropdowns, dates and steppers in the site's design; hide number spinners |
 | No preview when shared | `og:title`, `og:description`, a 1200x630 `og:image` (`og-images.cjs`), full `https://` once live |
-| Haze, grey or washed-out media | No `filter`, `backdrop-filter`, blur, fog or tinted layer on or over a photo or video; show the file as delivered |
+| Haze, grey or washed-out media | No haze, fog, blur or grey tint over a photo or video; a shared treatment keeps its contrast and the product's true colour |
 | Laggy film | Never blur or filter over playing video; animate `transform` and `opacity` only |
 | Gap or jump on Android | Pinned stages use `100lvh` (with a `100vh` fallback), never `100svh`; captions at the bottom sit above the browser bar |
 | Clipped g, p, y in titles | Mask wrappers on text get `padding-bottom: 0.25em` (0.3em at line-height 0.9 or under, with a matching negative margin), never a tight `overflow: hidden` |

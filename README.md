@@ -28,15 +28,17 @@ Start a build in any thread with:
    the client's world, claims one no other variant uses, and builds it to the level of award winners (studied for
    finish, not layout). Every variant also reads the user's saved sites in `refs/library.md`, alongside the award
    winners. Each variant also takes its page system (how a visitor moves through the whole site) from one
-   whole-site reference, so no two variants share a structure. A travelling thread (the hero object carried through
-   the page) is optional, used only where it makes the site more beautiful. Research sets a tone level from the category
+   whole-site reference, so no two variants share a structure. Every variant names what carries its
+   reference's wow and builds that, not only its layout, and claims its own way of delivering the client's photos
+   (staging), so no two variants show the same photos the same way. The hero's world carries on through the whole
+   site. Research sets a tone level from the category
    (professional, luxury or open; your and the client's words override it, per variant when the client's concepts
    differ): professional and luxury are never jokey, and bold when the client asks to push; games, toys and metaphors
    only when they show the business. References and concepts the client names come first, each concept in its own
    variant. At least one variant each round proposes generated media (a hero picture, a scroll film, a
    section) once its idea is picked, as a storyboard of ready prompts for you to make; the others may use what you
-   make. Thin photos get image prompts sent to you while the heroes start.
-3. **Review:** each hero is shown beside its lead, source or level references. You approve, change or redo.
+   make. Thin or mixed photos get one art-directed set of image prompts sent to you while the heroes start.
+3. **Review:** the lead checks each hero frame against frame beside its references, then shows it to you. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 
 ## Showcase (formerly WV)
