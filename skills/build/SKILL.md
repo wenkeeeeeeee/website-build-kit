@@ -39,7 +39,8 @@ You are the lead: you research, send the builders, show the user their work and 
      variant takes the concept on its tone line in FACTS.md (a concept naming a model site goes to V1-V2 with that site
      as its lead reference; one asking for invention, 3D or immersion to V3-V5).
    - At least one builder proposes generated media: give it `Generated media: you propose it`, the others `shared`.
-     Pick the variant whose concept asks for film, 3D or a cinematic feel, else V5. More than one is fine.
+     Pick the variant whose concept asks for film, 3D or a cinematic feel, else V5. More than one is fine. The
+     round's drafts share one budget of at most 4 images and 2 clips, research's set included (`KIT/prompts/rules.md`).
    - Fill the brief with the user's and client's words, the client references, and FACTS.md's site type, scale and
      the variant's tone level. Never add tone words or don'ts of your own: the brief already carries the aim.
    Folders `variants/01-<name>` to `05-<name>` (short names, changeable later). Before any Higgsfield spend, ask the
@@ -65,8 +66,11 @@ You are the lead: you research, send the builders, show the user their work and 
    - its first screen reads as a usual website (a photo and a headline, a headline block), or a professional hero is a
      picker, form, list or panel of notes.
    If the second try still misses, show it with the problem named beside it. Show the user, **first** the generated
-   media proposed (at least one builder's; send the proposer back if its report has none): who proposed what, each
-   mock-up as an image with its ready prompt, and how many images and clips there are to make. Then per variant: the
+   media proposed (at least one builder's; send the proposer back if its
+   report has none), merged into **one shared list for all five variants**: drop repeats and series (one piece stands
+   for a set of products), keep the pieces most variants can use, and cut to the budget (at most 4 images and 2 clips
+   in all, research's set included). For each: who uses it, its mock-up as an image, its ready prompt and file name.
+   Say how many images and clips there are to make. Then per variant: the
    `hero-*.jpg` sheet as an image and its motion sheet, the claim line, the lead link, its `translation.md`, and the local link. If you were given
    a FRONT_DESK thread, also send it a message starting `HERO REVIEW` with the
    same. **When the user skipped hero review,** still send the proposed media (mock-ups as images, prompts, file

@@ -34,7 +34,8 @@ Start a build in any thread with:
    only when they show the business. References and concepts the client names come first, each concept in its own
    variant. At least one variant each round proposes generated media (a hero picture, a scroll film, a
    section) once its idea is picked, as a storyboard of ready prompts for you to make; the others may use what you
-   make. Thin or mixed photos get one art-directed set of image prompts sent to you while the heroes start.
+   make. Thin or mixed photos get one art-directed set of image prompts sent to you while the heroes start. A draft round
+   asks you for at most 4 images and 2 clips in all, shared by the five variants.
 3. **Review:** the lead puts the five leads side by side for spread, checks each hero frame against frame beside its lead, then shows it to you. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 

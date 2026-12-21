@@ -40,11 +40,13 @@ and what it shows, and one honest line on what the material is good for and what
 Then rate it for a hero, at the top of **Material**: `Hero material: strong | thin | mixed | unusable`, with one line why.
 Strong: at least one sharp, well-lit photo or clip that shows what the customer buys at full screen. Thin: only small,
 dark, cluttered or phone-quality shots of it. Mixed: usable, but shot in different light, backgrounds and styles, so
-it doesn't read as one set. Unusable: none at all. If it is thin, mixed or unusable, write 6-8 ready image prompts
+it doesn't read as one set. Unusable: none at all. If it is thin, mixed or unusable, write up to 4 ready image prompts
 under **Image prompts**, as **one art-directed set**: the same light, background, palette and lens in every prompt,
 written once at the top and repeated in each. They show what the customer buys or gets as it really is (the client's
 own product, place or result, never invented people), in use or in its setting where that helps, each with where it
-would go. Films and concepts stay each builder's storyboard. The lead sends the set to the user at the start; the
+would go. Pick the ones most variants can use: what the customer buys at its best, in its setting, and one telling
+moment of the work; never one per product. Films and concepts stay each builder's storyboard. The lead sends the set
+to the user at the start; the
 builders start on stand-ins and swap the images in when they arrive.
 
 ## 3. The tones

@@ -106,12 +106,16 @@ scene, and every step may take as long as the work needs.
      `site/js/vendor/`.
    - Before coding a motion, write its timed steps from the lead's frames: what moves, when, how far, how fast.
    - It plays on its own and reads without being touched; interaction is an offer with a touch version.
-   - **Generated media.** If your brief says "you propose it", you must propose at least one piece (for the hero, a
-     scroll film or a section), grown from your translation. Others may propose too, and every variant whose lead
-     relies on photography the client lacks proposes what stands in. Build on a working stand-in from the client's
-     material and write a storyboard: the shots in order, each with its ready prompt, where it goes and how it hands
-     over, with rough mock-ups as `{{VARIANT}}/ref/proposal-<n>.jpg`. Never generate it yourself. Files the user makes
-     land in `{{PROJECT}}/content/generated/`; anyone may use them.
+      - **Generated media, kept small: each piece costs the user credits.** First read `{{PROJECT}}/docs/FACTS.md`
+     "Image prompts" and `{{PROJECT}}/content/generated/`: use what is there or coming before asking for more. If your
+     brief says "you propose it", propose one or two pieces (for the hero, a scroll film or a section), grown from your
+     translation; any other variant whose lead relies on photography the client lacks may propose one. One piece is
+     one image or one clip (a clip made from one of the images is best). Never a series (one per product, per state,
+     per section): one piece stands for the set in a draft, and the full set waits until the client picks a variant.
+     Each proposal names which other variants could use it. Build on a working stand-in from the client's material
+     and write a short storyboard: each piece with its ready prompt, where it goes and how it hands over, with a rough
+     mock-up as `{{VARIANT}}/ref/proposal-<n>.jpg`. Never generate it yourself. Files the user makes land in
+     `{{PROJECT}}/content/generated/`; anyone may use them.
    - Skills: `impeccable` or `frontend-design` for polish. Not skills that hand out directions or design images
      (taste-skill, imagegen, image-to-code, brandkit).
 6. **Compare frame against frame.**
