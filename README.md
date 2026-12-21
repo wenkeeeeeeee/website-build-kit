@@ -35,7 +35,8 @@ Start a build in any thread with:
    variant. At least one variant each round proposes generated media (a hero picture, a scroll film, a
    section) once its idea is picked, as a storyboard of ready prompts for you to make; the others may use what you
    make. Thin or mixed photos get one art-directed set of image prompts sent to you while the heroes start. A draft round
-   asks you for at most 4 images and 2 clips in all, shared by the five variants.
+   asks you for at most 4 images in all, shared by the five variants, and 1 clip only when the business suits a scroll
+   film (something built, grown or transformed from start to finish).
 3. **Review:** the lead puts the five leads side by side for spread, checks each hero frame against frame beside its lead, then shows it to you. You approve, change or redo.
 4. **Full sites, check, publish** to a private GitHub repo and Vercel.
 

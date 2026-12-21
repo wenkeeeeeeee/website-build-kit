@@ -24,8 +24,8 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
   user's and client's words override it, per variant when the client's concepts differ): professional stays precise
   and luxury unhurried, both never jokey, and bold when the client asks to push. Concepts the client proposes each
   get a variant. Games, toys and metaphors only when they show the business. At least one variant each round
-  proposes generated media once its idea is picked, as a storyboard (the user makes it); the others may share it. Drafts share one small budget (at most 4 images and
-  2 clips in all, each useful to several variants, never a series per product). Flagship scale (3D, immersive, cinematic) gives more
+  proposes generated media once its idea is picked, as a storyboard (the user makes it); the others may share it. Drafts share one small budget (at most 4 images, each
+  useful to several variants, never a series per product, and 1 clip only when the business suits a scroll film). Flagship scale (3D, immersive, cinematic) gives more
   time.
 - `skills/showcase/SKILL.md` and `prompts/showcase/`: **Showcase** (formerly WV, and "wv" still starts it), a
   separate flow. It builds four crafted show-off sites made to stop a scroll, for a real business or for a made-up

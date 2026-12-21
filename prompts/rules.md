@@ -50,10 +50,12 @@ builder's references and ideas, adapted to the client.
 - **Generated media needs the user.** Builders never generate images or video. Every round at least one builder (the
   lead names it) proposes some for its hero or a section, as a storyboard of ready prompts on a working stand-in; the
   others may too. When the material is thin or mixed, research writes one art-directed set of prompts at the start.
-  **Drafts have one small budget, shared by all five variants: at most 4 images and 2 clips in all**, research's set
-  included. Each piece must be useful to several variants (what the customer buys at its best, its setting, one
-  telling moment of the work), never a series per product, per variant or per section. Sets per product and more
-  clips wait until the client has picked a variant.
+  **Drafts have one small budget, shared by all five variants: at most 4 images and 1 clip in all**, research's set
+  included. Each image must be useful to several variants (what the customer buys at its best, its setting, one
+  telling moment of the work), never a series per product, per variant or per section. The clip only when the
+  business suits a scroll film: something built, grown or transformed from start to finish that one continuous camera
+  move can show as the visitor scrolls (a building rising from bare ground, a crop going from field to pack);
+  otherwise no clip. Sets per product and more clips wait until the client has picked a variant.
   The user makes them in a free tool (Gemini, Flow); files go to `content/generated/` and any variant may use them. A
   paid generator (Higgsfield) runs only with the user's approval. Generated media is labelled "Illustration" and never
   passed off as the client's work, product, people or place.
