@@ -42,8 +42,9 @@ builder's references and ideas, adapted to the client.
   opening on a title banner) unless the lead truly is that.
 - **Tone level:** set by research from the category (professional, luxury or open), per variant where the client's
   concepts differ; the user's and client's words win. Professional is precise, luxury unhurried and rich, both never
-  jokey and never information standing in for a design, both at the award winners' level. When the client or user
-  asks to push or for 3D, immersive or cinematic work, there is no limit on boldness; only jokey stays out.
+  jokey and never information standing in for a design, both at the award winners' level. Every variant gets full
+  effort by default, for every kind of business, without waiting to be asked: whatever its style, it is as deep,
+  crafted and finished as its lead.
 - **Motion:** smooth both ways on scroll, never blocking the page. Interaction is an offer: scrolling alone shows
   everything.
 - **Concepts the client proposed** each get at least one variant (research maps them).

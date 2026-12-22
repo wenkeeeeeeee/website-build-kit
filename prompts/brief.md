@@ -40,8 +40,9 @@ The client's photos are the material, and every variant uses them, the way the l
 
 **Tone level.** Professional: precise motion and finish, never jokey, never information (no picker, form, list or
 panel of notes standing in for a hero). Luxury: unhurried, generous space, rich material and light. Open: the
-category's own atmosphere. Every level is as striking as the best award winners. When the client or user asks to
-push, surprise, or for 3D, immersive or cinematic work, go as bold as the best award sites; only jokey stays out.
+category's own atmosphere. Every level is as striking as the best award winners. Every variant gets full effort
+by default, for every kind of business, without waiting to be asked: whatever its style, it is as deep, crafted
+and finished as its lead.
 A game, toy or metaphor is welcome when it shows what the customer buys or how the business works.
 
 ## References
@@ -75,6 +76,7 @@ a form), take one helper site for it and redraw it in your lead's language (its 
 a helper for variety or for a move you like.
 
 ## Hero phase (about 75 minutes; up to 100 for a 3D scene or built world; up to 2.5 hours at flagship scale)
+Use the time. If you finish early, spend the rest where yours is weakest beside your lead.
 At flagship scale, the variant whose concept asks for 3D or immersion (V5 if none does) builds a real 3D or WebGL
 scene, and every step may take as long as the work needs.
 
@@ -131,6 +133,7 @@ scene, and every step may take as long as the work needs.
 the generated media you propose (required if "you propose it": storyboard, prompts, mock-up paths).
 
 ## Rest phase (about 90 minutes; up to 3 hours at flagship scale)
+Use the time. If you finish early, spend the rest where yours is weakest beside your lead.
 The approved hero stays as it is, apart from the user's changes. The user won't review the rest, so **your lead is
 the standard**: every section and page meets it, in its language.
 
@@ -154,7 +157,7 @@ the standard**: every section and page meets it, in its language.
    `check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what looks wrong.
 
 **Report** (under 180 words): the URL, the pages, your claim lines, each section with the lead section it came from
-(and any helper), the `all.jpg` path, anything `[client to confirm]`.
+(and any helper), the `all.jpg` path, the minutes it took, anything `[client to confirm]`.
 
 ## Working rules
 - Your own headless browser only (`find-refs`, `hero-frames`, `contact-sheet`, `layout-probe`, `check-pages`), never

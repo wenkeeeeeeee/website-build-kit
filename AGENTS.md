@@ -22,7 +22,7 @@ everything, installs the kit in Claude Code and makes a work folder. Don't build
   lead checks the leads side by side, and research spreads the five tones across different directions. Interaction is always optional. The aim is fit first (the hero shows what the customer
   buys), then something rarely seen. Research sets a tone level from the category (professional, luxury or open; the
   user's and client's words override it, per variant when the client's concepts differ): professional stays precise
-  and luxury unhurried, both never jokey, and bold when the client asks to push. Concepts the client proposes each
+  and luxury unhurried, both never jokey, and every variant gets full effort by default. Concepts the client proposes each
   get a variant. Games, toys and metaphors only when they show the business. At least one variant each round
   proposes generated media once its idea is picked, as a storyboard (the user makes it); the others may share it. Drafts share one small budget (at most 4 images, each
   useful to several variants, never a series per product, and 1 clip only when the business suits a scroll film). Flagship scale (3D, immersive, cinematic) gives more

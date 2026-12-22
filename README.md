@@ -30,7 +30,7 @@ Start a build in any thread with:
    finish, not layout). No two variants share a lead, and the five tones and leads are spread across different
    directions. Research sets a tone level from the category
    (professional, luxury or open; your and the client's words override it, per variant when the client's concepts
-   differ): professional and luxury are never jokey, and bold when the client asks to push; games, toys and metaphors
+   differ): professional and luxury are never jokey, and every variant gets full effort by default; games, toys and metaphors
    only when they show the business. References and concepts the client names come first, each concept in its own
    variant. At least one variant each round proposes generated media (a hero picture, a scroll film, a
    section) once its idea is picked, as a storyboard of ready prompts for you to make; the others may use what you

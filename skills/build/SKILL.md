@@ -64,6 +64,8 @@ You are the lead: you research, send the builders, show the user their work and 
      motion, the client's photos sit in boxes where the lead built something, or other sites are mixed in;
    - at the same moment it is clearly less finished than its lead (simpler motion, flatter material, fewer layers, a
      plain fade-in);
+   - it was done well under its time (the report gives the minutes) and is still simpler than its lead: it goes back
+     with the time that's left;
    - its first screen reads as a usual website (a photo and a headline, a headline block), or a professional hero is a
      picker, form, list or panel of notes.
    If the second try still misses, show it with the problem named beside it. Show the user, **first** the generated
@@ -90,7 +92,9 @@ You are the lead: you research, send the builders, show the user their work and 
    builder back, naming the section or page, if one falls below its lead at the same place (flatter, emptier, simpler),
    reads like a template or like a different site than its lead, shows photos in boxes where the lead built
    something, adds a usual block (card rows, accordions, price lists, logo grids) its lead doesn't have, mixes in a
-   site that isn't a claimed helper, or hides anything until the visitor turns, drags or taps. Then put the variants side by side:
+   site that isn't a claimed helper, or hides anything until the visitor turns, drags or taps. A variant done well
+   under its time (the report gives the minutes) and still simpler than its lead goes back with the time that's
+   left. Then put the variants side by side:
    `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving --out check/body`
    (`all.jpg`: one row per page) and `node tools/layout-probe.cjs <every variant's home>`. Send a builder back if two
    variants read as the same kind of site, or if one is the usual stack and its lead is not (a header,
