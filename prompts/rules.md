@@ -46,7 +46,13 @@ builder's references and ideas, adapted to the client.
   effort by default, for every kind of business, without waiting to be asked: whatever its style, it is as deep,
   crafted and finished as its lead.
 - **Motion:** smooth both ways on scroll, never blocking the page. Interaction is an offer: scrolling alone shows
-  everything.
+  everything, except in an explorable world.
+- **Explorable world, when the lead is one** (a place the visitor looks round instead of scrolling: a room, a table, a
+  street, a desk). The place is this business's own, one the customer already knows how to use, made by one hand down
+  to the smallest object. The first screen says what the business is and holds the main action before anything is
+  opened. Whatever can be opened looks it and carries a plain label; each opens at its own address, by keyboard and
+  touch too, and a small menu lists them all. What is offered really works. A phone gets its own version of the place,
+  not a shrunken one.
 - **Concepts the client proposed** each get at least one variant (research maps them).
 - **Generated media needs the user.** Builders never generate images or video. Every round at least one builder (the
   lead names it) proposes some for its hero or a section, as a storyboard of ready prompts on a working stand-in; the

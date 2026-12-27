@@ -96,7 +96,9 @@ scene, and every step may take as long as the work needs.
    becomes for this client. Under it: what stays exactly (depth, light, material, type scale, spacing, timing, how
    pictures enter and leave, how sections hand over, how a visitor moves between pages), and what stands in where the
    lead relies on photography or film the client doesn't have (generated media you propose, or the same effect in
-   code). Nothing drops because it is hard. A lead section this business has no use for may go, with its reason.
+   code). Nothing drops because it is hard. A lead
+   that doesn't scroll (an explorable world): capture it by opening things (a short Playwright script, or its saved
+   walkthrough), one line per object instead of per section. A lead section this business has no use for may go, with its reason.
    Crafted: the same sheet for your own sections, holding the level site's finish.
 4. **Claim it.** One line in `{{PROJECT}}/references/claims.md` (create it if missing):
    `V{{N}} | lead: <url> | direction: <ground, type voice, energy, how it shows pictures> | becomes: <what changes for this client>`
@@ -145,7 +147,7 @@ the standard**: every section and page meets it, in its language.
    full list belongs on an inner page.
 2. **Build (65 minutes).** Section by section from the translation, at the lead's craft and motion level, the
    client's material and words in place of the lead's. Inner pages follow the lead's inner page. Scrolling alone shows
-   everything; where the lead offers something to do (drag, hover, tap, scrub), yours does too, working by touch.
+   everything (an explorable world: see `rules.md`); where the lead offers something to do (drag, hover, tap, scrub), yours does too, working by touch.
    The plumbing (basket to WhatsApp, catalogue, product page, quote form) is code and data in
    `{{PROJECT}}/variants/_shared/plumbing`; `{{KIT}}/starter/*.html` only demos its `data-*` hooks. Copy the parts your
    site type needs into your own markup, never the demo's pages or CSS. Every control is built in the site's design.
@@ -153,7 +155,8 @@ the standard**: every section and page meets it, in its language.
    --moving --out {{VARIANT}}/ref/rest` and your pages again with `--phone --out {{VARIANT}}/ref/rest-phone`;
    `layout-probe.cjs <your home> <lead home>`. Fix every point where yours is flatter, emptier or simpler than the
    lead's at the same place, any section that reads like a template or a different site, a photo in a box where the
-   lead built something, or anything hidden until the visitor acts. Then
+   lead built something, or anything hidden until the visitor acts (unless your
+   lead is an explorable world: then open every object and compare each opened view with the lead's). Then
    `check-pages.cjs <each page> --phone --header <header height> --out {{VARIANT}}/ref` and fix what looks wrong.
 
 **Report** (under 180 words): the URL, the pages, your claim lines, each section with the lead section it came from

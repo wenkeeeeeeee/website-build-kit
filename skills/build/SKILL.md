@@ -92,7 +92,8 @@ You are the lead: you research, send the builders, show the user their work and 
    builder back, naming the section or page, if one falls below its lead at the same place (flatter, emptier, simpler),
    reads like a template or like a different site than its lead, shows photos in boxes where the lead built
    something, adds a usual block (card rows, accordions, price lists, logo grids) its lead doesn't have, mixes in a
-   site that isn't a claimed helper, or hides anything until the visitor turns, drags or taps. A variant done well
+   site that isn't a claimed helper, or hides anything until the visitor turns, drags or taps
+   (an explorable world may, by its rule in `rules.md`: open every object yourself). A variant done well
    under its time (the report gives the minutes) and still simpler than its lead goes back with the time that's
    left. Then put the variants side by side:
    `node tools/contact-sheet.cjs <every variant's home> <every variant's one inner page> --moving --out check/body`

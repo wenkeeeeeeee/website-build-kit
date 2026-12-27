@@ -40,3 +40,17 @@ and the kind of tone it suits. Links and notes only: no screenshots of other peo
     glow per chapter, small optional tap or drag hints. Scroll drives the camera and each object.
   - Suits events, brands with signature objects or merchandise, and any client whose story has several chapters.
   - Saved: `designup/` (headless browsers stall on its loader; in a real browser it loads in about 22 s).
+- **https://jawadjalal.com/** (designer's portfolio, an explorable world; the user's pick for portfolios)
+  - The whole site is one place: a computer desktop drawn in black ink over a London skyline. No scrolling: folders,
+    apps and windows open on click, and they really work (book a real time, draw on the desktop, move windows).
+  - One hand drew everything, down to icons, shadows, loading words and the bin. The world is black and white, so the
+    work inside the folders is the only colour.
+  - The main action opens the story: a permission popup with "Book a call", and a kind answer when you refuse.
+  - One gesture changes the whole world: drag the sun behind the skyline and day turns to night, with lamps and lit
+    windows. A bird flies over to land on each window you open. Time and weather are the city's real ones.
+  - On a phone it becomes a phone home screen, not a shrunken desktop.
+  - Suits portfolios, studios, creators, shops and places with many different things to look into, at an open tone.
+    Take how it is built (one familiar place, one hand, colour kept for the work, things that work, one gesture that
+    changes everything), and make the place the client's own: never another desktop, its skyline or its bird.
+  - Windows have their own addresses, so study `/work`, `/about`, `/websites`, `/message` and `/contact` as pages.
+  - Saved: `jawadjalal/` (walkthrough video and sheet of every step; `--moving` shows only one still frame).
