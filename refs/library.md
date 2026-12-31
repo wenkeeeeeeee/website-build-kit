@@ -54,3 +54,17 @@ and the kind of tone it suits. Links and notes only: no screenshots of other peo
     changes everything), and make the place the client's own: never another desktop, its skyline or its bird.
   - Windows have their own addresses, so study `/work`, `/about`, `/websites`, `/message` and `/contact` as pages.
   - Saved: `jawadjalal/` (walkthrough video and sheet of every step; `--moving` shows only one still frame).
+- **https://www.astra-motion.com/** (product video studio for software companies)
+  - One idea carried through: "video in your business's DNA". A drawn DNA strand crosses the hero, then comes back
+    lower down across the full width, its loops holding every place the video gets used.
+  - The opening is a full-screen violet-to-amber glow with the logo, which lifts off to show the hero. The same glow
+    returns as the hand-over between near-black and pale ice-blue sections.
+  - Huge wide capitals on stepped lines, a few letters swapped for a pixel-style cut and key words in a violet fade.
+    Each line rises from behind an edge as it enters.
+  - The work plays by itself in a two-column grid of short clips, each in its client's own colours.
+  - Sections worth studying: dark cards floating up over a headline that blurs behind them; a line that draws from a
+    sentence into the winning side of a comparison; client faces in orbit around one play button; numbered steps with
+    the days each takes.
+  - Suits studios, agencies, software, technology and service businesses with work or a process to show. Take the way
+    one symbol explains the business and returns, with a symbol of the client's own: never another DNA strand.
+  - Saved: `astra-motion/` (hero, opening motion and full scroll).
